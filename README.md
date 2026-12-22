@@ -9,7 +9,7 @@
 > 买 ChatGPT、Claude、Gemini、Grok 成品号/代充，或寻找 API 中转与跑付号池，最烦两件事：**同款差价差出一倍**、**付完款遇到跑路站**。
 > 本仓库由 [**AIBuy（aibuy.top）**](https://aibuy.top) 每 6 小时自动同步全网公开在售报价、跑付台子实时单价/稳定性投票及社区核验的防骗黑名单，**免登录免费查底价、下单前 10 秒查黑名单**。
 
-🕒 **最近同步时间**：`2026-12-22 20:37 CST` ｜ 📊 **当前聚合在售报价**：`4,817` 条 ｜ 🧰 **收录实用 AI 工具**：`481` 款
+🕒 **最近同步时间**：`2026-12-22 20:41 CST` ｜ 📊 **当前聚合在售报价**：`4,817` 条 ｜ 🧰 **收录实用 AI 工具**：`481` 款
 
 ## 🧭 快速入口（AIBuy 网页版实时交互）
 
@@ -61,17 +61,17 @@
 | `冒充官方客服 / 假担保私下收款` | 微信 | 收款跑路 / 不发货 | ¥50~¥1000+ | 官方安全警示：谨防冒充平台客服、担保或站长私聊要求脱离平台私下转账 | [查看档案 ↗](https://aibuy.top/share/risk/60) |
 | `大额充值返现 / 终身买断中转站` | Telegram | 收款跑路 / 不发货 | ¥100~¥2000+ | 高危套路预警：“充 100 送 200 / 买断终身无限用”匿名 USDT 预存资金盘… | [查看档案 ↗](https://aibuy.top/share/risk/59) |
 | `超售拼车 / 低价合租年付车位` | QQ | 黑号 / 找回 / 封号 | ¥30~¥200 | 高危套路预警：无质保低价 ChatGPT Team / Plus / Cursor 超… | [查看档案 ↗](https://aibuy.top/share/risk/58) |
-| `超低倍率 API 中转站（掺水降智）` | 中转站 / 独立站 | 中转站跑路 / 关站 | ¥隐性多扣费 | 高危套路预警：低价“满血 Claude / GPT”中转站后台偷换降智模型（掺水）与虚… | [查看档案 ↗](https://aibuy.top/share/risk/57) |
+| `超低倍率 API 中转站（掺水降智）` | 中转站 / 独立站 | 中转站跑路 / 关站 | 隐性多扣费 | 高危套路预警：低价“满血 Claude / GPT”中转站后台偷换降智模型（掺水）与虚… | [查看档案 ↗](https://aibuy.top/share/risk/57) |
 | `黑卡代充 / 远低于官方汇率代充` | 闲鱼 | 黑号 / 找回 / 封号 | ¥50~¥150 | 高危套路预警：超低价“黑卡代充”ChatGPT Plus / Claude Pro 几… | [查看档案 ↗](https://aibuy.top/share/risk/56) |
-| `神马中转API` | 中转站 / 独立站 | 中转站跑路 / 关站 | ¥预存额度受损 | 神马中转 API 2026年7月前后停服下线风险档案（小微 API 中转站严禁大额预存） | [查看档案 ↗](https://aibuy.top/share/risk/55) |
-| `pandoranext.com` | 中转站 / 独立站 | 货不对板 / 坐地起价 | ¥谨防仿冒收费 | PandoraNext（pandoranext.com / zhile.io）已于 2… | [查看档案 ↗](https://aibuy.top/share/risk/54) |
-| `openai-sb.com` | 中转站 / 独立站 | 中转站跑路 / 关站 | ¥原站余额失效 | OpenAI-SB（openai-sb.com）第三方 API 中转站已关停失效，谨防… | [查看档案 ↗](https://aibuy.top/share/risk/53) |
-| `binpay` | 中转站 / 独立站 | 交易风险预警 | ¥充值受限 / 通道失效 | BinPay 加密虚拟卡通道失效与停服风险预警（避免向无牌照 U 卡囤放余额） | [查看档案 ↗](https://aibuy.top/share/risk/52) |
-| `nobepay.com` | 中转站 / 独立站 | 交易风险预警 | ¥平台已停运 | NobePay（nobepay.com）虚拟卡平台已停运失效，避免通过不明代理继续充卡 | [查看档案 ↗](https://aibuy.top/share/risk/51) |
-| `card.onekey.so` | 中转站 / 独立站 | 交易风险预警 | ¥官方已清退停服 | OneKey Card（onekey.so）已于 2025年1月正式清退停服，警惕“复… | [查看档案 ↗](https://aibuy.top/share/risk/50) |
-| `dupay.one` | 中转站 / 独立站 | 交易风险预警 | ¥已停止服务 | DuPay / Depay（dupay.one）USDT 虚拟卡已官方公告终止服务，谨… | [查看档案 ↗](https://aibuy.top/share/risk/49) |
-| `bewildcard.com` | 中转站 / 独立站 | 交易争议 / 拒不售后 | ¥开卡费与卡内余额受限 | WildCard / 野卡（bewildcard.com / yeka.ai）2025… | [查看档案 ↗](https://aibuy.top/share/risk/48) |
-| `fomepay.com` | 中转站 / 独立站 | 收款跑路 / 不发货 | ¥多笔余额无法提现 | FomePay / FomeCard（fomepay.com）虚拟卡平台崩盘失联，官网… | [查看档案 ↗](https://aibuy.top/share/risk/47) |
+| `神马中转API` | 中转站 / 独立站 | 中转站跑路 / 关站 | 预存额度受损 | 神马中转 API 2026年7月前后停服下线风险档案（小微 API 中转站严禁大额预存） | [查看档案 ↗](https://aibuy.top/share/risk/55) |
+| `pandoranext.com` | 中转站 / 独立站 | 货不对板 / 坐地起价 | 谨防仿冒收费 | PandoraNext（pandoranext.com / zhile.io）已于 2… | [查看档案 ↗](https://aibuy.top/share/risk/54) |
+| `openai-sb.com` | 中转站 / 独立站 | 中转站跑路 / 关站 | 原站余额失效 | OpenAI-SB（openai-sb.com）第三方 API 中转站已关停失效，谨防… | [查看档案 ↗](https://aibuy.top/share/risk/53) |
+| `binpay` | 中转站 / 独立站 | 交易风险预警 | 充值受限 / 通道失效 | BinPay 加密虚拟卡通道失效与停服风险预警（避免向无牌照 U 卡囤放余额） | [查看档案 ↗](https://aibuy.top/share/risk/52) |
+| `nobepay.com` | 中转站 / 独立站 | 交易风险预警 | 平台已停运 | NobePay（nobepay.com）虚拟卡平台已停运失效，避免通过不明代理继续充卡 | [查看档案 ↗](https://aibuy.top/share/risk/51) |
+| `card.onekey.so` | 中转站 / 独立站 | 交易风险预警 | 官方已清退停服 | OneKey Card（onekey.so）已于 2025年1月正式清退停服，警惕“复… | [查看档案 ↗](https://aibuy.top/share/risk/50) |
+| `dupay.one` | 中转站 / 独立站 | 交易风险预警 | 已停止服务 | DuPay / Depay（dupay.one）USDT 虚拟卡已官方公告终止服务，谨… | [查看档案 ↗](https://aibuy.top/share/risk/49) |
+| `bewildcard.com` | 中转站 / 独立站 | 交易争议 / 拒不售后 | 开卡费与卡内余额受限 | WildCard / 野卡（bewildcard.com / yeka.ai）2025… | [查看档案 ↗](https://aibuy.top/share/risk/48) |
+| `fomepay.com` | 中转站 / 独立站 | 收款跑路 / 不发货 | 多笔余额无法提现 | FomePay / FomeCard（fomepay.com）虚拟卡平台崩盘失联，官网… | [查看档案 ↗](https://aibuy.top/share/risk/47) |
 | `zH201__1` | 微信 | 中转站跑路 / 关站 | ¥20 | “郝难人AI / 自动化凯哥”承诺随便退却偷改按次计费，拖延换 Sub2API 后注销… | [查看证据 (7图) ↗](https://aibuy.top/share/risk/46) |
 
 > 🛡️ 完整涉事账号清单、关联小号与经过详述见 [**`docs/BLACKLIST.md`**](./docs/BLACKLIST.md)。遇到跑路/骗子欢迎直接在 [**AIBuy 诈骗曝光库**](https://aibuy.top/?view=risk) 投稿（支持上传聊天与转账截图），或提交 [GitHub Issue](../../issues/new/choose)。

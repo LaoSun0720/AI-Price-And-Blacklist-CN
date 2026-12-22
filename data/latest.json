@@ -1,6 +1,6 @@
 {
   "source": "https://aibuy.top",
-  "updatedAt": "2026-12-22 20:37 CST",
+  "updatedAt": "2026-12-22 20:41 CST",
   "date": "2026-12-22",
   "stats": {
     "specCount": 73,
@@ -1233,7 +1233,7 @@
       "accountType": "风险特征",
       "platform": "中转站 / 独立站",
       "riskType": "中转站跑路 / 关站",
-      "amountText": "¥隐性多扣费",
+      "amountText": "隐性多扣费",
       "date": "2026-12-01",
       "mediaCount": 0,
       "url": "https://aibuy.top/share/risk/57"
@@ -1257,7 +1257,7 @@
       "accountType": "平台名称",
       "platform": "中转站 / 独立站",
       "riskType": "中转站跑路 / 关站",
-      "amountText": "¥预存额度受损",
+      "amountText": "预存额度受损",
       "date": "2026-07-15",
       "mediaCount": 0,
       "url": "https://aibuy.top/share/risk/55"
@@ -1269,7 +1269,7 @@
       "accountType": "网站域名",
       "platform": "中转站 / 独立站",
       "riskType": "货不对板 / 坐地起价",
-      "amountText": "¥谨防仿冒收费",
+      "amountText": "谨防仿冒收费",
       "date": "2024-01-31",
       "mediaCount": 0,
       "url": "https://aibuy.top/share/risk/54"
@@ -1281,7 +1281,7 @@
       "accountType": "网站域名",
       "platform": "中转站 / 独立站",
       "riskType": "中转站跑路 / 关站",
-      "amountText": "¥原站余额失效",
+      "amountText": "原站余额失效",
       "date": "2024-06-01",
       "mediaCount": 0,
       "url": "https://aibuy.top/share/risk/53"
@@ -1293,7 +1293,7 @@
       "accountType": "平台名称",
       "platform": "中转站 / 独立站",
       "riskType": "交易风险预警",
-      "amountText": "¥充值受限 / 通道失效",
+      "amountText": "充值受限 / 通道失效",
       "date": "2025-05-01",
       "mediaCount": 0,
       "url": "https://aibuy.top/share/risk/52"
@@ -1305,7 +1305,7 @@
       "accountType": "网站域名",
       "platform": "中转站 / 独立站",
       "riskType": "交易风险预警",
-      "amountText": "¥平台已停运",
+      "amountText": "平台已停运",
       "date": "2024-11-01",
       "mediaCount": 0,
       "url": "https://aibuy.top/share/risk/51"
@@ -1317,7 +1317,7 @@
       "accountType": "网站域名",
       "platform": "中转站 / 独立站",
       "riskType": "交易风险预警",
-      "amountText": "¥官方已清退停服",
+      "amountText": "官方已清退停服",
       "date": "2025-01-31",
       "mediaCount": 0,
       "url": "https://aibuy.top/share/risk/50"
@@ -1329,7 +1329,7 @@
       "accountType": "网站域名",
       "platform": "中转站 / 独立站",
       "riskType": "交易风险预警",
-      "amountText": "¥已停止服务",
+      "amountText": "已停止服务",
       "date": "2025-02-01",
       "mediaCount": 0,
       "url": "https://aibuy.top/share/risk/49"
@@ -1341,7 +1341,7 @@
       "accountType": "网站域名",
       "platform": "中转站 / 独立站",
       "riskType": "交易争议 / 拒不售后",
-      "amountText": "¥开卡费与卡内余额受限",
+      "amountText": "开卡费与卡内余额受限",
       "date": "2025-07-22",
       "mediaCount": 0,
       "url": "https://aibuy.top/share/risk/48"
@@ -1353,7 +1353,7 @@
       "accountType": "网站域名",
       "platform": "中转站 / 独立站",
       "riskType": "收款跑路 / 不发货",
-      "amountText": "¥多笔余额无法提现",
+      "amountText": "多笔余额无法提现",
       "date": "2024-08-15",
       "mediaCount": 0,
       "url": "https://aibuy.top/share/risk/47"
