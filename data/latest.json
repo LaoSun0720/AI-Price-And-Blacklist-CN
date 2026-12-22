@@ -1,10 +1,10 @@
 {
   "source": "https://aibuy.top",
-  "updatedAt": "2026-12-23 00:15 CST",
+  "updatedAt": "2026-12-23 06:16 CST",
   "date": "2026-12-23",
   "stats": {
     "specCount": 73,
-    "totalAvailableOffers": 4799,
+    "totalAvailableOffers": 4813,
     "paofuCount": 25,
     "blacklistCount": 16,
     "toolCount": 481
@@ -18,8 +18,8 @@
       "medianPrice": 1.2,
       "maxPrice": 112.5,
       "currency": "CNY",
-      "availableCount": 212,
-      "lowestMerchant": "一梦AI货源 招代理 对接吗yimeng",
+      "availableCount": 208,
+      "lowestMerchant": "天天杂货铺",
       "url": "https://aibuy.top/share/price/7279cc22358b568d058502e2"
     },
     {
@@ -43,7 +43,7 @@
       "maxPrice": 70.0,
       "currency": "CNY",
       "availableCount": 77,
-      "lowestMerchant": "AI-Club会员订阅源头",
+      "lowestMerchant": "大个儿---欢迎分销--对接：97dg",
       "url": "https://aibuy.top/share/price/b38b2b47ceaf437181d7c59e"
     },
     {
@@ -52,9 +52,9 @@
       "category": "ChatGPT",
       "minPrice": 3.74,
       "medianPrice": 55.0,
-      "maxPrice": 1950.0,
+      "maxPrice": 2500.0,
       "currency": "CNY",
-      "availableCount": 573,
+      "availableCount": 572,
       "lowestMerchant": "AI小店-全网最低",
       "url": "https://aibuy.top/share/price/3e8050cea7782edbb6f780e1"
     },
@@ -75,10 +75,10 @@
       "name": "ChatGPT Pro 成品号",
       "category": "ChatGPT",
       "minPrice": 32.8,
-      "medianPrice": 777.0,
+      "medianPrice": 780.0,
       "maxPrice": 15500.0,
       "currency": "CNY",
-      "availableCount": 272,
+      "availableCount": 274,
       "lowestMerchant": "AI大集市",
       "url": "https://aibuy.top/share/price/ccd5e41005f8a346559981e1"
     },
@@ -90,7 +90,7 @@
       "medianPrice": 1050.0,
       "maxPrice": 8540.0,
       "currency": "CNY",
-      "availableCount": 918,
+      "availableCount": 917,
       "lowestMerchant": "花生AI",
       "url": "https://aibuy.top/share/price/8819a10cd70d42fff8d230bc"
     },
@@ -174,7 +174,7 @@
       "medianPrice": 170.0,
       "maxPrice": 240.0,
       "currency": "CNY",
-      "availableCount": 39,
+      "availableCount": 40,
       "lowestMerchant": "Aisou智充",
       "url": "https://aibuy.top/share/price/4d4cade2e889e33c27b50faa"
     },
@@ -186,7 +186,7 @@
       "medianPrice": 1900.0,
       "maxPrice": 21000.0,
       "currency": "CNY",
-      "availableCount": 119,
+      "availableCount": 120,
       "lowestMerchant": "壹号铺",
       "url": "https://aibuy.top/share/price/d6b8ff0c2f880f87affd282e"
     },
@@ -207,7 +207,7 @@
       "name": "Claude Team 成品号",
       "category": "Claude",
       "minPrice": 143.75,
-      "medianPrice": 1241.9,
+      "medianPrice": 1210.0,
       "maxPrice": 1999.0,
       "currency": "CNY",
       "availableCount": 24,
@@ -230,12 +230,12 @@
       "id": "564953cb34cfef194f8a0d2f",
       "name": "Gemini Pro 成品号",
       "category": "Gemini",
-      "minPrice": 20.0,
-      "medianPrice": 77.0,
+      "minPrice": 18.81,
+      "medianPrice": 78.0,
       "maxPrice": 1207.0,
       "currency": "CNY",
-      "availableCount": 103,
-      "lowestMerchant": "Gemini Pro/Ultra 家庭组源头【全程质保掉车重邀】招代理分销 对接DC261012RD0X6K7I",
+      "availableCount": 102,
+      "lowestMerchant": "梦泽Ai",
       "url": "https://aibuy.top/share/price/564953cb34cfef194f8a0d2f"
     },
     {
@@ -243,10 +243,10 @@
       "name": "Gemini Pro 代充",
       "category": "Gemini",
       "minPrice": 9.2,
-      "medianPrice": 132.5,
+      "medianPrice": 132.0,
       "maxPrice": 1320.0,
       "currency": "CNY",
-      "availableCount": 126,
+      "availableCount": 129,
       "lowestMerchant": "AIBuy 自营",
       "url": "https://aibuy.top/share/price/fc897b98ac9928181f91bb03"
     },
@@ -258,7 +258,7 @@
       "medianPrice": 700.0,
       "maxPrice": 2300.0,
       "currency": "CNY",
-      "availableCount": 102,
+      "availableCount": 101,
       "lowestMerchant": "Ai小牛",
       "url": "https://aibuy.top/share/price/270cd5ff604057dfd8cde2fe"
     },
@@ -266,12 +266,12 @@
       "id": "7e2e659d027c3a30fd7cc024",
       "name": "Gemini Ultra 代充",
       "category": "Gemini",
-      "minPrice": 132.0,
+      "minPrice": 213.99,
       "medianPrice": 1130.0,
       "maxPrice": 1790.21,
       "currency": "CNY",
       "availableCount": 162,
-      "lowestMerchant": "chiyu",
+      "lowestMerchant": "还没想好",
       "url": "https://aibuy.top/share/price/7e2e659d027c3a30fd7cc024"
     },
     {
@@ -283,7 +283,7 @@
       "maxPrice": 16.5,
       "currency": "CNY",
       "availableCount": 22,
-      "lowestMerchant": "幻境MirageAI",
+      "lowestMerchant": "FranklyBuilds的AI小店",
       "url": "https://aibuy.top/share/price/ab189cddcd492ecca09f3ea8"
     },
     {
@@ -291,10 +291,10 @@
       "name": "Grok Premium 成品号",
       "category": "Grok",
       "minPrice": 46.0,
-      "medianPrice": 100.0,
+      "medianPrice": 110.0,
       "maxPrice": 2261.0,
       "currency": "CNY",
-      "availableCount": 30,
+      "availableCount": 32,
       "lowestMerchant": "AIBuy 自营",
       "url": "https://aibuy.top/share/price/a39faabaf9e9b0e9d158cf85"
     },
@@ -318,7 +318,7 @@
       "medianPrice": 69.3,
       "maxPrice": 450.0,
       "currency": "CNY",
-      "availableCount": 20,
+      "availableCount": 21,
       "lowestMerchant": "还没想好",
       "url": "https://aibuy.top/share/price/8217598c6b478b719f4e7b8c"
     },
@@ -327,23 +327,23 @@
       "name": "Grok Premium+ 代充",
       "category": "Grok",
       "minPrice": 51.0,
-      "medianPrice": 67.8,
+      "medianPrice": 68.0,
       "maxPrice": 101.2,
       "currency": "CNY",
-      "availableCount": 24,
-      "lowestMerchant": "沐风源头",
+      "availableCount": 22,
+      "lowestMerchant": "小久",
       "url": "https://aibuy.top/share/price/b44b70c9129ffbee7785bb42"
     },
     {
       "id": "751c3b1548316d7cbd089ec2",
       "name": "SuperGrok 成品号",
       "category": "Grok",
-      "minPrice": 66.82,
+      "minPrice": 53.97,
       "medianPrice": 450.0,
       "maxPrice": 999.0,
       "currency": "CNY",
-      "availableCount": 23,
-      "lowestMerchant": "开放ai---对接马 KAIFANG",
+      "availableCount": 24,
+      "lowestMerchant": "AIZUIDIJIA｜AI 会员订阅",
       "url": "https://aibuy.top/share/price/751c3b1548316d7cbd089ec2"
     },
     {
@@ -351,10 +351,10 @@
       "name": "SuperGrok 代充",
       "category": "Grok",
       "minPrice": 75.0,
-      "medianPrice": 700.0,
+      "medianPrice": 698.0,
       "maxPrice": 830.55,
       "currency": "CNY",
-      "availableCount": 44,
+      "availableCount": 45,
       "lowestMerchant": "棉被的ai小铺",
       "url": "https://aibuy.top/share/price/574dd0791749fe4c3c01c5cb"
     },
@@ -362,12 +362,12 @@
       "id": "38f0e566b993b4e72f9b9229",
       "name": "SuperGrok Heavy 成品号",
       "category": "Grok",
-      "minPrice": 492.2,
+      "minPrice": 401.7,
       "medianPrice": 800.0,
-      "maxPrice": 1819.0,
+      "maxPrice": 1880.0,
       "currency": "CNY",
-      "availableCount": 28,
-      "lowestMerchant": "AIBuy 自营",
+      "availableCount": 30,
+      "lowestMerchant": "X的ai小店",
       "url": "https://aibuy.top/share/price/38f0e566b993b4e72f9b9229"
     },
     {
@@ -375,7 +375,7 @@
       "name": "SuperGrok Heavy 代充",
       "category": "Grok",
       "minPrice": 820.0,
-      "medianPrice": 1459.0,
+      "medianPrice": 1470.0,
       "maxPrice": 1650.0,
       "currency": "CNY",
       "availableCount": 35,
@@ -387,10 +387,10 @@
       "name": "Gmail 邮箱",
       "category": "邮箱",
       "minPrice": 0.38,
-      "medianPrice": 12.85,
+      "medianPrice": 12.88,
       "maxPrice": 55.5,
       "currency": "CNY",
-      "availableCount": 157,
+      "availableCount": 158,
       "lowestMerchant": "AI贝贝【分销码：aibeibei】",
       "url": "https://aibuy.top/share/price/2ff5a0f38607ae906353a42f"
     },
@@ -403,19 +403,19 @@
       "maxPrice": 130.0,
       "currency": "CNY",
       "availableCount": 74,
-      "lowestMerchant": "tototo",
+      "lowestMerchant": "天青优质",
       "url": "https://aibuy.top/share/price/f3995c1f3676e3cb50b3a14a"
     },
     {
       "id": "fa5f24ce13a9faf93a40913e",
       "name": "iCloud 邮箱",
       "category": "邮箱",
-      "minPrice": 0.02,
-      "medianPrice": 0.28,
+      "minPrice": 0.01,
+      "medianPrice": 0.25,
       "maxPrice": 70.0,
       "currency": "CNY",
-      "availableCount": 41,
-      "lowestMerchant": "天天杂货铺",
+      "availableCount": 43,
+      "lowestMerchant": "悦动ai",
       "url": "https://aibuy.top/share/price/fa5f24ce13a9faf93a40913e"
     },
     {
@@ -423,10 +423,10 @@
       "name": "其他后缀邮箱",
       "category": "邮箱",
       "minPrice": 0.1,
-      "medianPrice": 3.99,
+      "medianPrice": 4.0,
       "maxPrice": 130.0,
       "currency": "CNY",
-      "availableCount": 25,
+      "availableCount": 26,
       "lowestMerchant": "沐沐的店",
       "url": "https://aibuy.top/share/price/55cec0ebdd4721e1e0bb8fe0"
     },
@@ -483,10 +483,10 @@
       "name": "Cursor 普号",
       "category": "其他",
       "minPrice": 0.78,
-      "medianPrice": 0.78,
-      "maxPrice": 0.78,
+      "medianPrice": 2.0,
+      "maxPrice": 2.0,
       "currency": "CNY",
-      "availableCount": 1,
+      "availableCount": 2,
       "lowestMerchant": "痕心的号池",
       "url": "https://aibuy.top/share/price/1006410c4001379007533ead"
     },
@@ -494,12 +494,12 @@
       "id": "8f663b60bfb807e96b9cba0e",
       "name": "Cursor 成品号",
       "category": "其他",
-      "minPrice": 176.55,
-      "medianPrice": 695.75,
+      "minPrice": 5.9,
+      "medianPrice": 605.0,
       "maxPrice": 1430.0,
       "currency": "CNY",
-      "availableCount": 27,
-      "lowestMerchant": "AI小墨（对接🐴：XIAOMO）",
+      "availableCount": 32,
+      "lowestMerchant": "Zz.naoy",
       "url": "https://aibuy.top/share/price/8f663b60bfb807e96b9cba0e"
     },
     {
@@ -595,19 +595,19 @@
       "maxPrice": 0.57,
       "currency": "CNY",
       "availableCount": 1,
-      "lowestMerchant": "【源头AI】充值一站式搞定",
+      "lowestMerchant": "一梦AI货源 招代理 对接吗yimeng",
       "url": "https://aibuy.top/share/price/8212f24935831ce8f118174c"
     },
     {
       "id": "d5d2c39667b61969931fa5d6",
       "name": "Kiro Pro 成品号",
       "category": "其他",
-      "minPrice": 56.65,
-      "medianPrice": 135.0,
+      "minPrice": 90.0,
+      "medianPrice": 150.0,
       "maxPrice": 274.5,
       "currency": "CNY",
-      "availableCount": 23,
-      "lowestMerchant": "小易AI",
+      "availableCount": 22,
+      "lowestMerchant": "小二",
       "url": "https://aibuy.top/share/price/d5d2c39667b61969931fa5d6"
     },
     {
@@ -667,7 +667,7 @@
       "maxPrice": 978.5,
       "currency": "CNY",
       "availableCount": 1,
-      "lowestMerchant": "壹号智连AI",
+      "lowestMerchant": "AIDP店铺",
       "url": "https://aibuy.top/share/price/239ca504e40b4bce5b928db7"
     },
     {
@@ -846,7 +846,7 @@
       "medianPrice": 2.96,
       "maxPrice": 157.5,
       "currency": "CNY",
-      "availableCount": 166,
+      "availableCount": 167,
       "lowestMerchant": "哈哈的小店【接马招代理】",
       "url": "https://aibuy.top/share/price/31c8c42d44acf9ce1d484921"
     },
@@ -909,7 +909,7 @@
       "fxRate": "6.7",
       "tiers": "all / pro / team / 5x / 20x",
       "stableVotes": 0,
-      "banVotes": 2,
+      "banVotes": 3,
       "url": "https://aibuy.top/share/paofu/pf_173-18088"
     },
     {
@@ -1089,7 +1089,7 @@
       "fxRate": "-",
       "tiers": "all / pro / ultra",
       "stableVotes": 0,
-      "banVotes": 12,
+      "banVotes": 13,
       "url": "https://aibuy.top/share/paofu/pf_g1"
     },
     {
