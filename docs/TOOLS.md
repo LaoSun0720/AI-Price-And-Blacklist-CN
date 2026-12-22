@@ -1,6 +1,6 @@
 # 🧰 AIBuy 精选实用 AI 工具导航
 
-> 最近同步：`2026-12-22 18:41 CST` ｜ 全站共收录 `481` 款实用工具，此处精选 Top `160` 款 ｜ 完整搜索与收藏：[**AIBuy 实用工具**](https://aibuy.top/?view=tools)
+> 最近同步：`2026-12-22 20:37 CST` ｜ 全站共收录 `481` 款实用工具，此处精选 Top `160` 款 ｜ 完整搜索与收藏：[**AIBuy 实用工具**](https://aibuy.top/?view=tools)
 
 ## AI 工具（21）
 
@@ -110,6 +110,14 @@
 | **CyberChef** | `gchq.github.io` | 免费 | 开源纯浏览器端数据编解码、加解密、压缩与格式分析工具箱，离线可用无广告。 | [详情 ↗](https://aibuy.top/share/tool/curated-cyberchef) |
 | **DBeaver** | `dbeaver.io` | 部分付费 | 跨平台通用数据库客户端，支持 PostgreSQL、MySQL、SQLite 等数十种数据库，社区版免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-dbeaver) |
 
+## 模型检测真伪（3）
+
+| 工具名称 | 官方域名 | 计费方式 | 简介 | 名片页 |
+| :--- | :--- | :---: | :--- | :---: |
+| **满血AI** | `manxue.ai` | 免费 | 提供糖果测试、检测导航和可疑样本参考，辅助判断 AI 模型是否存在降级或冒用。 | [详情 ↗](https://aibuy.top/share/tool/tool-manxue) |
+| **Artificial Analysis** | `artificialanalysis.ai` | 免费 | 独立 AI 模型性能、输出速度、延迟与价格基准评测榜单，客观对比主流模型与 API 供应商。 | [详情 ↗](https://aibuy.top/share/tool/curated-artificial-analysis) |
+| **Claude Detector** | `github.com` | 免费 | 开源 Claude API 中转掺假黑盒检测平台，内置 19 项自动探针甄别套壳与异常计费。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-claude-detector) |
+
 ## AI 编程（9）
 
 | 工具名称 | 官方域名 | 计费方式 | 简介 | 名片页 |
@@ -133,14 +141,6 @@
 | **璃月 UPI 提链** | `upi.liyue888.top` | 免费 | 用于生成或提取 AI 订阅支付链接的第三方工具，支持方式以站内说明为准。 | [详情 ↗](https://aibuy.top/share/tool/qq-b3a289bccf24) |
 | **Team Codex 提链** | `oaipay.12001234.xyz` | 免费 | 用于生成或提取 AI 订阅支付链接的第三方工具，支持方式以站内说明为准。 | [详情 ↗](https://aibuy.top/share/tool/qq-3f9ea0723925) |
 | **PayNexus 提链** | `helan.myaiapi.top` | 免费 | 用于生成或提取 AI 订阅支付链接的第三方工具，支持方式以站内说明为准。 | [详情 ↗](https://aibuy.top/share/tool/qq-ad32f7699ea8) |
-
-## 模型检测真伪（3）
-
-| 工具名称 | 官方域名 | 计费方式 | 简介 | 名片页 |
-| :--- | :--- | :---: | :--- | :---: |
-| **满血AI** | `manxue.ai` | 免费 | 提供糖果测试、检测导航和可疑样本参考，辅助判断 AI 模型是否存在降级或冒用。 | [详情 ↗](https://aibuy.top/share/tool/tool-manxue) |
-| **Artificial Analysis** | `artificialanalysis.ai` | 免费 | 独立 AI 模型性能、输出速度、延迟与价格基准评测榜单，客观对比主流模型与 API 供应商。 | [详情 ↗](https://aibuy.top/share/tool/curated-artificial-analysis) |
-| **Claude Detector** | `github.com` | 免费 | 开源 Claude API 中转掺假黑盒检测平台，内置 19 项自动探针甄别套壳与异常计费。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-claude-detector) |
 
 ## Agent Skills（5）
 
