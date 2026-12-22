@@ -1,0 +1,40 @@
+name: 🚨 投稿 AI 交易防骗避坑线索
+description: 曝光中转站跑路、黑号封禁、收款拉黑或虚假宣传渠道，经审核后将同步收录至 aibuy.top 诈骗曝光库与本仓库黑名单
+title: "[防骗曝光] 涉事平台/账号名 - 简述经过"
+labels: ["blacklist", "scam-report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > 💡 **更快审核方式**：直接在 [**AIBuy 诈骗曝光库（https://aibuy.top/?view=risk）**](https://aibuy.top/?view=risk) 在线投稿，支持直接上传多张聊天与转账截图并自动关联站内检索。
+  - type: input
+    id: account
+    attributes:
+      label: 涉事账号 / 网址域名
+      placeholder: 例如：微信号 / QQ / TG / 中转站域名
+    validations:
+      required: true
+  - type: dropdown
+    id: risk_type
+    attributes:
+      label: 风险类型
+      options:
+        - 中转站跑路 / 关站
+        - 收款跑路 / 不发货
+        - 黑号 / 找回 / 封号
+        - 货不对板 / 坐地起价
+        - 交易争议 / 拒不售后
+    validations:
+      required: true
+  - type: input
+    id: amount
+    attributes:
+      label: 涉及金额（可选）
+      placeholder: 例如：¥198
+  - type: textarea
+    id: details
+    attributes:
+      label: 详细经过与证据截图（可直接粘贴图片）
+      placeholder: 请客观描述交易时间、承诺内容、违约/跑路经过，并附上脱敏后的聊天与付款截图
+    validations:
+      required: true

@@ -1,0 +1,32 @@
+name: 💡 推荐收录 AI 比价商家 / 跑付台子 / 实用工具
+description: 推荐靠谱的 AI 订阅渠道、跑付号池或实用 AI 工具免费收录至 AIBuy（aibuy.top）
+title: "[收录推荐] 名称 - 类别"
+labels: ["submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > 🚀 商家或工具开发者也可直接前往 [**aibuy.top**](https://aibuy.top) 在线自助提交，或发送资料至 `support@aibuy.top`。
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 推荐类型
+      options:
+        - AI 比价库商家（自动同步价格）
+        - AI 跑付号池通道
+        - 实用 AI 工具导航
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: 官网或店铺链接
+      placeholder: https://...
+    validations:
+      required: true
+  - type: textarea
+    id: desc
+    attributes:
+      label: 补充说明（主营商品、优势或实测体验）
+    validations:
+      required: true
