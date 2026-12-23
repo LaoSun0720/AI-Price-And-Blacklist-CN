@@ -1,10 +1,10 @@
 {
   "source": "https://aibuy.top",
-  "updatedAt": "2026-12-24 00:15 CST",
+  "updatedAt": "2026-12-24 06:15 CST",
   "date": "2026-12-24",
   "stats": {
-    "specCount": 73,
-    "totalAvailableOffers": 4818,
+    "specCount": 74,
+    "totalAvailableOffers": 4826,
     "paofuCount": 26,
     "blacklistCount": 16,
     "toolCount": 481
@@ -15,11 +15,11 @@
       "name": "ChatGPT 普号",
       "category": "ChatGPT",
       "minPrice": 0.02,
-      "medianPrice": 1.12,
+      "medianPrice": 1.2,
       "maxPrice": 112.5,
       "currency": "CNY",
       "availableCount": 210,
-      "lowestMerchant": "球音AI—收藏店铺不迷路",
+      "lowestMerchant": "天天杂货铺",
       "url": "https://aibuy.top/share/price/7279cc22358b568d058502e2"
     },
     {
@@ -54,7 +54,7 @@
       "medianPrice": 55.0,
       "maxPrice": 2500.0,
       "currency": "CNY",
-      "availableCount": 576,
+      "availableCount": 572,
       "lowestMerchant": "AI小店-全网最低",
       "url": "https://aibuy.top/share/price/3e8050cea7782edbb6f780e1"
     },
@@ -75,7 +75,7 @@
       "name": "ChatGPT Pro 成品号",
       "category": "ChatGPT",
       "minPrice": 32.8,
-      "medianPrice": 782.0,
+      "medianPrice": 780.0,
       "maxPrice": 15500.0,
       "currency": "CNY",
       "availableCount": 276,
@@ -174,7 +174,7 @@
       "medianPrice": 170.0,
       "maxPrice": 240.0,
       "currency": "CNY",
-      "availableCount": 38,
+      "availableCount": 39,
       "lowestMerchant": "Aisou智充",
       "url": "https://aibuy.top/share/price/4d4cade2e889e33c27b50faa"
     },
@@ -183,10 +183,10 @@
       "name": "Claude Max 成品号",
       "category": "Claude",
       "minPrice": 380.0,
-      "medianPrice": 1888.0,
+      "medianPrice": 1900.0,
       "maxPrice": 21000.0,
       "currency": "CNY",
-      "availableCount": 121,
+      "availableCount": 122,
       "lowestMerchant": "壹号铺",
       "url": "https://aibuy.top/share/price/d6b8ff0c2f880f87affd282e"
     },
@@ -255,7 +255,7 @@
       "name": "Gemini Ultra 成品号",
       "category": "Gemini",
       "minPrice": 100.0,
-      "medianPrice": 700.0,
+      "medianPrice": 693.0,
       "maxPrice": 2300.0,
       "currency": "CNY",
       "availableCount": 102,
@@ -267,10 +267,10 @@
       "name": "Gemini Ultra 代充",
       "category": "Gemini",
       "minPrice": 213.99,
-      "medianPrice": 1130.0,
+      "medianPrice": 1074.0,
       "maxPrice": 1790.21,
       "currency": "CNY",
-      "availableCount": 162,
+      "availableCount": 169,
       "lowestMerchant": "还没想好",
       "url": "https://aibuy.top/share/price/7e2e659d027c3a30fd7cc024"
     },
@@ -283,7 +283,7 @@
       "maxPrice": 16.5,
       "currency": "CNY",
       "availableCount": 22,
-      "lowestMerchant": "幻境MirageAI",
+      "lowestMerchant": "FranklyBuilds的AI小店",
       "url": "https://aibuy.top/share/price/ab189cddcd492ecca09f3ea8"
     },
     {
@@ -294,7 +294,7 @@
       "medianPrice": 94.0,
       "maxPrice": 2261.0,
       "currency": "CNY",
-      "availableCount": 31,
+      "availableCount": 32,
       "lowestMerchant": "御風AI",
       "url": "https://aibuy.top/share/price/a39faabaf9e9b0e9d158cf85"
     },
@@ -342,7 +342,7 @@
       "medianPrice": 450.0,
       "maxPrice": 999.0,
       "currency": "CNY",
-      "availableCount": 25,
+      "availableCount": 23,
       "lowestMerchant": "AIZUIDIJIA｜AI 会员订阅",
       "url": "https://aibuy.top/share/price/751c3b1548316d7cbd089ec2"
     },
@@ -351,10 +351,10 @@
       "name": "SuperGrok 代充",
       "category": "Grok",
       "minPrice": 75.0,
-      "medianPrice": 698.0,
+      "medianPrice": 688.0,
       "maxPrice": 830.55,
       "currency": "CNY",
-      "availableCount": 46,
+      "availableCount": 47,
       "lowestMerchant": "棉被的ai小铺",
       "url": "https://aibuy.top/share/price/574dd0791749fe4c3c01c5cb"
     },
@@ -402,8 +402,8 @@
       "medianPrice": 0.15,
       "maxPrice": 130.0,
       "currency": "CNY",
-      "availableCount": 74,
-      "lowestMerchant": "天青优质",
+      "availableCount": 75,
+      "lowestMerchant": "an的小铺",
       "url": "https://aibuy.top/share/price/f3995c1f3676e3cb50b3a14a"
     },
     {
@@ -791,6 +791,18 @@
       "url": "https://aibuy.top/share/price/4ebed1b4511b9d1877173437"
     },
     {
+      "id": "c4e25a487c39de037da2e58f",
+      "name": "Perplexity 代充",
+      "category": "其他",
+      "minPrice": 139.99,
+      "medianPrice": 139.99,
+      "maxPrice": 139.99,
+      "currency": "CNY",
+      "availableCount": 1,
+      "lowestMerchant": "瑕蝶AI源头直供｜招代理对接XIADIE520|24h自动发货",
+      "url": "https://aibuy.top/share/price/c4e25a487c39de037da2e58f"
+    },
+    {
       "id": "94bc0f81933e497d9ae761d2",
       "name": "Runway 成品号",
       "category": "其他",
@@ -846,7 +858,7 @@
       "medianPrice": 2.96,
       "maxPrice": 157.5,
       "currency": "CNY",
-      "availableCount": 165,
+      "availableCount": 166,
       "lowestMerchant": "哈哈的小店【接马招代理】",
       "url": "https://aibuy.top/share/price/31c8c42d44acf9ce1d484921"
     },

@@ -1,7 +1,7 @@
 # 🔥 AI 订阅 / 账号实时底价对比 & 防骗避坑黑名单（每日自动更新）
 
 [![AIBuy 主站](https://img.shields.io/badge/AIBuy_实时网页版-aibuy.top-2563eb?style=flat-square)](https://aibuy.top)
-[![比价规格](https://img.shields.io/badge/在售比价规格-73_%E8%A7%84%E6%A0%BC-1d4ed8?style=flat-square)](https://aibuy.top/?view=deals)
+[![比价规格](https://img.shields.io/badge/在售比价规格-74_%E8%A7%84%E6%A0%BC-1d4ed8?style=flat-square)](https://aibuy.top/?view=deals)
 [![跑付号池](https://img.shields.io/badge/跑付号池监测-26_%E5%AE%B6-059669?style=flat-square)](https://aibuy.top/?view=paofu)
 [![防骗黑名单](https://img.shields.io/badge/防骗曝光档案-16_%E6%9D%A1-dc2626?style=flat-square)](https://aibuy.top/?view=risk)
 [![自动更新](https://img.shields.io/badge/自动同步-每_6_小时-475569?style=flat-square)](./data/latest.json)
@@ -9,13 +9,13 @@
 > 买 ChatGPT、Claude、Gemini、Grok 成品号/代充，或寻找 API 中转与跑付号池，最烦两件事：**同款差价差出一倍**、**付完款遇到跑路站**。
 > 本仓库由 [**AIBuy（aibuy.top）**](https://aibuy.top) 每 6 小时自动同步全网公开在售报价、跑付台子实时单价/稳定性投票及社区核验的防骗黑名单，**免登录免费查底价、下单前 10 秒查黑名单**。
 
-🕒 **最近同步时间**：`2026-12-24 00:15 CST` ｜ 📊 **当前聚合在售报价**：`4,818` 条 ｜ 🧰 **收录实用 AI 工具**：`481` 款
+🕒 **最近同步时间**：`2026-12-24 06:15 CST` ｜ 📊 **当前聚合在售报价**：`4,826` 条 ｜ 🧰 **收录实用 AI 工具**：`481` 款
 
 ## 🧭 快速入口（AIBuy 网页版实时交互）
 
 | 模块 | 核心用途 | 直达链接 | 仓库完整档案 |
 | :--- | :--- | :--- | :--- |
-| 💸 **AI 比价库** | ChatGPT / Claude / Gemini / Grok / Codex 全网实时比价与库存排序 | [进入比价库 ↗](https://aibuy.top/?view=deals) | [全部 73 规格表](./docs/PRICE_FULL.md) |
+| 💸 **AI 比价库** | ChatGPT / Claude / Gemini / Grok / Codex 全网实时比价与库存排序 | [进入比价库 ↗](https://aibuy.top/?view=deals) | [全部 74 规格表](./docs/PRICE_FULL.md) |
 | 🚨 **诈骗曝光黑名单** | 中转站跑路、黑号封禁、收款拉黑等真实案例与聊天/转账截图 | [核验黑名单 ↗](https://aibuy.top/?view=risk) | [完整避坑档案](./docs/BLACKLIST.md) |
 | ⚡ **AI 跑付号池** | Claude / GPT / Gemini 跑付通道带F/不带F单价、汇率与稳/掉号投票 | [查看跑付榜 ↗](https://aibuy.top/?view=paofu) | [全部 26 家台子](./docs/PAOFU.md) |
 | 🧰 **实用 AI 工具** | 官方大模型入口、代码助手、图像/音频与浏览器检测工具导航 | [浏览工具库 ↗](https://aibuy.top/?view=tools) | [精选工具清单](./docs/TOOLS.md) |
@@ -27,28 +27,28 @@
 
 | 分类 | 商品规格 | 全网最低价 | 市场中位价 | 最高参考价 | 在售渠道 | 当前最低价渠道 | 实时对比 |
 | :--- | :--- | :---: | :---: | :---: | :---: | :--- | :---: |
-| ChatGPT | **ChatGPT Plus 成品号** | **¥3.74** | ¥55 | ¥2500 | 576 家 | AI小店-全网最低 | [查全部渠道 ↗](https://aibuy.top/share/price/3e8050cea7782edbb6f780e1) |
+| ChatGPT | **ChatGPT Plus 成品号** | **¥3.74** | ¥55 | ¥2500 | 572 家 | AI小店-全网最低 | [查全部渠道 ↗](https://aibuy.top/share/price/3e8050cea7782edbb6f780e1) |
 | ChatGPT | **ChatGPT Plus 代充** | **¥2.12** | ¥125 | ¥1804 | 480 家 | 梦泽Ai | [查全部渠道 ↗](https://aibuy.top/share/price/23e14963a3f30dc9d3ec8fbd) |
-| ChatGPT | **ChatGPT Pro 成品号** | **¥32.8** | ¥782 | ¥15500 | 276 家 | AI大集市 | [查全部渠道 ↗](https://aibuy.top/share/price/ccd5e41005f8a346559981e1) |
+| ChatGPT | **ChatGPT Pro 成品号** | **¥32.8** | ¥780 | ¥15500 | 276 家 | AI大集市 | [查全部渠道 ↗](https://aibuy.top/share/price/ccd5e41005f8a346559981e1) |
 | ChatGPT | **ChatGPT Pro 代充** | **¥160** | ¥1050 | ¥8540 | 914 家 | 花生AI | [查全部渠道 ↗](https://aibuy.top/share/price/8819a10cd70d42fff8d230bc) |
 | ChatGPT | **ChatGPT Go 成品号** | **¥15.75** | ¥33 | ¥38.5 | 6 家 | 天才程序员，代理：j36cecfg | [查全部渠道 ↗](https://aibuy.top/share/price/1a400bf1c50c380adaac16a7) |
 | ChatGPT | **ChatGPT Go 代充** | **¥26** | ¥36.3 | ¥70 | 79 家 | jzai1688.com | [查全部渠道 ↗](https://aibuy.top/share/price/b38b2b47ceaf437181d7c59e) |
 | ChatGPT | **ChatGPT Team / Business 成品号** | **¥5.25** | ¥50 | ¥5200 | 187 家 | 一梦货源 | [查全部渠道 ↗](https://aibuy.top/share/price/f9f29735d3c58d1570d46277) |
-| ChatGPT | **ChatGPT 普号** | **¥0.02** | ¥1.12 | ¥112.5 | 210 家 | 球音AI—收藏店铺不迷路 | [查全部渠道 ↗](https://aibuy.top/share/price/7279cc22358b568d058502e2) |
+| ChatGPT | **ChatGPT 普号** | **¥0.02** | ¥1.2 | ¥112.5 | 210 家 | 天天杂货铺 | [查全部渠道 ↗](https://aibuy.top/share/price/7279cc22358b568d058502e2) |
 | ChatGPT | **Codex 官方点数 代充** | **¥55** | ¥75 | ¥88 | 16 家 | 各类低价对接汇总 | [查全部渠道 ↗](https://aibuy.top/share/price/b88afc142b9000e4a8237ee1) |
 | Claude | **Claude Pro 成品号** | **¥89** | ¥313 | ¥3800 | 97 家 | 棉被的ai小铺 | [查全部渠道 ↗](https://aibuy.top/share/price/ebfa81fd4e9f544bad3aee1b) |
-| Claude | **Claude Pro 代充** | **¥128** | ¥170 | ¥240 | 38 家 | Aisou智充 | [查全部渠道 ↗](https://aibuy.top/share/price/4d4cade2e889e33c27b50faa) |
-| Claude | **Claude Max 成品号** | **¥380** | ¥1888 | ¥21000 | 121 家 | 壹号铺 | [查全部渠道 ↗](https://aibuy.top/share/price/d6b8ff0c2f880f87affd282e) |
+| Claude | **Claude Pro 代充** | **¥128** | ¥170 | ¥240 | 39 家 | Aisou智充 | [查全部渠道 ↗](https://aibuy.top/share/price/4d4cade2e889e33c27b50faa) |
+| Claude | **Claude Max 成品号** | **¥380** | ¥1900 | ¥21000 | 122 家 | 壹号铺 | [查全部渠道 ↗](https://aibuy.top/share/price/d6b8ff0c2f880f87affd282e) |
 | Claude | **Claude Max 代充** | **¥463.5** | ¥1307.9 | ¥2300 | 94 家 | AI工具大全 | [查全部渠道 ↗](https://aibuy.top/share/price/380b47a4ef83ea68f6857f13) |
 | Claude | **Claude Team 成品号** | **¥143.75** | ¥1210 | ¥1999 | 23 家 | AIBuy 自营 | [查全部渠道 ↗](https://aibuy.top/share/price/90eb1c49fcb20b357cd40ec4) |
 | Claude | **Claude 普号** | **¥1** | ¥18.75 | ¥14375 | 89 家 | Claude Pro独享席位·Claude… | [查全部渠道 ↗](https://aibuy.top/share/price/1cce234bcb9272410c3f4fbf) |
 | Gemini | **Gemini Pro 成品号** | **¥3.5** | ¥77 | ¥1207 | 104 家 | 老霖出海账号商城 | [查全部渠道 ↗](https://aibuy.top/share/price/564953cb34cfef194f8a0d2f) |
-| Gemini | **Gemini Ultra 成品号** | **¥100** | ¥700 | ¥2300 | 102 家 | Ai小牛 | [查全部渠道 ↗](https://aibuy.top/share/price/270cd5ff604057dfd8cde2fe) |
+| Gemini | **Gemini Ultra 成品号** | **¥100** | ¥693 | ¥2300 | 102 家 | Ai小牛 | [查全部渠道 ↗](https://aibuy.top/share/price/270cd5ff604057dfd8cde2fe) |
 | Gemini | **Gemini 普号** | **¥3** | ¥45 | ¥456.5 | 40 家 | 奶龙小屋 | [查全部渠道 ↗](https://aibuy.top/share/price/25a95b17eeda13631639ee85) |
-| Grok | **Grok 普号** | **¥0.01** | ¥0.5 | ¥16.5 | 22 家 | 幻境MirageAI | [查全部渠道 ↗](https://aibuy.top/share/price/ab189cddcd492ecca09f3ea8) |
-| 接码 | **OpenAI 接码** | **¥0.02** | ¥2.96 | ¥157.5 | 165 家 | 哈哈的小店【接马招代理】 | [查全部渠道 ↗](https://aibuy.top/share/price/31c8c42d44acf9ce1d484921) |
+| Grok | **Grok 普号** | **¥0.01** | ¥0.5 | ¥16.5 | 22 家 | FranklyBuilds的AI小店 | [查全部渠道 ↗](https://aibuy.top/share/price/ab189cddcd492ecca09f3ea8) |
+| Gemini | **Gemini Ultra 代充** | **¥213.99** | ¥1074 | ¥1790.21 | 169 家 | 还没想好 | [查全部渠道 ↗](https://aibuy.top/share/price/7e2e659d027c3a30fd7cc024) |
 
-> 📌 以上仅展示最热门的 20 个规格，查看 **全部 73 个规格**（含 Codex、邮箱、接码及细分档位）请打开 👉 [**`docs/PRICE_FULL.md`**](./docs/PRICE_FULL.md) 或前往 [**AIBuy 网页版比价库**](https://aibuy.top/?view=deals) 按价格/库存实时筛选。
+> 📌 以上仅展示最热门的 20 个规格，查看 **全部 74 个规格**（含 Codex、邮箱、接码及细分档位）请打开 👉 [**`docs/PRICE_FULL.md`**](./docs/PRICE_FULL.md) 或前往 [**AIBuy 网页版比价库**](https://aibuy.top/?view=deals) 按价格/库存实时筛选。
 
 ---
 
@@ -106,6 +106,7 @@
 
 | 类型 | 分类 | 标题 | 发布者 | 日期 | 详情 |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| `求购` | 成品号 / 代充 | 找靠谱长期号商，可以长期合作稳定的，一手货源，需要Gemini，Gpt，Claude.我是中转… | alltokens | 2026-12-23 | [查看原帖 ↗](https://aibuy.top/share/post/10067) |
 | `供应` | 成品号 / 代充 | 【GPT 源头代充】 | WtHpd? | 2026-12-22 | [查看原帖 ↗](https://aibuy.top/share/post/10066) |
 | `供应` | API / Token | gpt婆j0.18x,过cyber，gpt-蓝队; | xujs | 2026-12-20 | [查看原帖 ↗](https://aibuy.top/share/post/10065) |
 | `供应` | API / Token | GPT-6.3-Astra｜0.02x 有量0.01甚至0.008 | 词元君 | 2026-12-13 | [查看原帖 ↗](https://aibuy.top/share/post/10063) |
@@ -115,7 +116,6 @@
 | `求购` | API / Token | 收 oai官key azgpt 能蒸馏的不能蒸馏的都要 | xgood | 2026-12-11 | [查看原帖 ↗](https://aibuy.top/share/post/10057) |
 | `供应` | API / Token | ccmax 0注现签源头（不返时间戳），满血企业蒸馏，有需要联系 | k9s | 2026-12-10 | [查看原帖 ↗](https://aibuy.top/share/post/10056) |
 | `供应` | API / Token | https://luoyexia.top/ | 落叶API | 2026-12-10 | [查看原帖 ↗](https://aibuy.top/share/post/10055) |
-| `求购` | API / Token | 来个源头的gpt中转，可看号池的一天10B的量 | gpt大王 | 2026-12-10 | [查看原帖 ↗](https://aibuy.top/share/post/10054) |
 
 ---
 
