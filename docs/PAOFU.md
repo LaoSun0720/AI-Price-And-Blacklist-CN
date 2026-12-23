@@ -1,6 +1,6 @@
 # ⚡ AI 跑付号池完整目录与实时报价
 
-> 最近同步：`2026-12-23 06:16 CST` ｜ 共 `25` 家已收录通道 ｜ 实时投票与最新情报：[**AIBuy 跑付台子**](https://aibuy.top/?view=paofu)
+> 最近同步：`2026-12-23 12:16 CST` ｜ 共 `25` 家已收录通道 ｜ 实时投票与最新情报：[**AIBuy 跑付台子**](https://aibuy.top/?view=paofu)
 
 | 台子名称 | 模型 | 任务类型 | 参考单价 | 汇率 | 支持档位 | 限制说明 | 社区投票 | 详情 |
 | :--- | :---: | :---: | :--- | :---: | :--- | :--- | :---: | :---: |
@@ -12,7 +12,7 @@
 | **supper** | Claude | 蒸馏 | 单价 3.9r/刀 | - | all / pro / team / 5x / 20x | 无限制上号 | 🟢0 / 🔴1 | [查看 ↗](https://aibuy.top/share/paofu/pf_supper) |
 | **S1** | Claude | 蒸馏 | 带F 2.5r/刀 · 不带F 2.1r/刀 | 6.7 | all / pro / team / 5x / 20x | 无限制上号 | 🟢0 / 🔴0 | [查看 ↗](https://aibuy.top/share/paofu/pf_s1) |
 | **202-8098** | Claude | 速刷 | 单价 2.8r/刀 | 6.75 | all / pro / team / 5x / 20x | 无限制上号 | 🟢0 / 🔴0 | [查看 ↗](https://aibuy.top/share/paofu/pf_202-8098) |
-| **腾讯内部** | Claude | Coding | 单价 1.6r/刀 | 6.7 | 20x | 仅限 20x | 🟢0 / 🔴1 | [查看 ↗](https://aibuy.top/share/paofu/pf_crest) |
+| **腾讯内部** | Claude | Coding | 单价 1.6r/刀 | 6.7 | 20x | 仅限 20x | 🟢0 / 🔴2 | [查看 ↗](https://aibuy.top/share/paofu/pf_crest) |
 | **熊猫** | Claude | Coding | 单价 1.9r/刀 | - | pro / 5x / 20x | 可上 Pro / 5x / 20x | 🟢0 / 🔴0 | [查看 ↗](https://aibuy.top/share/paofu/pf_panda) |
 | **d5** | Claude | Coding | 单价 2.4r/刀 | 6.75 | all / pro / team / 5x / 20x | 无限制上号 | 🟢0 / 🔴0 | [查看 ↗](https://aibuy.top/share/paofu/pf_d5) |
 | **upcc** | Claude | Coding | 单价 2.3r/刀 | - | all / pro / team / 5x / 20x | Coding 通道 | 🟢0 / 🔴0 | [查看 ↗](https://aibuy.top/share/paofu/pf_upcc) |
