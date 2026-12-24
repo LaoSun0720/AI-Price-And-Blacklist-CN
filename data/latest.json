@@ -1,11 +1,11 @@
 {
   "source": "https://aibuy.top",
-  "updatedAt": "2026-12-24 21:16 CST",
+  "updatedAt": "2026-12-24 21:30 CST",
   "date": "2026-12-24",
   "stats": {
     "specCount": 73,
     "totalAvailableOffers": 4819,
-    "paofuCount": 27,
+    "paofuCount": 26,
     "blacklistCount": 16,
     "toolCount": 481
   },
@@ -18,8 +18,8 @@
       "medianPrice": 1.13,
       "maxPrice": 112.5,
       "currency": "CNY",
-      "availableCount": 207,
-      "lowestMerchant": "一梦AI货源 招代理 对接吗yimeng",
+      "availableCount": 208,
+      "lowestMerchant": "an的小铺",
       "url": "https://aibuy.top/share/price/7279cc22358b568d058502e2"
     },
     {
@@ -54,7 +54,7 @@
       "medianPrice": 55.0,
       "maxPrice": 2500.0,
       "currency": "CNY",
-      "availableCount": 571,
+      "availableCount": 570,
       "lowestMerchant": "AI小店-全网最低",
       "url": "https://aibuy.top/share/price/3e8050cea7782edbb6f780e1"
     },
@@ -102,7 +102,7 @@
       "medianPrice": 50.0,
       "maxPrice": 5200.0,
       "currency": "CNY",
-      "availableCount": 190,
+      "availableCount": 188,
       "lowestMerchant": "一梦货源",
       "url": "https://aibuy.top/share/price/f9f29735d3c58d1570d46277"
     },
@@ -159,10 +159,10 @@
       "name": "Claude Pro 成品号",
       "category": "Claude",
       "minPrice": 89.0,
-      "medianPrice": 313.0,
+      "medianPrice": 318.0,
       "maxPrice": 3800.0,
       "currency": "CNY",
-      "availableCount": 97,
+      "availableCount": 96,
       "lowestMerchant": "棉被的ai小铺",
       "url": "https://aibuy.top/share/price/ebfa81fd4e9f544bad3aee1b"
     },
@@ -183,7 +183,7 @@
       "name": "Claude Max 成品号",
       "category": "Claude",
       "minPrice": 380.0,
-      "medianPrice": 1900.0,
+      "medianPrice": 1888.0,
       "maxPrice": 21000.0,
       "currency": "CNY",
       "availableCount": 121,
@@ -246,7 +246,7 @@
       "medianPrice": 132.5,
       "maxPrice": 1320.0,
       "currency": "CNY",
-      "availableCount": 125,
+      "availableCount": 126,
       "lowestMerchant": "AIBuy 自营",
       "url": "https://aibuy.top/share/price/fc897b98ac9928181f91bb03"
     },
@@ -399,11 +399,11 @@
       "name": "Outlook / Hotmail 邮箱",
       "category": "邮箱",
       "minPrice": 0.02,
-      "medianPrice": 0.17,
+      "medianPrice": 0.13,
       "maxPrice": 130.0,
       "currency": "CNY",
-      "availableCount": 74,
-      "lowestMerchant": "拥抱AI",
+      "availableCount": 77,
+      "lowestMerchant": "口粮Mail",
       "url": "https://aibuy.top/share/price/f3995c1f3676e3cb50b3a14a"
     },
     {
@@ -846,7 +846,7 @@
       "medianPrice": 2.96,
       "maxPrice": 157.5,
       "currency": "CNY",
-      "availableCount": 167,
+      "availableCount": 166,
       "lowestMerchant": "哈哈的小店【接马招代理】",
       "url": "https://aibuy.top/share/price/31c8c42d44acf9ce1d484921"
     },
@@ -1106,7 +1106,7 @@
     },
     {
       "slug": "pf-bb42fb",
-      "name": "美团",
+      "name": "美团（袋鼠）",
       "model": "Gemini",
       "task": "蒸馏",
       "rateText": "单价 1.9r/刀",
@@ -1115,18 +1115,6 @@
       "stableVotes": 0,
       "banVotes": 0,
       "url": "https://aibuy.top/share/paofu/pf_pf-bb42fb"
-    },
-    {
-      "slug": "pf-e87e8b",
-      "name": "袋鼠",
-      "model": "Gemini",
-      "task": "蒸馏",
-      "rateText": "单价 1.9r/刀",
-      "fxRate": "6.7",
-      "tiers": "all / pro / ultra",
-      "stableVotes": 0,
-      "banVotes": 0,
-      "url": "https://aibuy.top/share/paofu/pf_pf-e87e8b"
     },
     {
       "slug": "107-3000",
