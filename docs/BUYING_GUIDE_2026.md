@@ -1,6 +1,6 @@
 # 📖 2026 国内购买与充值 ChatGPT Plus、Claude Pro/Max (Claude Code)、Cursor Pro、Gemini 省钱避坑全攻略
 
-> 更新时间：`2026-12-25 22:48 CST` ｜ 实时比价数据源：[**AIBuy 全网 AI 比价库（aibuy.top）**](https://aibuy.top/?view=deals)
+> 更新时间：`2026-12-25 23:05 CST` ｜ 实时比价数据源：[**AIBuy 全网 AI 比价库（aibuy.top）**](https://aibuy.top/?view=deals)
 
 自从 **WildCard（野卡）**、**FomePay** 等虚拟信用卡先后停服后，国内开发者与 AI 用户最常搜的问题就是：**没有国外信用卡怎么充值 ChatGPT Plus / Claude Pro / Cursor Pro 最便宜又不踩坑？独享成品号、老号代充、合租拼车到底该选哪个？**
 

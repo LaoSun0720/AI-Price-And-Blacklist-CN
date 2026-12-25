@@ -1,8 +1,8 @@
 {
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "source": "https://aibuy.top",
   "mcpServer": "https://mcp.aibuy.top/download",
-  "updatedAt": "2026-12-25 22:48 CST",
+  "updatedAt": "2026-12-25 23:05 CST",
   "date": "2026-12-25",
   "stats": {
     "specCount": 58,
@@ -80,8 +80,8 @@
       "medianPrice": 160.0,
       "availableCount": 6,
       "cleanLowestMerchant": "卡卡AI",
-      "priceDelta": -8.0,
-      "trendText": "🟢 ↓¥8",
+      "priceDelta": 0.0,
+      "trendText": "➖ 持平",
       "url": "https://aibuy.top/share/price/ebfa81fd4e9f544bad3aee1b"
     },
     {
@@ -178,8 +178,8 @@
       "medianPrice": 226.6,
       "availableCount": 11,
       "cleanLowestMerchant": "X AI 【对接 X-AI-888】",
-      "priceDelta": -8.47,
-      "trendText": "🟢 ↓¥8.47",
+      "priceDelta": 0.0,
+      "trendText": "➖ 持平",
       "url": "https://aibuy.top/share/price/270cd5ff604057dfd8cde2fe"
     },
     {
@@ -192,8 +192,8 @@
       "medianPrice": 24.8,
       "availableCount": 14,
       "cleanLowestMerchant": "AI小店",
-      "priceDelta": 6.53,
-      "trendText": "🔺 +¥6.53",
+      "priceDelta": 0.0,
+      "trendText": "➖ 持平",
       "url": "https://aibuy.top/share/price/f9f29735d3c58d1570d46277"
     },
     {
@@ -444,8 +444,8 @@
       "availableCount": 14,
       "cleanLowestMerchant": "AI小店",
       "lowestMerchant": "AI小店",
-      "priceDelta": 6.53,
-      "trendText": "🔺 +¥6.53",
+      "priceDelta": 0.0,
+      "trendText": "➖ 持平",
       "url": "https://aibuy.top/share/price/f9f29735d3c58d1570d46277"
     },
     {
@@ -501,8 +501,8 @@
       "availableCount": 6,
       "cleanLowestMerchant": "卡卡AI",
       "lowestMerchant": "卡卡AI",
-      "priceDelta": -8.0,
-      "trendText": "🟢 ↓¥8",
+      "priceDelta": 0.0,
+      "trendText": "➖ 持平",
       "url": "https://aibuy.top/share/price/ebfa81fd4e9f544bad3aee1b"
     },
     {
@@ -653,8 +653,8 @@
       "availableCount": 11,
       "cleanLowestMerchant": "X AI 【对接 X-AI-888】",
       "lowestMerchant": "X AI 【对接 X-AI-888】",
-      "priceDelta": -8.47,
-      "trendText": "🟢 ↓¥8.47",
+      "priceDelta": 0.0,
+      "trendText": "➖ 持平",
       "url": "https://aibuy.top/share/price/270cd5ff604057dfd8cde2fe"
     },
     {
@@ -672,8 +672,8 @@
       "availableCount": 8,
       "cleanLowestMerchant": "汤姆AI源头专卖的小店",
       "lowestMerchant": "汤姆AI源头专卖的小店",
-      "priceDelta": -20.79,
-      "trendText": "🟢 ↓¥20.79",
+      "priceDelta": 0.0,
+      "trendText": "➖ 持平",
       "url": "https://aibuy.top/share/price/7e2e659d027c3a30fd7cc024"
     },
     {
@@ -710,8 +710,8 @@
       "availableCount": 5,
       "cleanLowestMerchant": "稳中求胜",
       "lowestMerchant": "稳中求胜",
-      "priceDelta": -13.0,
-      "trendText": "🟢 ↓¥13",
+      "priceDelta": 0.0,
+      "trendText": "➖ 持平",
       "url": "https://aibuy.top/share/price/a39faabaf9e9b0e9d158cf85"
     },
     {
@@ -748,8 +748,8 @@
       "availableCount": 3,
       "cleanLowestMerchant": "真的不赚钱，就为了交个朋友",
       "lowestMerchant": "真的不赚钱，就为了交个朋友",
-      "priceDelta": -8.71,
-      "trendText": "🟢 ↓¥8.71",
+      "priceDelta": 0.0,
+      "trendText": "➖ 持平",
       "url": "https://aibuy.top/share/price/8217598c6b478b719f4e7b8c"
     },
     {
@@ -1280,8 +1280,8 @@
       "availableCount": 2,
       "cleanLowestMerchant": "汤姆AI源头专卖的小店",
       "lowestMerchant": "汤姆AI源头专卖的小店",
-      "priceDelta": -7.21,
-      "trendText": "🟢 ↓¥7.21",
+      "priceDelta": 0.0,
+      "trendText": "➖ 持平",
       "url": "https://aibuy.top/share/price/c4e25a487c39de037da2e58f"
     },
     {
