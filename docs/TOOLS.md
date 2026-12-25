@@ -1,6 +1,6 @@
 # 🧰 AIBuy 实用 AI 工具完整导航大全（全站 481 款）
 
-> 最近同步：`2026-12-26 00:15 CST` ｜ 全站共收录 `481` 款实用 AI 工具（对话大模型 / AI 编程 / AI 视频 / AI 绘画 / 语音音乐 / Agent 自动化 / 学术办公）｜ 在线检索：[**AIBuy 实用工具**](https://aibuy.top/?view=tools)
+> 最近同步：`2026-12-26 06:16 CST` ｜ 全站共收录 `481` 款实用 AI 工具（对话大模型 / AI 编程 / AI 视频 / AI 绘画 / 语音音乐 / Agent 自动化 / 学术办公）｜ 在线检索：[**AIBuy 实用工具**](https://aibuy.top/?view=tools)
 
 ## AI 工具（34）
 
@@ -161,10 +161,10 @@
 | **LINUX SB** | `linux.sb` | 免费 | 技术与互联网话题交流社区，浏览讨论和用户分享的资源信息。 | [详情 ↗](https://aibuy.top/share/tool/catalog-223b96a3a3ee0bc9de) |
 | **Reddit** | `reddit.com` | 免费 | 按兴趣主题组织的社区平台，浏览讨论、分享内容并参与技术与生活话题。 | [详情 ↗](https://aibuy.top/share/tool/catalog-5e32528bd231ceb8f8) |
 | **NodeSeek** | `nodeseek.com` | 免费 | 中文服务器、VPS、网络线路与自托管技术交流社区。 | [详情 ↗](https://aibuy.top/share/tool/curated-nodeseek) |
+| **V2EX** | `v2ex.com` | 免费 | 老牌中文开发者与创意工作者社区，讨论编程、服务器、AI 工具与独立产品。 | [详情 ↗](https://aibuy.top/share/tool/curated-v2ex) |
 | **小众软件** | `appinn.com` | 免费 | 专注发掘免费、小巧、实用与开源软件的中文工具分享与交流社区。 | [详情 ↗](https://aibuy.top/share/tool/curated-appinn) |
 | **Hacker News** | `news.ycombinator.com` | 免费 | Y Combinator 旗下极简无广告科技社区，聚合前沿 AI、开源项目与工程深度讨论。 | [详情 ↗](https://aibuy.top/share/tool/curated-hacker-news) |
 | **HelloGitHub** | `hellogithub.com` | 免费 | 面向中文开发者的开源项目月刊与精选社区，持续发掘有趣且实用的 GitHub 宝藏项目。 | [详情 ↗](https://aibuy.top/share/tool/curated-hellogithub) |
-| **V2EX** | `v2ex.com` | 免费 | 老牌中文开发者与创意工作者社区，讨论编程、服务器、AI 工具与独立产品。 | [详情 ↗](https://aibuy.top/share/tool/curated-v2ex) |
 
 ## 开发工具（26）
 
