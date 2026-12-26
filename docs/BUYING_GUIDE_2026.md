@@ -1,6 +1,6 @@
 # 📖 2026 国内购买与充值 ChatGPT Plus、Claude Pro/Max (Claude Code)、Cursor Pro、Gemini 省钱避坑全攻略
 
-> 更新时间：`2026-12-26 23:17 CST` ｜ 实时比价数据源：[**AIBuy 全网 AI 比价库（aibuy.top）**](https://aibuy.top/?view=deals)
+> 更新时间：`2026-12-27 00:15 CST` ｜ 实时比价数据源：[**AIBuy 全网 AI 比价库（aibuy.top）**](https://aibuy.top/?view=deals)
 
 自从 **WildCard（野卡）**、**FomePay** 等虚拟信用卡先后停服后，国内开发者与 AI 用户最常搜的问题就是：**没有国外信用卡怎么充值 ChatGPT Plus / Claude Pro / Cursor Pro 最便宜又不踩坑？独享成品号、老号代充、合租拼车到底该选哪个？**
 
@@ -10,21 +10,21 @@
 
 | 热门 AI 会员 / 账号规格 | 今日全网去噪最低价 | 市场中位价 | 在售店铺数 | 当前最低价店铺 | 实时库存对比 |
 | :--- | :---: | :---: | :---: | :--- | :---: |
-| **ChatGPT Plus 成品号** | **¥60** | ¥60 | 5 家 | Cobra | [比价直达 ↗](https://aibuy.top/share/price/3e8050cea7782edbb6f780e1) |
+| **ChatGPT Plus 成品号** | **¥60** | ¥60 | 6 家 | Cobra | [比价直达 ↗](https://aibuy.top/share/price/3e8050cea7782edbb6f780e1) |
 | **ChatGPT Plus 代充** | **¥107** | ¥108 | 7 家 | 王哈哈Ai | [比价直达 ↗](https://aibuy.top/share/price/23e14963a3f30dc9d3ec8fbd) |
 | **ChatGPT Pro 成品号** | **¥570** | ¥1017 | 31 家 | La ai | [比价直达 ↗](https://aibuy.top/share/price/ccd5e41005f8a346559981e1) |
-| **ChatGPT Pro 代充** | **¥582** | ¥965.79 | 38 家 | 王哈哈Ai | [比价直达 ↗](https://aibuy.top/share/price/8819a10cd70d42fff8d230bc) |
+| **ChatGPT Pro 代充** | **¥582** | ¥964.77 | 37 家 | 王哈哈Ai | [比价直达 ↗](https://aibuy.top/share/price/8819a10cd70d42fff8d230bc) |
 | **Claude Pro 成品号** | **¥152** | ¥160 | 5 家 | 卡卡AI | [比价直达 ↗](https://aibuy.top/share/price/ebfa81fd4e9f544bad3aee1b) |
 | **Claude Pro 代充** | **¥128** | ¥142 | 10 家 | Aisou智充 | [比价直达 ↗](https://aibuy.top/share/price/4d4cade2e889e33c27b50faa) |
 | **Claude Max 成品号** | **¥1028** | ¥1287.5 | 8 家 | AI低价源头站 | [比价直达 ↗](https://aibuy.top/share/price/d6b8ff0c2f880f87affd282e) |
 | **Claude Max 代充** | **¥720** | ¥1450 | 18 家 | Aisou智充 | [比价直达 ↗](https://aibuy.top/share/price/380b47a4ef83ea68f6857f13) |
 | **Cursor 成品号** | **¥92.11** | ¥190 | 5 家 | 奶小崽专卖小铺 | [比价直达 ↗](https://aibuy.top/share/price/8f663b60bfb807e96b9cba0e) |
 | **Cursor 普号** | **¥0.8** | ¥2 | 4 家 | 海海星星AI | [比价直达 ↗](https://aibuy.top/share/price/1006410c4001379007533ead) |
-| **Gemini Pro 成品号** | **¥50.88** | ¥51.4 | 4 家 | 土豆AI小铺 | [比价直达 ↗](https://aibuy.top/share/price/564953cb34cfef194f8a0d2f) |
-| **Gemini Ultra 成品号** | **¥150** | ¥382.5 | 14 家 | Claude Pro独享席位·Claude… | [比价直达 ↗](https://aibuy.top/share/price/270cd5ff604057dfd8cde2fe) |
-| **ChatGPT Team / Business 成品号** | **¥14.06** | ¥14.73 | 12 家 | FranklyBuilds的AI小店 | [比价直达 ↗](https://aibuy.top/share/price/f9f29735d3c58d1570d46277) |
+| **Gemini Pro 成品号** | **¥50.88** | ¥51.4 | 5 家 | 土豆AI小铺 | [比价直达 ↗](https://aibuy.top/share/price/564953cb34cfef194f8a0d2f) |
+| **Gemini Ultra 成品号** | **¥150** | ¥200 | 14 家 | Claude Pro独享席位·Claude… | [比价直达 ↗](https://aibuy.top/share/price/270cd5ff604057dfd8cde2fe) |
+| **ChatGPT Team / Business 成品号** | **¥14.06** | ¥16.25 | 10 家 | FranklyBuilds的AI小店 | [比价直达 ↗](https://aibuy.top/share/price/f9f29735d3c58d1570d46277) |
 | **Claude Team 成品号** | **¥411.2** | ¥1089.74 | 8 家 | 小鸟 ai | [比价直达 ↗](https://aibuy.top/share/price/90eb1c49fcb20b357cd40ec4) |
-| **ChatGPT Go 代充** | **¥27.89** | ¥28.96 | 9 家 | 叮当猫ai 官方直充 有保障 | [比价直达 ↗](https://aibuy.top/share/price/b38b2b47ceaf437181d7c59e) |
+| **ChatGPT Go 代充** | **¥27.76** | ¥28.96 | 10 家 | 汪汪AI【源头批发商】欢迎企业和代理对接 | [比价直达 ↗](https://aibuy.top/share/price/b38b2b47ceaf437181d7c59e) |
 | **Codex 官方点数 卡密** | **¥75** | ¥75 | 1 家 | AI源头批发旗舰店 | [比价直达 ↗](https://aibuy.top/share/price/194980c5721f0a3ea085c587) |
 
 ## 二、代充（充自己号）vs 独享成品号 vs 共享合租号 怎么选？

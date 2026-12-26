@@ -1,6 +1,6 @@
 # 💻 2026 AI 编程工具省钱订阅与防封指南：Claude Pro / Claude Max 20x (Claude Code) vs Cursor Pro vs Windsurf / Copilot
 
-> 更新时间：`2026-12-26 23:17 CST` ｜ 实时底价对比：[**AIBuy AI 编程账号比价库**](https://aibuy.top/?view=deals) ｜ 开发者 AI 工具库：[**aibuy.top/?view=tools**](https://aibuy.top/?view=tools)
+> 更新时间：`2026-12-27 00:15 CST` ｜ 实时底价对比：[**AIBuy AI 编程账号比价库**](https://aibuy.top/?view=deals) ｜ 开发者 AI 工具库：[**aibuy.top/?view=tools**](https://aibuy.top/?view=tools)
 
 针对使用 **Claude Code CLI**、**Cursor Pro**、**Windsurf**、**GitHub Copilot**、**Cline / Roo Code**、**Trae**、**Augment Code**、**v0 / Bolt.new / Lovable** 的程序员与独立开发者，实时汇总全网独享账号、正规代充及原生 Coding API 源头行情。
 
@@ -9,16 +9,16 @@
 | 编程订阅 / 账号规格 | 去噪真实底价 | 日涨跌 | 市场中位价 | 在售店铺 | 当前最低价店铺 | 实时比价 |
 | :--- | :---: | :---: | :---: | :---: | :--- | :---: |
 | **Codex 官方点数 卡密** | **¥75** | ➖ 持平 | ¥75 | 1 家 | AI源头批发旗舰店 | [对比全部报价 ↗](https://aibuy.top/share/price/194980c5721f0a3ea085c587) |
-| **Claude 普号** | **¥1.03** | ➖ 持平 | ¥1.84 | 8 家 | 老白AI | [对比全部报价 ↗](https://aibuy.top/share/price/1cce234bcb9272410c3f4fbf) |
+| **Claude 普号** | **¥1.03** | ➖ 持平 | ¥1.8 | 8 家 | 老白AI | [对比全部报价 ↗](https://aibuy.top/share/price/1cce234bcb9272410c3f4fbf) |
 | **Claude Pro 成品号** | **¥152** | ➖ 持平 | ¥160 | 5 家 | 卡卡AI | [对比全部报价 ↗](https://aibuy.top/share/price/ebfa81fd4e9f544bad3aee1b) |
-| **Claude Pro 代充** | **¥128** | 🟢 ↓¥10 | ¥142 | 10 家 | Aisou智充 | [对比全部报价 ↗](https://aibuy.top/share/price/4d4cade2e889e33c27b50faa) |
+| **Claude Pro 代充** | **¥128** | ➖ 持平 | ¥142 | 10 家 | Aisou智充 | [对比全部报价 ↗](https://aibuy.top/share/price/4d4cade2e889e33c27b50faa) |
 | **Claude Max 成品号** | **¥1028** | ➖ 持平 | ¥1287.5 | 8 家 | AI低价源头站 | [对比全部报价 ↗](https://aibuy.top/share/price/d6b8ff0c2f880f87affd282e) |
 | **Claude Max 代充** | **¥720** | ➖ 持平 | ¥1450 | 18 家 | Aisou智充 | [对比全部报价 ↗](https://aibuy.top/share/price/380b47a4ef83ea68f6857f13) |
 | **Claude Team 成品号** | **¥411.2** | ➖ 持平 | ¥1089.74 | 8 家 | 小鸟 ai | [对比全部报价 ↗](https://aibuy.top/share/price/90eb1c49fcb20b357cd40ec4) |
 | **Cursor 普号** | **¥0.8** | ➖ 持平 | ¥2 | 4 家 | 海海星星AI | [对比全部报价 ↗](https://aibuy.top/share/price/1006410c4001379007533ead) |
-| **Cursor 成品号** | **¥92.11** | 🔺 +¥22.11 | ¥190 | 5 家 | 奶小崽专卖小铺 | [对比全部报价 ↗](https://aibuy.top/share/price/8f663b60bfb807e96b9cba0e) |
+| **Cursor 成品号** | **¥92.11** | ➖ 持平 | ¥190 | 5 家 | 奶小崽专卖小铺 | [对比全部报价 ↗](https://aibuy.top/share/price/8f663b60bfb807e96b9cba0e) |
 | **GitHub Copilot Pro 代充** | **¥76.07** | ➖ 持平 | ¥76.07 | 1 家 | 独角兽AI阵地 | [对比全部报价 ↗](https://aibuy.top/share/price/5d80e96cd6113f560dc04846) |
-| **Claude 接码** | **¥1.03** | ➖ 持平 | ¥1.03 | 3 家 | OpcAi_Family 分销码【opca… | [对比全部报价 ↗](https://aibuy.top/share/price/fdd85738c142f654afe698e5) |
+| **Claude 接码** | **¥1.03** | ➖ 持平 | ¥1.03 | 3 家 | 狗儿 | [对比全部报价 ↗](https://aibuy.top/share/price/fdd85738c142f654afe698e5) |
 
 ## 二、Claude Code / Cursor 选型与 Anthropic 防封号核心技巧
 
