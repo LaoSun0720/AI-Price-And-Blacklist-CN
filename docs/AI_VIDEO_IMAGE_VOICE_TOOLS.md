@@ -1,6 +1,6 @@
 # 🎨 2026 热门 AI 视频生成、AI 绘画生图、AI 语音克隆、AI 音乐与办公工具大全
 
-> 更新时间：`2026-12-26 18:15 CST` ｜ 全站共收录 `481` 款正版 AI 工具 ｜ 在线分类筛选与搜索：[**AIBuy 实用 AI 工具库（aibuy.top/?view=tools）**](https://aibuy.top/?view=tools)
+> 更新时间：`2026-12-26 23:17 CST` ｜ 全站共收录 `480` 款正版 AI 工具 ｜ 在线分类筛选与搜索：[**AIBuy 实用 AI 工具库（aibuy.top/?view=tools）**](https://aibuy.top/?view=tools)
 
 覆盖 **AI 视频生成（Sora、Runway、可灵 Kling、即梦、海螺 Hailuo、Vidu、Pika、Veo、HeyGen）**、**AI 绘画与设计（Midjourney、Flux、Stable Diffusion、ComfyUI、Recraft、Ideogram）**、**AI 语音与音乐（ElevenLabs、Suno、Udio、Fish Audio）** 及 **AI PPT / 效率办公（Gamma、Notion AI）** 等热门工具官网入口与计费对比。
 
@@ -105,4 +105,4 @@
 | **XMind** | 效率办公 | `xmind.cn` | 部分付费 | 思维导图软件，免费增值。 | [详情 ↗](https://aibuy.top/share/tool/xmind) |
 | **语雀** | 效率办公 | `yuque.com` | 部分付费 | 蚂蚁集团的在线文档与知识库，免费增值。 | [详情 ↗](https://aibuy.top/share/tool/yuque) |
 
-- 查看完整 **481 款 AI 工具全分类索引** 👉 [**`docs/TOOLS.md`**](./TOOLS.md) 或访问 [**aibuy.top/?view=tools**](https://aibuy.top/?view=tools)。
+- 查看完整 **480 款 AI 工具全分类索引** 👉 [**`docs/TOOLS.md`**](./TOOLS.md) 或访问 [**aibuy.top/?view=tools**](https://aibuy.top/?view=tools)。

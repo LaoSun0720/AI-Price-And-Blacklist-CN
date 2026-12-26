@@ -1,6 +1,6 @@
-# 🧰 AIBuy 实用 AI 工具完整导航大全（全站 481 款）
+# 🧰 AIBuy 实用 AI 工具完整导航大全（全站 480 款）
 
-> 最近同步：`2026-12-26 18:15 CST` ｜ 全站共收录 `481` 款实用 AI 工具（对话大模型 / AI 编程 / AI 视频 / AI 绘画 / 语音音乐 / Agent 自动化 / 学术办公）｜ 在线检索：[**AIBuy 实用工具**](https://aibuy.top/?view=tools)
+> 最近同步：`2026-12-26 23:17 CST` ｜ 全站共收录 `480` 款实用 AI 工具（对话大模型 / AI 编程 / AI 视频 / AI 绘画 / 语音音乐 / Agent 自动化 / 学术办公）｜ 在线检索：[**AIBuy 实用工具**](https://aibuy.top/?view=tools)
 
 ## AI 工具（34）
 
@@ -217,7 +217,7 @@
 | **Veridrop** | `veridrop.org` | 免费 | 通过 Claude 签名、协议字段与行为特征检查模型一致性，并提供检测报告。 | [详情 ↗](https://aibuy.top/share/tool/verify-veridrop) |
 | **真测 Ztest** | `ztest.ai` | 免费 | 提供中转站模型真实性、响应质量与可用性检测及可信度排行。 | [详情 ↗](https://aibuy.top/share/tool/verify-ztest) |
 
-## AI 编程（33）
+## AI 编程（32）
 
 | 工具名称 | 官方域名 | 计费方式 | 简介 | 名片页 |
 | :--- | :--- | :---: | :--- | :---: |
@@ -252,7 +252,6 @@
 | **MiraSim** | `mirasim.ai` | 部分付费 | 面向编程代理的团队工作空间，协作管理 AI 开发任务。 | [详情 ↗](https://aibuy.top/share/tool/qq-87e7f916a57b) |
 | **DeepSeek Harness** | `github.com` | 免费 | DeepSeek 的开源编程代理与开发工具。 | [详情 ↗](https://aibuy.top/share/tool/qq-890a56b0d2af) |
 | **OpenAI Codex CLI** | `github.com` | 免费 | OpenAI 的开源编程代理，可在终端中处理代码任务。 | [详情 ↗](https://aibuy.top/share/tool/qq-8c3dc2a0187c) |
-| **DSH Purge** | `github.com` | 免费 | DeepSeek Harness 的提示词配置插件，可为不同模型设置自定义提示词。 | [详情 ↗](https://aibuy.top/share/tool/qq-bf0e69460c66) |
 | **Google Antigravity** | `antigravity.google` | 部分付费 | Google 的 AI 开发工具，面向代理编程与项目开发。 | [详情 ↗](https://aibuy.top/share/tool/qq-e4dd774cd864) |
 
 ## 提链工具（7）
