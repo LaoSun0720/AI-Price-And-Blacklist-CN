@@ -1,6 +1,6 @@
 # 🧰 AIBuy 实用 AI 工具完整导航大全（全站 480 款）
 
-> 最近同步：`2026-12-27 00:15 CST` ｜ 全站共收录 `480` 款实用 AI 工具（对话大模型 / AI 编程 / AI 视频 / AI 绘画 / 语音音乐 / Agent 自动化 / 学术办公）｜ 在线检索：[**AIBuy 实用工具**](https://aibuy.top/?view=tools)
+> 最近同步：`2026-12-27 06:16 CST` ｜ 全站共收录 `480` 款实用 AI 工具（对话大模型 / AI 编程 / AI 视频 / AI 绘画 / 语音音乐 / Agent 自动化 / 学术办公）｜ 在线检索：[**AIBuy 实用工具**](https://aibuy.top/?view=tools)
 
 ## AI 工具（34）
 
@@ -217,6 +217,18 @@
 | **Veridrop** | `veridrop.org` | 免费 | 通过 Claude 签名、协议字段与行为特征检查模型一致性，并提供检测报告。 | [详情 ↗](https://aibuy.top/share/tool/verify-veridrop) |
 | **真测 Ztest** | `ztest.ai` | 免费 | 提供中转站模型真实性、响应质量与可用性检测及可信度排行。 | [详情 ↗](https://aibuy.top/share/tool/verify-ztest) |
 
+## 提链工具（7）
+
+| 工具名称 | 官方域名 | 计费方式 | 简介 | 名片页 |
+| :--- | :--- | :---: | :--- | :---: |
+| **Pro 20x 提链** | `gpt.cskjyl.space` | 免费 | 用于生成或提取 AI 订阅支付链接的第三方工具，支持方式以站内说明为准。 | [详情 ↗](https://aibuy.top/share/tool/qq-799533c453a7) |
+| **UPI Zero Link** | `github.com` | 免费 | UPI 支付链接提取相关的开源工具。 | [详情 ↗](https://aibuy.top/share/tool/qq-769723b3fc70) |
+| **璃月 UPI 提链** | `upi.liyue888.top` | 免费 | 用于生成或提取 AI 订阅支付链接的第三方工具，支持方式以站内说明为准。 | [详情 ↗](https://aibuy.top/share/tool/qq-b3a289bccf24) |
+| **Team Codex 提链** | `oaipay.12001234.xyz` | 免费 | 用于生成或提取 AI 订阅支付链接的第三方工具，支持方式以站内说明为准。 | [详情 ↗](https://aibuy.top/share/tool/qq-3f9ea0723925) |
+| **PayNexus 提链** | `helan.myaiapi.top` | 免费 | 用于生成或提取 AI 订阅支付链接的第三方工具，支持方式以站内说明为准。 | [详情 ↗](https://aibuy.top/share/tool/qq-ad32f7699ea8) |
+| **KakaoPay 提链 · 169abc** | `kakaopay.169abc.xyz` | 免费 | 用于生成或提取 AI 订阅支付链接的第三方工具，支持方式以站内说明为准。 | [详情 ↗](https://aibuy.top/share/tool/qq-6a599d718f48) |
+| **GPT 荷兰提链** | `github.com` | 免费 | 用于提取 ChatGPT 荷兰地区支付链接的开源工具。 | [详情 ↗](https://aibuy.top/share/tool/qq-e33846a7b709) |
+
 ## AI 编程（32）
 
 | 工具名称 | 官方域名 | 计费方式 | 简介 | 名片页 |
@@ -253,18 +265,6 @@
 | **DeepSeek Harness** | `github.com` | 免费 | DeepSeek 的开源编程代理与开发工具。 | [详情 ↗](https://aibuy.top/share/tool/qq-890a56b0d2af) |
 | **OpenAI Codex CLI** | `github.com` | 免费 | OpenAI 的开源编程代理，可在终端中处理代码任务。 | [详情 ↗](https://aibuy.top/share/tool/qq-8c3dc2a0187c) |
 | **Google Antigravity** | `antigravity.google` | 部分付费 | Google 的 AI 开发工具，面向代理编程与项目开发。 | [详情 ↗](https://aibuy.top/share/tool/qq-e4dd774cd864) |
-
-## 提链工具（7）
-
-| 工具名称 | 官方域名 | 计费方式 | 简介 | 名片页 |
-| :--- | :--- | :---: | :--- | :---: |
-| **UPI Zero Link** | `github.com` | 免费 | UPI 支付链接提取相关的开源工具。 | [详情 ↗](https://aibuy.top/share/tool/qq-769723b3fc70) |
-| **Pro 20x 提链** | `gpt.cskjyl.space` | 免费 | 用于生成或提取 AI 订阅支付链接的第三方工具，支持方式以站内说明为准。 | [详情 ↗](https://aibuy.top/share/tool/qq-799533c453a7) |
-| **璃月 UPI 提链** | `upi.liyue888.top` | 免费 | 用于生成或提取 AI 订阅支付链接的第三方工具，支持方式以站内说明为准。 | [详情 ↗](https://aibuy.top/share/tool/qq-b3a289bccf24) |
-| **Team Codex 提链** | `oaipay.12001234.xyz` | 免费 | 用于生成或提取 AI 订阅支付链接的第三方工具，支持方式以站内说明为准。 | [详情 ↗](https://aibuy.top/share/tool/qq-3f9ea0723925) |
-| **PayNexus 提链** | `helan.myaiapi.top` | 免费 | 用于生成或提取 AI 订阅支付链接的第三方工具，支持方式以站内说明为准。 | [详情 ↗](https://aibuy.top/share/tool/qq-ad32f7699ea8) |
-| **KakaoPay 提链 · 169abc** | `kakaopay.169abc.xyz` | 免费 | 用于生成或提取 AI 订阅支付链接的第三方工具，支持方式以站内说明为准。 | [详情 ↗](https://aibuy.top/share/tool/qq-6a599d718f48) |
-| **GPT 荷兰提链** | `github.com` | 免费 | 用于提取 ChatGPT 荷兰地区支付链接的开源工具。 | [详情 ↗](https://aibuy.top/share/tool/qq-e33846a7b709) |
 
 ## API 自建（20）
 
@@ -318,6 +318,26 @@
 | **Codex 开发规范** | `github.com` | 免费 | 面向 Codex 编程工作流的开发规范与指引。 | [详情 ↗](https://aibuy.top/share/tool/qq-5dcc44390838) |
 | **Codex Image2 Skill** | `github.com` | 免费 | 在 Codex 工作流中进行图像生成的技能项目。 | [详情 ↗](https://aibuy.top/share/tool/qq-a1ae3d9ccd32) |
 
+## 二步验证（15）
+
+| 工具名称 | 官方域名 | 计费方式 | 简介 | 名片页 |
+| :--- | :--- | :---: | :--- | :---: |
+| **Google Authenticator** | `play.google.com` | 免费 | Google 官方身份验证 App，支持 TOTP/HOTP 验证码、二维码导入及可选的 Google 账号云同步。免费。 | [详情 ↗](https://aibuy.top/share/tool/google-authenticator) |
+| **2FAS Auth** | `2fas.com` | 免费 | 免费开源的 TOTP 双因素验证 App，支持二维码添加账号、备份及浏览器扩展联动。 | [详情 ↗](https://aibuy.top/share/tool/2fas-auth) |
+| **Aegis Authenticator** | `getaegis.app` | 免费 | Android 平台开源身份验证器，支持 TOTP、HOTP、加密存储、备份与生物识别解锁。免费使用。 | [详情 ↗](https://aibuy.top/share/tool/aegis-authenticator) |
+| **Authy** | `authy.com` | 免费 | Twilio 提供的移动端双因素验证器，支持 TOTP 验证码、加密备份及多设备使用。移动 App 免费，桌面客户端已停止支持。 | [详情 ↗](https://aibuy.top/share/tool/authy) |
+| **Bitwarden** | `bitwarden.com` | 部分付费 | 开源密码管理器，支持跨设备密码同步、通行密钥及部分 TOTP 管理功能。提供免费个人版与付费高级功能。 | [详情 ↗](https://aibuy.top/share/tool/bitwarden) |
+| **1Password** | `1password.com` | 付费 | 知名跨平台密码与通行密钥管理工具，内置 TOTP 二步验证码自动填充与家庭/团队共享。 | [详情 ↗](https://aibuy.top/share/tool/curated-1password) |
+| **Chrome 2FA Auth** | `github.com` | 免费 | 开源免费浏览器 TOTP 二步验证扩展，支持网页二维码识别与多平台账号验证码管理。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-chrome-2fa-auth) |
+| **Stratum Auth** | `stratumauth.com` | 免费 | 免费开源的 Android 双因素验证器（原 Authenticator Pro），支持加密备份、分组与 Wear OS。 | [详情 ↗](https://aibuy.top/share/tool/curated-stratum-auth) |
+| **Vaultwarden** | `github.com` | 免费 | Rust 编写的轻量开源 Bitwarden 兼容服务端，低内存占用即可自托管密码库与 TOTP 验证码。 | [详情 ↗](https://aibuy.top/share/tool/curated-vaultwarden) |
+| **zeropl 2FA** | `github.com` | 免费 | 零后端纯浏览器开源 2FA 验证器，密钥仅存于本地 URL 片段，无需注册不上传任何数据。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-zeropl-2fa) |
+| **Ente Auth** | `ente.com` | 免费 | 跨平台开源双因素验证器，支持 TOTP 验证码、端到端加密备份和多设备同步。免费使用。 | [详情 ↗](https://aibuy.top/share/tool/ente-auth) |
+| **FreeOTP** | `freeotp.github.io` | 免费 | Red Hat 支持的开源双因素验证 App，支持标准 TOTP、HOTP 协议及二维码导入。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/freeotp) |
+| **KeePassXC** | `keepassxc.org` | 免费 | 免费开源的离线密码管理器，使用本地加密数据库保存密码，也支持生成 TOTP 验证码。 | [详情 ↗](https://aibuy.top/share/tool/keepassxc) |
+| **Microsoft Authenticator** | `microsoft.com` | 免费 | 微软官方免费身份验证 App，支持 TOTP 动态验证码，以及 Microsoft 账号的登录确认和无密码登录。 | [详情 ↗](https://aibuy.top/share/tool/microsoft-authenticator) |
+| **Yubico Authenticator** | `yubico.com` | 免费 | Yubico 提供的免费验证器，可配合兼容的 YubiKey 硬件安全密钥管理 TOTP 验证码。软件免费，硬件需购买。 | [详情 ↗](https://aibuy.top/share/tool/yubico-authenticator) |
+
 ## 在线服务（28）
 
 | 工具名称 | 官方域名 | 计费方式 | 简介 | 名片页 |
@@ -356,13 +376,13 @@
 | 工具名称 | 官方域名 | 计费方式 | 简介 | 名片页 |
 | :--- | :--- | :---: | :--- | :---: |
 | **Clash Verge Rev** | `github.com` | 免费 | 基于 Mihomo 内核的跨平台开源代理图形客户端，支持规则分流、订阅管理、系统代理与 TUN 模式。不提供代理节点。 | [详情 ↗](https://aibuy.top/share/tool/clash-verge-rev) |
+| **WireGuard** | `wireguard.com` | 免费 | 开源现代轻量 VPN 协议与官方客户端，代码精简、连接高速低延迟且跨全平台支持。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-wireguard) |
 | **v2rayN** | `github.com` | 免费 | 开源桌面代理客户端，支持 Xray、sing-box 等内核，提供节点管理、路由规则和系统代理功能。软件免费，不提供节点。 | [详情 ↗](https://aibuy.top/share/tool/v2rayn) |
 | **v2rayNG** | `github.com` | 免费 | Android 开源代理客户端，支持 Xray 等内核及多种代理协议，可管理服务器配置与路由规则。免费使用。 | [详情 ↗](https://aibuy.top/share/tool/v2rayng) |
 | **Clash Nyanpasu** | `github.com` | 免费 | 开源现代化跨平台代理图形客户端，支持多内核切换、订阅管理与精细分流规则。免费无广告。 | [详情 ↗](https://aibuy.top/share/tool/curated-clash-nyanpasu) |
 | **frp** | `github.com` | 免费 | 开源高性能反向代理与内网穿透工具，支持 TCP、UDP、HTTP 与 HTTPS，适合自建服务暴露。 | [详情 ↗](https://aibuy.top/share/tool/curated-frp-tunnel) |
 | **Mihomo** | `github.com` | 免费 | 开源高性能规则分流代理内核（原 Clash Meta），广泛用于桌面与路由器代理客户端。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-mihomo) |
 | **Tailscale** | `tailscale.com` | 部分付费 | 基于 WireGuard 的零配置安全组网工具，轻松打通多台服务器、电脑与手机内网互访。个人免费。 | [详情 ↗](https://aibuy.top/share/tool/curated-tailscale) |
-| **WireGuard** | `wireguard.com` | 免费 | 开源现代轻量 VPN 协议与官方客户端，代码精简、连接高速低延迟且跨全平台支持。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-wireguard) |
 | **ZeroTier** | `zerotier.com` | 部分付费 | 跨平台虚拟局域网与异地组网服务，快速连接分布在不同网络的设备与服务器，个人含免费节点数。 | [详情 ↗](https://aibuy.top/share/tool/curated-zerotier) |
 | **FlClash** | `github.com` | 免费 | 基于 Flutter 和 Mihomo 的开源代理客户端，支持桌面与 Android，提供订阅管理、规则分流和流量查看。免费无… | [详情 ↗](https://aibuy.top/share/tool/flclash) |
 | **Hiddify** | `github.com` | 免费 | 免费开源的跨平台代理客户端，支持 Windows、Android、iOS、macOS 和 Linux，可导入多种代理配置。 | [详情 ↗](https://aibuy.top/share/tool/hiddify) |
@@ -456,25 +476,28 @@
 | **Temp Mail** | `temp-mail.org` | 部分付费 | 在线临时邮箱生成服务，无需长期注册即可获取一次性收件地址，适合非敏感测试场景。基础功能免费，另有高级服务。 | [详情 ↗](https://aibuy.top/share/tool/temp-mail) |
 | **Tuta Mail** | `tuta.com` | 部分付费 | 注重隐私安全的加密邮箱服务，提供加密邮件、日历及跨平台客户端。基础邮箱免费，更多存储和域名功能需要付费。 | [详情 ↗](https://aibuy.top/share/tool/tuta-mail) |
 
-## 二步验证（15）
+## 安卓工具（18）
 
 | 工具名称 | 官方域名 | 计费方式 | 简介 | 名片页 |
 | :--- | :--- | :---: | :--- | :---: |
-| **Google Authenticator** | `play.google.com` | 免费 | Google 官方身份验证 App，支持 TOTP/HOTP 验证码、二维码导入及可选的 Google 账号云同步。免费。 | [详情 ↗](https://aibuy.top/share/tool/google-authenticator) |
-| **2FAS Auth** | `2fas.com` | 免费 | 免费开源的 TOTP 双因素验证 App，支持二维码添加账号、备份及浏览器扩展联动。 | [详情 ↗](https://aibuy.top/share/tool/2fas-auth) |
-| **Aegis Authenticator** | `getaegis.app` | 免费 | Android 平台开源身份验证器，支持 TOTP、HOTP、加密存储、备份与生物识别解锁。免费使用。 | [详情 ↗](https://aibuy.top/share/tool/aegis-authenticator) |
-| **Authy** | `authy.com` | 免费 | Twilio 提供的移动端双因素验证器，支持 TOTP 验证码、加密备份及多设备使用。移动 App 免费，桌面客户端已停止支持。 | [详情 ↗](https://aibuy.top/share/tool/authy) |
-| **Bitwarden** | `bitwarden.com` | 部分付费 | 开源密码管理器，支持跨设备密码同步、通行密钥及部分 TOTP 管理功能。提供免费个人版与付费高级功能。 | [详情 ↗](https://aibuy.top/share/tool/bitwarden) |
-| **1Password** | `1password.com` | 付费 | 知名跨平台密码与通行密钥管理工具，内置 TOTP 二步验证码自动填充与家庭/团队共享。 | [详情 ↗](https://aibuy.top/share/tool/curated-1password) |
-| **Chrome 2FA Auth** | `github.com` | 免费 | 开源免费浏览器 TOTP 二步验证扩展，支持网页二维码识别与多平台账号验证码管理。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-chrome-2fa-auth) |
-| **Stratum Auth** | `stratumauth.com` | 免费 | 免费开源的 Android 双因素验证器（原 Authenticator Pro），支持加密备份、分组与 Wear OS。 | [详情 ↗](https://aibuy.top/share/tool/curated-stratum-auth) |
-| **Vaultwarden** | `github.com` | 免费 | Rust 编写的轻量开源 Bitwarden 兼容服务端，低内存占用即可自托管密码库与 TOTP 验证码。 | [详情 ↗](https://aibuy.top/share/tool/curated-vaultwarden) |
-| **zeropl 2FA** | `github.com` | 免费 | 零后端纯浏览器开源 2FA 验证器，密钥仅存于本地 URL 片段，无需注册不上传任何数据。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-zeropl-2fa) |
-| **Ente Auth** | `ente.com` | 免费 | 跨平台开源双因素验证器，支持 TOTP 验证码、端到端加密备份和多设备同步。免费使用。 | [详情 ↗](https://aibuy.top/share/tool/ente-auth) |
-| **FreeOTP** | `freeotp.github.io` | 免费 | Red Hat 支持的开源双因素验证 App，支持标准 TOTP、HOTP 协议及二维码导入。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/freeotp) |
-| **KeePassXC** | `keepassxc.org` | 免费 | 免费开源的离线密码管理器，使用本地加密数据库保存密码，也支持生成 TOTP 验证码。 | [详情 ↗](https://aibuy.top/share/tool/keepassxc) |
-| **Microsoft Authenticator** | `microsoft.com` | 免费 | 微软官方免费身份验证 App，支持 TOTP 动态验证码，以及 Microsoft 账号的登录确认和无密码登录。 | [详情 ↗](https://aibuy.top/share/tool/microsoft-authenticator) |
-| **Yubico Authenticator** | `yubico.com` | 免费 | Yubico 提供的免费验证器，可配合兼容的 YubiKey 硬件安全密钥管理 TOTP 验证码。软件免费，硬件需购买。 | [详情 ↗](https://aibuy.top/share/tool/yubico-authenticator) |
+| **F-Droid** | `f-droid.org` | 免费 | 自由开源 Android 应用商店，可搜索、安装和更新开源软件，无需依赖 Google Play。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/f-droid) |
+| **PocketPal AI** | `github.com` | 免费 | 可在 Android 和 iOS 手机上本地运行 GGUF 大语言模型，支持离线 AI 对话，无需云端 API。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/pocketpal-ai) |
+| **AdAway** | `adaway.org` | 免费 | Android 开源广告拦截工具，支持 Hosts 文件拦截及无 Root 的本地 VPN 模式。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/adaway) |
+| **Aurora Store** | `gitlab.com` | 免费 | 第三方开源 Google Play 客户端，可匿名或用 Google 账号浏览、下载和更新 Play 商店应用。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/aurora-store) |
+| **App Manager** | `github.com` | 免费 | 功能强大的开源 Android 应用管理器，支持权限审计、追踪器查看、APK 备份与系统组件管理。 | [详情 ↗](https://aibuy.top/share/tool/curated-app-manager-android) |
+| **Droid-ify** | `github.com` | 免费 | Material 3 风格的开源 F-Droid 客户端，浏览与更新自由开源 Android 应用更快更流畅。 | [详情 ↗](https://aibuy.top/share/tool/curated-droid-ify) |
+| **KernelSU** | `kernelsu.org` | 免费 | 基于 Android Linux 内核的开源 Root 权限与模块管理方案，隔离精细且支持现代内核设备。 | [详情 ↗](https://aibuy.top/share/tool/curated-kernelsu) |
+| **LSPosed** | `github.com` | 免费 | 现代开源 Android ART Hook 框架，配合 Magisk/KernelSU 按作用域精准管理功能模块。 | [详情 ↗](https://aibuy.top/share/tool/curated-lsposed) |
+| **scrcpy** | `github.com` | 免费 | 开源超低延迟电脑投屏控制 Android 手机工具，支持 USB 与无线连接，无需 Root 且无广告。 | [详情 ↗](https://aibuy.top/share/tool/curated-scrcpy) |
+| **Syncthing** | `syncthing.net` | 免费 | 开源去中心化跨平台点对点文件同步工具，支持 Android 与桌面端直连同步，无需云盘。 | [详情 ↗](https://aibuy.top/share/tool/curated-syncthing) |
+| **KDE Connect** | `kdeconnect.kde.org` | 免费 | 实现 Android 手机与电脑联动，支持文件传输、通知同步、远程控制及剪贴板共享。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/kde-connect) |
+| **LocalSend** | `localsend.org` | 免费 | 开源跨平台局域网文件传输工具，支持 Android、Windows、macOS、Linux 和 iOS，无需云服务器。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/localsend) |
+| **Magisk** | `github.com` | 免费 | Android 开源 Root 与模块管理工具，支持系统无关修改及模块扩展，适用于具备解锁条件的设备。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/magisk) |
+| **Obtainium** | `github.com` | 免费 | 直接从 GitHub、GitLab 等项目发布源获取 Android 应用更新，适合管理未上架应用商店的软件。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/obtainium) |
+| **Rethink DNS** | `rethinkdns.com` | 免费 | Android 开源 DNS 防护与防火墙应用，可按应用控制联网并拦截广告、追踪器和恶意域名。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/rethink-dns) |
+| **ReVanced Manager** | `github.com` | 免费 | Android 开源应用补丁管理工具，可为受支持的应用打功能修改、界面调整及广告相关补丁。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/revanced-manager) |
+| **Shizuku** | `shizuku.rikka.app` | 免费 | 通过 ADB 或 Root 为兼容的 Android 应用提供系统级 API 访问能力，常用于高级权限管理和系统工具。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/shizuku) |
+| **Termux** | `termux.dev` | 免费 | Android 上的终端与 Linux 环境，无需 Root 即可运行 SSH、Python、Git 等命令行工具。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/termux) |
 
 ## 效率办公（22）
 
@@ -502,29 +525,6 @@
 | **ProcessOn** | `processon.com` | 部分付费 | 在线流程图和思维导图工具，免费增值。 | [详情 ↗](https://aibuy.top/share/tool/processon) |
 | **XMind** | `xmind.cn` | 部分付费 | 思维导图软件，免费增值。 | [详情 ↗](https://aibuy.top/share/tool/xmind) |
 | **语雀** | `yuque.com` | 部分付费 | 蚂蚁集团的在线文档与知识库，免费增值。 | [详情 ↗](https://aibuy.top/share/tool/yuque) |
-
-## 安卓工具（18）
-
-| 工具名称 | 官方域名 | 计费方式 | 简介 | 名片页 |
-| :--- | :--- | :---: | :--- | :---: |
-| **PocketPal AI** | `github.com` | 免费 | 可在 Android 和 iOS 手机上本地运行 GGUF 大语言模型，支持离线 AI 对话，无需云端 API。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/pocketpal-ai) |
-| **AdAway** | `adaway.org` | 免费 | Android 开源广告拦截工具，支持 Hosts 文件拦截及无 Root 的本地 VPN 模式。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/adaway) |
-| **Aurora Store** | `gitlab.com` | 免费 | 第三方开源 Google Play 客户端，可匿名或用 Google 账号浏览、下载和更新 Play 商店应用。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/aurora-store) |
-| **App Manager** | `github.com` | 免费 | 功能强大的开源 Android 应用管理器，支持权限审计、追踪器查看、APK 备份与系统组件管理。 | [详情 ↗](https://aibuy.top/share/tool/curated-app-manager-android) |
-| **Droid-ify** | `github.com` | 免费 | Material 3 风格的开源 F-Droid 客户端，浏览与更新自由开源 Android 应用更快更流畅。 | [详情 ↗](https://aibuy.top/share/tool/curated-droid-ify) |
-| **KernelSU** | `kernelsu.org` | 免费 | 基于 Android Linux 内核的开源 Root 权限与模块管理方案，隔离精细且支持现代内核设备。 | [详情 ↗](https://aibuy.top/share/tool/curated-kernelsu) |
-| **LSPosed** | `github.com` | 免费 | 现代开源 Android ART Hook 框架，配合 Magisk/KernelSU 按作用域精准管理功能模块。 | [详情 ↗](https://aibuy.top/share/tool/curated-lsposed) |
-| **scrcpy** | `github.com` | 免费 | 开源超低延迟电脑投屏控制 Android 手机工具，支持 USB 与无线连接，无需 Root 且无广告。 | [详情 ↗](https://aibuy.top/share/tool/curated-scrcpy) |
-| **Syncthing** | `syncthing.net` | 免费 | 开源去中心化跨平台点对点文件同步工具，支持 Android 与桌面端直连同步，无需云盘。 | [详情 ↗](https://aibuy.top/share/tool/curated-syncthing) |
-| **F-Droid** | `f-droid.org` | 免费 | 自由开源 Android 应用商店，可搜索、安装和更新开源软件，无需依赖 Google Play。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/f-droid) |
-| **KDE Connect** | `kdeconnect.kde.org` | 免费 | 实现 Android 手机与电脑联动，支持文件传输、通知同步、远程控制及剪贴板共享。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/kde-connect) |
-| **LocalSend** | `localsend.org` | 免费 | 开源跨平台局域网文件传输工具，支持 Android、Windows、macOS、Linux 和 iOS，无需云服务器。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/localsend) |
-| **Magisk** | `github.com` | 免费 | Android 开源 Root 与模块管理工具，支持系统无关修改及模块扩展，适用于具备解锁条件的设备。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/magisk) |
-| **Obtainium** | `github.com` | 免费 | 直接从 GitHub、GitLab 等项目发布源获取 Android 应用更新，适合管理未上架应用商店的软件。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/obtainium) |
-| **Rethink DNS** | `rethinkdns.com` | 免费 | Android 开源 DNS 防护与防火墙应用，可按应用控制联网并拦截广告、追踪器和恶意域名。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/rethink-dns) |
-| **ReVanced Manager** | `github.com` | 免费 | Android 开源应用补丁管理工具，可为受支持的应用打功能修改、界面调整及广告相关补丁。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/revanced-manager) |
-| **Shizuku** | `shizuku.rikka.app` | 免费 | 通过 ADB 或 Root 为兼容的 Android 应用提供系统级 API 访问能力，常用于高级权限管理和系统工具。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/shizuku) |
-| **Termux** | `termux.dev` | 免费 | Android 上的终端与 Linux 环境，无需 Root 即可运行 SSH、Python、Git 等命令行工具。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/termux) |
 
 ## AI 搭建（33）
 

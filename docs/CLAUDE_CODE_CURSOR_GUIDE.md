@@ -1,6 +1,6 @@
 # 💻 2026 AI 编程工具省钱订阅与防封指南：Claude Pro / Claude Max 20x (Claude Code) vs Cursor Pro vs Windsurf / Copilot
 
-> 更新时间：`2026-12-27 00:15 CST` ｜ 实时底价对比：[**AIBuy AI 编程账号比价库**](https://aibuy.top/?view=deals) ｜ 开发者 AI 工具库：[**aibuy.top/?view=tools**](https://aibuy.top/?view=tools)
+> 更新时间：`2026-12-27 06:16 CST` ｜ 实时底价对比：[**AIBuy AI 编程账号比价库**](https://aibuy.top/?view=deals) ｜ 开发者 AI 工具库：[**aibuy.top/?view=tools**](https://aibuy.top/?view=tools)
 
 针对使用 **Claude Code CLI**、**Cursor Pro**、**Windsurf**、**GitHub Copilot**、**Cline / Roo Code**、**Trae**、**Augment Code**、**v0 / Bolt.new / Lovable** 的程序员与独立开发者，实时汇总全网独享账号、正规代充及原生 Coding API 源头行情。
 
@@ -11,10 +11,10 @@
 | **Codex 官方点数 卡密** | **¥75** | ➖ 持平 | ¥75 | 1 家 | AI源头批发旗舰店 | [对比全部报价 ↗](https://aibuy.top/share/price/194980c5721f0a3ea085c587) |
 | **Claude 普号** | **¥1.03** | ➖ 持平 | ¥1.8 | 8 家 | 老白AI | [对比全部报价 ↗](https://aibuy.top/share/price/1cce234bcb9272410c3f4fbf) |
 | **Claude Pro 成品号** | **¥152** | ➖ 持平 | ¥160 | 5 家 | 卡卡AI | [对比全部报价 ↗](https://aibuy.top/share/price/ebfa81fd4e9f544bad3aee1b) |
-| **Claude Pro 代充** | **¥128** | ➖ 持平 | ¥142 | 10 家 | Aisou智充 | [对比全部报价 ↗](https://aibuy.top/share/price/4d4cade2e889e33c27b50faa) |
-| **Claude Max 成品号** | **¥1028** | ➖ 持平 | ¥1287.5 | 8 家 | AI低价源头站 | [对比全部报价 ↗](https://aibuy.top/share/price/d6b8ff0c2f880f87affd282e) |
+| **Claude Pro 代充** | **¥128** | ➖ 持平 | ¥142 | 11 家 | Aisou智充 | [对比全部报价 ↗](https://aibuy.top/share/price/4d4cade2e889e33c27b50faa) |
+| **Claude Max 成品号** | **¥1028** | ➖ 持平 | ¥1262.83 | 8 家 | AI低价源头站 | [对比全部报价 ↗](https://aibuy.top/share/price/d6b8ff0c2f880f87affd282e) |
 | **Claude Max 代充** | **¥720** | ➖ 持平 | ¥1450 | 18 家 | Aisou智充 | [对比全部报价 ↗](https://aibuy.top/share/price/380b47a4ef83ea68f6857f13) |
-| **Claude Team 成品号** | **¥411.2** | ➖ 持平 | ¥1089.74 | 8 家 | 小鸟 ai | [对比全部报价 ↗](https://aibuy.top/share/price/90eb1c49fcb20b357cd40ec4) |
+| **Claude Team 成品号** | **¥411.2** | ➖ 持平 | ¥1082.26 | 8 家 | 小鸟 ai | [对比全部报价 ↗](https://aibuy.top/share/price/90eb1c49fcb20b357cd40ec4) |
 | **Cursor 普号** | **¥0.8** | ➖ 持平 | ¥2 | 4 家 | 海海星星AI | [对比全部报价 ↗](https://aibuy.top/share/price/1006410c4001379007533ead) |
 | **Cursor 成品号** | **¥92.11** | ➖ 持平 | ¥190 | 5 家 | 奶小崽专卖小铺 | [对比全部报价 ↗](https://aibuy.top/share/price/8f663b60bfb807e96b9cba0e) |
 | **GitHub Copilot Pro 代充** | **¥76.07** | ➖ 持平 | ¥76.07 | 1 家 | 独角兽AI阵地 | [对比全部报价 ↗](https://aibuy.top/share/price/5d80e96cd6113f560dc04846) |
@@ -54,6 +54,7 @@
 | **Mail.tm** | `mail.tm` | 邮箱工具 | 免费 | 开发者常用免费匿名临时邮箱服务，支持即时生成邮箱、实时收件与标准 REST API。 | [名片页 ↗](https://aibuy.top/share/tool/curated-mail-tm) |
 | **Phind** | `phind.com` | AI 工具 | 部分付费 | 面向开发者的 AI 技术搜索引擎，结合代码示例与官方文档快速定位编程问题。 | [名片页 ↗](https://aibuy.top/share/tool/curated-phind) |
 | **V2EX** | `v2ex.com` | 社群与收录 | 免费 | 老牌中文开发者与创意工作者社区，讨论编程、服务器、AI 工具与独立产品。 | [名片页 ↗](https://aibuy.top/share/tool/curated-v2ex) |
+| **WireGuard** | `wireguard.com` | 网络代理 | 免费 | 开源现代轻量 VPN 协议与官方客户端，代码精简、连接高速低延迟且跨全平台支持。免费开源。 | [名片页 ↗](https://aibuy.top/share/tool/curated-wireguard) |
 | **Anthropic** | `anthropic.com` | 模型官网 | 部分付费 | Claude 模型的研发公司官网。 | [名片页 ↗](https://aibuy.top/share/tool/anthropic) |
 | **Anthropic News** | `anthropic.com` | 博客 | 免费 | Anthropic 官方新闻与研究文章，重点覆盖 Claude、AI 安全、模型能力与技术进展。免费阅读。 | [名片页 ↗](https://aibuy.top/share/tool/anthropic-news) |
 | **AnythingLLM** | `github.com` | AI 搭建 | 免费 | 支持自部署及本地运行的 AI 工作空间，可连接本地或云端模型，构建文档问答、RAG 知识库和 AI Agent… | [名片页 ↗](https://aibuy.top/share/tool/anythingllm) |
@@ -64,4 +65,3 @@
 | **Augment Code** | `augmentcode.com` | AI 编程 | 部分付费 | 面向大型工程代码库的 AI 编程助手，擅长深度上下文索引与跨文件重构。 | [名片页 ↗](https://aibuy.top/share/tool/curated-augment-code) |
 | **Awesome MCP Servers** | `github.com` | Agent Skills | 免费 | 社区精选的优质 MCP Server 目录，覆盖浏览器、数据库、文件与研发自动化工作流。免费开源。 | [名片页 ↗](https://aibuy.top/share/tool/curated-awesome-mcp-servers) |
 | **Bolt.new** | `bolt.new` | AI 编程 | 部分付费 | StackBlitz 推出的浏览器内 AI 全栈开发工具，即时生成、运行并预览 Web 应用。 | [名片页 ↗](https://aibuy.top/share/tool/curated-bolt-new) |
-| **Bruno** | `usebruno.com` | 开发工具 | 免费 | 轻量开源、本地文件优先的 API 调试客户端，无需云端账号、无广告且天然适配 Git 协作。 | [名片页 ↗](https://aibuy.top/share/tool/curated-bruno-api) |
