@@ -1,6 +1,6 @@
 # 🛡️ 2026 AI API 中转站防跑路、防掺水降智核验指南 & 交易防骗黑名单查询
 
-> 更新时间：`2026-12-26 06:16 CST` ｜ 防骗曝光库：[**AIBuy 诈骗曝光黑名单（aibuy.top/?view=risk）**](https://aibuy.top/?view=risk) ｜ 源头 API 供需榜：[**AIBuy 资源对接**](https://aibuy.top/)
+> 更新时间：`2026-12-26 12:16 CST` ｜ 防骗曝光库：[**AIBuy 诈骗曝光黑名单（aibuy.top/?view=risk）**](https://aibuy.top/?view=risk) ｜ 源头 API 供需榜：[**AIBuy 资源对接**](https://aibuy.top/)
 
 在贴吧、知乎、抖音或开发者社群找 **OpenAI / Claude (Claude Code) / Gemini / DeepSeek API 中转站** 时，最常见的三大坑是：**① 充完大额余额直接关站跑路**、**② 挂羊头卖狗肉（标 Claude Opus/Sonnet 或满血 GPT，底层偷换廉价小模型或逆向残血掺水降智）**、**③ 虚假倍率暗改计费 Token 倍数**。
 

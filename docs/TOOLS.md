@@ -1,6 +1,6 @@
 # 🧰 AIBuy 实用 AI 工具完整导航大全（全站 481 款）
 
-> 最近同步：`2026-12-26 06:16 CST` ｜ 全站共收录 `481` 款实用 AI 工具（对话大模型 / AI 编程 / AI 视频 / AI 绘画 / 语音音乐 / Agent 自动化 / 学术办公）｜ 在线检索：[**AIBuy 实用工具**](https://aibuy.top/?view=tools)
+> 最近同步：`2026-12-26 12:16 CST` ｜ 全站共收录 `481` 款实用 AI 工具（对话大模型 / AI 编程 / AI 视频 / AI 绘画 / 语音音乐 / Agent 自动化 / 学术办公）｜ 在线检索：[**AIBuy 实用工具**](https://aibuy.top/?view=tools)
 
 ## AI 工具（34）
 
@@ -47,8 +47,8 @@
 | :--- | :--- | :---: | :--- | :---: |
 | **智谱 BigModel** | `bigmodel.cn` | 按量计费 | 智谱官方大模型开放平台，提供模型 API 与开发服务。 | [详情 ↗](https://aibuy.top/share/tool/platform-bigmodel) |
 | **Cloudflare Workers AI** | `developers.cloudflare.com` | 按量计费 | Cloudflare 官方 AI 推理服务，在 Workers 中调用开源模型。 | [详情 ↗](https://aibuy.top/share/tool/platform-workersai) |
-| **Google Gemini API** | `ai.google.dev` | 按量计费 | Google 官方 Gemini API 平台，管理 API Key、模型调用和开发文档。 | [详情 ↗](https://aibuy.top/share/tool/platform-google) |
 | **DeepSeek 开放平台** | `platform.deepseek.com` | 按量计费 | DeepSeek 官方开放平台，获取 API Key 和模型接入文档。 | [详情 ↗](https://aibuy.top/share/tool/platform-deepseek) |
+| **Google Gemini API** | `ai.google.dev` | 按量计费 | Google 官方 Gemini API 平台，管理 API Key、模型调用和开发文档。 | [详情 ↗](https://aibuy.top/share/tool/platform-google) |
 | **OpenAI 开放平台** | `platform.openai.com` | 按量计费 | OpenAI 官方开发者平台，管理 API Key、用量和模型调用。 | [详情 ↗](https://aibuy.top/share/tool/platform-openai) |
 | **Claude 开放平台** | `platform.claude.com` | 按量计费 | Anthropic 官方开发者控制台，接入 Claude API 并查看用量。 | [详情 ↗](https://aibuy.top/share/tool/platform-claude) |
 | **阿里云百炼** | `bailian.console.aliyun.com` | 按量计费 | 阿里云官方模型服务平台，提供通义及多模型 API 与开发控制台。 | [详情 ↗](https://aibuy.top/share/tool/platform-qwen) |
@@ -202,12 +202,12 @@
 | 工具名称 | 官方域名 | 计费方式 | 简介 | 名片页 |
 | :--- | :--- | :---: | :--- | :---: |
 | **满血AI** | `manxue.ai` | 免费 | 提供糖果测试、检测导航和可疑样本参考，辅助判断 AI 模型是否存在降级或冒用。 | [详情 ↗](https://aibuy.top/share/tool/tool-manxue) |
+| **RelayRadar 中转雷达** | `github.com` | 免费 | 开源 AI 中转站质量监控与验真工具，通过行为指纹检测降智漂移、暗注提示词与计费异常。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-relay-radar) |
 | **Artificial Analysis** | `artificialanalysis.ai` | 免费 | 独立 AI 模型性能、输出速度、延迟与价格基准评测榜单，客观对比主流模型与 API 供应商。 | [详情 ↗](https://aibuy.top/share/tool/curated-artificial-analysis) |
 | **Claude Detector** | `github.com` | 免费 | 开源 Claude API 中转掺假黑盒检测平台，内置 19 项自动探针甄别套壳与异常计费。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-claude-detector) |
 | **LiveBench** | `livebench.ai` | 免费 | 持续更新防污染的开源大模型综合评测基准，定期刷新数学、编程与推理测试题。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-livebench) |
 | **OpenCompass** | `opencompass.org.cn` | 免费 | 上海人工智能实验室推出的开源大模型综合评测体系与榜单，覆盖中英文多维度能力测试。 | [详情 ↗](https://aibuy.top/share/tool/curated-opencompass) |
 | **Promptfoo** | `promptfoo.dev` | 免费 | 开源本地 LLM 提示词对比、回归评测与安全红队测试工具，可用于自检 API 输出质量与一致性。 | [详情 ↗](https://aibuy.top/share/tool/curated-promptfoo) |
-| **RelayRadar 中转雷达** | `github.com` | 免费 | 开源 AI 中转站质量监控与验真工具，通过行为指纹检测降智漂移、暗注提示词与计费异常。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-relay-radar) |
 | **SWE-bench** | `swebench.com` | 免费 | 基于真实 GitHub 仓库 Issue 与单元测试的权威 AI 编程能力评测基准与公开榜单。 | [详情 ↗](https://aibuy.top/share/tool/curated-swe-bench) |
 | **ModelTrace** | `github.com` | 免费 | 开源模型身份与一致性检测项目，检测结果供参考。 | [详情 ↗](https://aibuy.top/share/tool/qq-e62c4d28395a) |
 | **禾维 AI** | `hvoyai.com` | 免费 | 检测 AI API 的连通性、响应特征与模型一致性，提供中转站实测数据。 | [详情 ↗](https://aibuy.top/share/tool/verify-hvoyai) |
@@ -267,6 +267,31 @@
 | **KakaoPay 提链 · 169abc** | `kakaopay.169abc.xyz` | 免费 | 用于生成或提取 AI 订阅支付链接的第三方工具，支持方式以站内说明为准。 | [详情 ↗](https://aibuy.top/share/tool/qq-6a599d718f48) |
 | **GPT 荷兰提链** | `github.com` | 免费 | 用于提取 ChatGPT 荷兰地区支付链接的开源工具。 | [详情 ↗](https://aibuy.top/share/tool/qq-e33846a7b709) |
 
+## API 自建（20）
+
+| 工具名称 | 官方域名 | 计费方式 | 简介 | 名片页 |
+| :--- | :--- | :---: | :--- | :---: |
+| **Claude Relay Service** | `github.com` | 免费 | 高星开源一站式 AI 订阅中转服务，支持 Claude、OpenAI、Gemini、Codex 统一接入与拼车共享。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-claude-relay-service) |
+| **One Hub** | `github.com` | 免费 | 开源多渠道大模型 API 聚合与分发管理系统，支持多供应商路由、额度控制与统计面板。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-one-hub) |
+| **Claude Code Hub** | `github.com` | 免费 | 现代化开源 Claude Code 与 Codex API 代理平台，提供多供应商负载均衡、上下文缓存与统计。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-claude-code-hub) |
+| **ccapi** | `github.com` | 免费 | 开源 Claude Code 与 Codex 多中转配置管理工具，支持一键切换接口、环境变量与延迟测试。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-ccapi-manager) |
+| **Claude Code Nexus** | `github.com` | 免费 | 轻量开源 Claude Code 边缘代理网关，可将请求无缝转发至任意 OpenAI 兼容 API。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-claude-code-nexus) |
+| **CLIProxyAPI** | `github.com` | 免费 | 将主流 AI 编程 CLI 转为兼容 OpenAI 与 Claude 协议的开源本地代理网关。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-cliproxyapi) |
+| **Higress AI Gateway** | `higress.cn` | 免费 | 开源云原生 AI 网关，支持多模型统一代理、Token 限流、语义缓存与内容安全防护。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-higress) |
+| **llama-swap** | `github.com` | 免费 | 轻量开源本地模型按需切换代理，配合 llama.cpp 自动加载与卸载不同模型并提供统一 API。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-llama-swap) |
+| **One API** | `github.com` | 免费 | 经典开源大模型接口管理与分发系统，以标准 OpenAI 格式统一接入多家主流模型。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-one-api) |
+| **Portkey AI Gateway** | `github.com` | 免费 | 轻量快速的开源 AI API 网关，支持 200+ 模型统一接口、自动重试、降级回退与缓存。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-portkey-gateway) |
+| **SGLang** | `github.com` | 免费 | 高性能开源大模型与多模态推理服务框架，通过 RadixAttention 显著提升吞吐与响应速度。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-sglang) |
+| **TensorRT-LLM** | `github.com` | 免费 | NVIDIA 官方开源大模型 GPU 推理优化与服务框架，充分发挥显卡算力吞吐。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-tensorrt-llm) |
+| **TensorZero** | `github.com` | 免费 | Rust 编写的开源高性能 LLM 网关与观测优化框架，统一模型路由、回退与实验评估。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-tensorzero) |
+| **Xinference** | `github.com` | 免费 | 开源分布式 AI 模型推理框架，一条命令即可部署语言、语音与多模态模型并提供兼容 API。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-xinference) |
+| **LiteLLM** | `github.com` | 免费 | 开源大模型 API 网关与 SDK，统一不同模型供应商的调用接口，支持负载均衡、模型路由、预算管理和日志。提供开源版本与企业服… | [详情 ↗](https://aibuy.top/share/tool/litellm) |
+| **llama.cpp** | `github.com` | 免费 | 高性能 C/C++ 大语言模型推理项目，支持 GGUF 量化模型、CPU/GPU 推理及本地 HTTP 服务。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/llama-cpp) |
+| **LocalAI** | `github.com` | 免费 | 开源本地 AI 推理服务，可在自有硬件上运行语言、语音、图像等模型，并提供兼容 OpenAI 的 API 接口。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/localai) |
+| **New API** | `github.com` | 免费 | 开源自部署 AI API 网关与管理面板，支持多模型渠道接入、统一 API、令牌管理、用量统计和费用核算。软件免费，模型调用费… | [详情 ↗](https://aibuy.top/share/tool/new-api) |
+| **Ollama** | `github.com` | 免费 | 本地大语言模型运行与管理工具，支持下载和运行多种开源模型，并向本机或局域网提供模型 API。核心本地运行功能免费开源。 | [详情 ↗](https://aibuy.top/share/tool/ollama) |
+| **vLLM** | `github.com` | 免费 | 面向大语言模型在线服务的开源高吞吐推理引擎，支持批处理调度、GPU 推理及兼容 OpenAI 的 API 服务。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/vllm) |
+
 ## Agent Skills（22）
 
 | 工具名称 | 官方域名 | 计费方式 | 简介 | 名片页 |
@@ -293,31 +318,6 @@
 | **Microsoft Skills** | `github.com` | 免费 | 微软官方 Skills、MCP 与 Agent 指导集合，帮助编码助手使用微软 SDK 和开发工具。 | [详情 ↗](https://aibuy.top/share/tool/major-microsoft-skills) |
 | **Codex 开发规范** | `github.com` | 免费 | 面向 Codex 编程工作流的开发规范与指引。 | [详情 ↗](https://aibuy.top/share/tool/qq-5dcc44390838) |
 | **Codex Image2 Skill** | `github.com` | 免费 | 在 Codex 工作流中进行图像生成的技能项目。 | [详情 ↗](https://aibuy.top/share/tool/qq-a1ae3d9ccd32) |
-
-## API 自建（20）
-
-| 工具名称 | 官方域名 | 计费方式 | 简介 | 名片页 |
-| :--- | :--- | :---: | :--- | :---: |
-| **Claude Relay Service** | `github.com` | 免费 | 高星开源一站式 AI 订阅中转服务，支持 Claude、OpenAI、Gemini、Codex 统一接入与拼车共享。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-claude-relay-service) |
-| **Claude Code Hub** | `github.com` | 免费 | 现代化开源 Claude Code 与 Codex API 代理平台，提供多供应商负载均衡、上下文缓存与统计。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-claude-code-hub) |
-| **One Hub** | `github.com` | 免费 | 开源多渠道大模型 API 聚合与分发管理系统，支持多供应商路由、额度控制与统计面板。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-one-hub) |
-| **ccapi** | `github.com` | 免费 | 开源 Claude Code 与 Codex 多中转配置管理工具，支持一键切换接口、环境变量与延迟测试。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-ccapi-manager) |
-| **Claude Code Nexus** | `github.com` | 免费 | 轻量开源 Claude Code 边缘代理网关，可将请求无缝转发至任意 OpenAI 兼容 API。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-claude-code-nexus) |
-| **CLIProxyAPI** | `github.com` | 免费 | 将主流 AI 编程 CLI 转为兼容 OpenAI 与 Claude 协议的开源本地代理网关。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-cliproxyapi) |
-| **Higress AI Gateway** | `higress.cn` | 免费 | 开源云原生 AI 网关，支持多模型统一代理、Token 限流、语义缓存与内容安全防护。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-higress) |
-| **llama-swap** | `github.com` | 免费 | 轻量开源本地模型按需切换代理，配合 llama.cpp 自动加载与卸载不同模型并提供统一 API。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-llama-swap) |
-| **One API** | `github.com` | 免费 | 经典开源大模型接口管理与分发系统，以标准 OpenAI 格式统一接入多家主流模型。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-one-api) |
-| **Portkey AI Gateway** | `github.com` | 免费 | 轻量快速的开源 AI API 网关，支持 200+ 模型统一接口、自动重试、降级回退与缓存。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-portkey-gateway) |
-| **SGLang** | `github.com` | 免费 | 高性能开源大模型与多模态推理服务框架，通过 RadixAttention 显著提升吞吐与响应速度。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-sglang) |
-| **TensorRT-LLM** | `github.com` | 免费 | NVIDIA 官方开源大模型 GPU 推理优化与服务框架，充分发挥显卡算力吞吐。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-tensorrt-llm) |
-| **TensorZero** | `github.com` | 免费 | Rust 编写的开源高性能 LLM 网关与观测优化框架，统一模型路由、回退与实验评估。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-tensorzero) |
-| **Xinference** | `github.com` | 免费 | 开源分布式 AI 模型推理框架，一条命令即可部署语言、语音与多模态模型并提供兼容 API。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-xinference) |
-| **LiteLLM** | `github.com` | 免费 | 开源大模型 API 网关与 SDK，统一不同模型供应商的调用接口，支持负载均衡、模型路由、预算管理和日志。提供开源版本与企业服… | [详情 ↗](https://aibuy.top/share/tool/litellm) |
-| **llama.cpp** | `github.com` | 免费 | 高性能 C/C++ 大语言模型推理项目，支持 GGUF 量化模型、CPU/GPU 推理及本地 HTTP 服务。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/llama-cpp) |
-| **LocalAI** | `github.com` | 免费 | 开源本地 AI 推理服务，可在自有硬件上运行语言、语音、图像等模型，并提供兼容 OpenAI 的 API 接口。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/localai) |
-| **New API** | `github.com` | 免费 | 开源自部署 AI API 网关与管理面板，支持多模型渠道接入、统一 API、令牌管理、用量统计和费用核算。软件免费，模型调用费… | [详情 ↗](https://aibuy.top/share/tool/new-api) |
-| **Ollama** | `github.com` | 免费 | 本地大语言模型运行与管理工具，支持下载和运行多种开源模型，并向本机或局域网提供模型 API。核心本地运行功能免费开源。 | [详情 ↗](https://aibuy.top/share/tool/ollama) |
-| **vLLM** | `github.com` | 免费 | 面向大语言模型在线服务的开源高吞吐推理引擎，支持批处理调度、GPU 推理及兼容 OpenAI 的 API 服务。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/vllm) |
 
 ## 在线服务（28）
 
@@ -358,6 +358,7 @@
 | :--- | :--- | :---: | :--- | :---: |
 | **Clash Verge Rev** | `github.com` | 免费 | 基于 Mihomo 内核的跨平台开源代理图形客户端，支持规则分流、订阅管理、系统代理与 TUN 模式。不提供代理节点。 | [详情 ↗](https://aibuy.top/share/tool/clash-verge-rev) |
 | **v2rayN** | `github.com` | 免费 | 开源桌面代理客户端，支持 Xray、sing-box 等内核，提供节点管理、路由规则和系统代理功能。软件免费，不提供节点。 | [详情 ↗](https://aibuy.top/share/tool/v2rayn) |
+| **v2rayNG** | `github.com` | 免费 | Android 开源代理客户端，支持 Xray 等内核及多种代理协议，可管理服务器配置与路由规则。免费使用。 | [详情 ↗](https://aibuy.top/share/tool/v2rayng) |
 | **Clash Nyanpasu** | `github.com` | 免费 | 开源现代化跨平台代理图形客户端，支持多内核切换、订阅管理与精细分流规则。免费无广告。 | [详情 ↗](https://aibuy.top/share/tool/curated-clash-nyanpasu) |
 | **frp** | `github.com` | 免费 | 开源高性能反向代理与内网穿透工具，支持 TCP、UDP、HTTP 与 HTTPS，适合自建服务暴露。 | [详情 ↗](https://aibuy.top/share/tool/curated-frp-tunnel) |
 | **Mihomo** | `github.com` | 免费 | 开源高性能规则分流代理内核（原 Clash Meta），广泛用于桌面与路由器代理客户端。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-mihomo) |
@@ -367,7 +368,6 @@
 | **FlClash** | `github.com` | 免费 | 基于 Flutter 和 Mihomo 的开源代理客户端，支持桌面与 Android，提供订阅管理、规则分流和流量查看。免费无… | [详情 ↗](https://aibuy.top/share/tool/flclash) |
 | **Hiddify** | `github.com` | 免费 | 免费开源的跨平台代理客户端，支持 Windows、Android、iOS、macOS 和 Linux，可导入多种代理配置。 | [详情 ↗](https://aibuy.top/share/tool/hiddify) |
 | **sing-box** | `github.com` | 免费 | 开源通用代理平台及网络工具，支持多种代理协议、DNS 规则、TUN 与复杂路由配置。免费开源，不出售节点。 | [详情 ↗](https://aibuy.top/share/tool/sing-box) |
-| **v2rayNG** | `github.com` | 免费 | Android 开源代理客户端，支持 Xray 等内核及多种代理协议，可管理服务器配置与路由规则。免费使用。 | [详情 ↗](https://aibuy.top/share/tool/v2rayng) |
 
 ## 设计与素材（25）
 

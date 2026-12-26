@@ -1,6 +1,6 @@
 # 💻 2026 AI 编程工具省钱订阅与防封指南：Claude Pro / Claude Max 20x (Claude Code) vs Cursor Pro vs Windsurf / Copilot
 
-> 更新时间：`2026-12-26 06:16 CST` ｜ 实时底价对比：[**AIBuy AI 编程账号比价库**](https://aibuy.top/?view=deals) ｜ 开发者 AI 工具库：[**aibuy.top/?view=tools**](https://aibuy.top/?view=tools)
+> 更新时间：`2026-12-26 12:16 CST` ｜ 实时底价对比：[**AIBuy AI 编程账号比价库**](https://aibuy.top/?view=deals) ｜ 开发者 AI 工具库：[**aibuy.top/?view=tools**](https://aibuy.top/?view=tools)
 
 针对使用 **Claude Code CLI**、**Cursor Pro**、**Windsurf**、**GitHub Copilot**、**Cline / Roo Code**、**Trae**、**Augment Code**、**v0 / Bolt.new / Lovable** 的程序员与独立开发者，实时汇总全网独享账号、正规代充及原生 Coding API 源头行情。
 
@@ -8,22 +8,23 @@
 
 | 编程订阅 / 账号规格 | 去噪真实底价 | 日涨跌 | 市场中位价 | 在售店铺 | 当前最低价店铺 | 实时比价 |
 | :--- | :---: | :---: | :---: | :---: | :--- | :---: |
-| **Codex 官方点数 卡密** | **¥70** | 🟢 ↓¥5 | ¥70.72 | 3 家 | 熊猫卡网 | [对比全部报价 ↗](https://aibuy.top/share/price/194980c5721f0a3ea085c587) |
-| **Claude 普号** | **¥1.03** | ➖ 持平 | ¥2.2 | 8 家 | 老白AI | [对比全部报价 ↗](https://aibuy.top/share/price/1cce234bcb9272410c3f4fbf) |
-| **Claude Pro 成品号** | **¥160** | 🔺 +¥8 | ¥180.4 | 6 家 | 月饼科技社 | [对比全部报价 ↗](https://aibuy.top/share/price/ebfa81fd4e9f544bad3aee1b) |
-| **Claude Pro 代充** | **¥128** | 🟢 ↓¥10 | ¥143.92 | 11 家 | Aisou智充 | [对比全部报价 ↗](https://aibuy.top/share/price/4d4cade2e889e33c27b50faa) |
-| **Claude Max 成品号** | **¥1028** | ➖ 持平 | ¥1213.04 | 7 家 | AI低价源头站 | [对比全部报价 ↗](https://aibuy.top/share/price/d6b8ff0c2f880f87affd282e) |
+| **Codex 官方点数 卡密** | **¥70.72** | 🟢 ↓¥4.28 | ¥75 | 2 家 | 水水ai小铺 | [对比全部报价 ↗](https://aibuy.top/share/price/194980c5721f0a3ea085c587) |
+| **Claude 普号** | **¥1.03** | ➖ 持平 | ¥1.73 | 7 家 | 老白AI | [对比全部报价 ↗](https://aibuy.top/share/price/1cce234bcb9272410c3f4fbf) |
+| **Claude Pro 成品号** | **¥92.52** | 🟢 ↓¥59.48 | ¥99.70 | 4 家 | 星链阁 | [对比全部报价 ↗](https://aibuy.top/share/price/ebfa81fd4e9f544bad3aee1b) |
+| **Claude Pro 代充** | **¥128** | 🟢 ↓¥10 | ¥142 | 9 家 | Aisou智充 | [对比全部报价 ↗](https://aibuy.top/share/price/4d4cade2e889e33c27b50faa) |
+| **Claude Max 成品号** | **¥1028** | ➖ 持平 | ¥1213.04 | 8 家 | AI低价源头站 | [对比全部报价 ↗](https://aibuy.top/share/price/d6b8ff0c2f880f87affd282e) |
 | **Claude Max 代充** | **¥720** | ➖ 持平 | ¥1460 | 15 家 | Aisou智充 | [对比全部报价 ↗](https://aibuy.top/share/price/380b47a4ef83ea68f6857f13) |
 | **Claude Team 成品号** | **¥411.2** | ➖ 持平 | ¥1030 | 5 家 | 小鸟 ai | [对比全部报价 ↗](https://aibuy.top/share/price/90eb1c49fcb20b357cd40ec4) |
 | **Cursor 普号** | **¥0.8** | ➖ 持平 | ¥2 | 4 家 | 海海星星AI | [对比全部报价 ↗](https://aibuy.top/share/price/1006410c4001379007533ead) |
-| **Cursor 成品号** | **¥371** | 🔺 +¥301 | ¥371 | 5 家 | 壹号智连AI | [对比全部报价 ↗](https://aibuy.top/share/price/8f663b60bfb807e96b9cba0e) |
+| **Cursor 成品号** | **¥360.5** | 🔺 +¥290.5 | ¥360.5 | 5 家 | 壹号智连AI | [对比全部报价 ↗](https://aibuy.top/share/price/8f663b60bfb807e96b9cba0e) |
+| **GitHub Copilot 成品号** | **¥714.46** | ➖ 持平 | ¥714.46 | 1 家 | 源头Ai供应/招代理 | [对比全部报价 ↗](https://aibuy.top/share/price/6a194acf47a358b7d061179a) |
 | **GitHub Copilot Pro 代充** | **¥76.07** | ➖ 持平 | ¥76.07 | 1 家 | 独角兽AI阵地 | [对比全部报价 ↗](https://aibuy.top/share/price/5d80e96cd6113f560dc04846) |
 | **Claude 接码** | **¥1** | ➖ 持平 | ¥1.03 | 3 家 | 狗儿 | [对比全部报价 ↗](https://aibuy.top/share/price/fdd85738c142f654afe698e5) |
 
 ## 二、Claude Code / Cursor 选型与 Anthropic 防封号核心技巧
 
-1. **日常主力写代码（Cursor Pro）**：官网直充 \$20/月（约 ¥145），在 [**AIBuy 比价库**](https://aibuy.top/?view=deals) 对比 **Cursor 独享成品号** 当前去噪底价仅 **¥371**，临时体验 **Cursor 普号** 仅 **¥0.8**。
-2. **重度 Agent 自动重构（Claude Code + Claude Pro / Max 5x 20x）**：**Claude Pro 代充**底价 **¥128**、**成品号** **¥160**；全天候高并发跑 Claude Code 选 **Claude Max 成品号**（底价 **¥1028**）或在 [**AIBuy 资源对接**](https://aibuy.top/) 对接 `0 注入全透传原生签名` 的 CCMax Coding API。
+1. **日常主力写代码（Cursor Pro）**：官网直充 \$20/月（约 ¥145），在 [**AIBuy 比价库**](https://aibuy.top/?view=deals) 对比 **Cursor 独享成品号** 当前去噪底价仅 **¥360.5**，临时体验 **Cursor 普号** 仅 **¥0.8**。
+2. **重度 Agent 自动重构（Claude Code + Claude Pro / Max 5x 20x）**：**Claude Pro 代充**底价 **¥128**、**成品号** **¥92.52**；全天候高并发跑 Claude Code 选 **Claude Max 成品号**（底价 **¥1028**）或在 [**AIBuy 资源对接**](https://aibuy.top/) 对接 `0 注入全透传原生签名` 的 CCMax Coding API。
 3. **Claude 防封铁律**：固定单一欧美/日本纯净 IP、不要频繁切换多国节点、避免使用被污染的免费机场公共出口。
 
 ## 三、热门 AI 编程 IDE 与开发者工具精选导航
@@ -44,8 +45,8 @@
 | **GitHub** | `github.com` | 开发工具 | 部分付费 | 托管代码、发现开源项目，通过版本管理和 Pull Request 开展团队协作。 | [名片页 ↗](https://aibuy.top/share/tool/github) |
 | **Cursor** | `cursor.com` | AI 编程 | 部分付费 | 面向开发者的 AI 代码编辑器。 | [名片页 ↗](https://aibuy.top/share/tool/catalog-26211cab28047f90f4) |
 | **扣子 Coze** | `coze.cn` | AI 工具 | 部分付费 | AI 智能体开发平台，可免费创建与发布 Bot。 | [名片页 ↗](https://aibuy.top/share/tool/catalog-fe5a6a73d3bcee948a) |
-| **OpenAI Codex Skills** | `github.com` | Agent Skills | 免费 | OpenAI 官方 Codex 技能目录，提供可复用技能及安装说明。 | [名片页 ↗](https://aibuy.top/share/tool/major-openai-codex-skills) |
 | **Claude Relay Service** | `github.com` | API 自建 | 免费 | 高星开源一站式 AI 订阅中转服务，支持 Claude、OpenAI、Gemini、Codex 统一接入与拼车… | [名片页 ↗](https://aibuy.top/share/tool/curated-claude-relay-service) |
+| **OpenAI Codex Skills** | `github.com` | Agent Skills | 免费 | OpenAI 官方 Codex 技能目录，提供可复用技能及安装说明。 | [名片页 ↗](https://aibuy.top/share/tool/major-openai-codex-skills) |
 | **Manus** | `manus.im` | AI 工具 | 部分付费 | 通用型自主 AI Agent 平台，能够在独立云端环境中规划并执行复杂多步任务。 | [名片页 ↗](https://aibuy.top/share/tool/curated-manus-im) |
 | **Team Codex 提链** | `oaipay.12001234.xyz` | 提链工具 | 免费 | 用于生成或提取 AI 订阅支付链接的第三方工具，支持方式以站内说明为准。 | [名片页 ↗](https://aibuy.top/share/tool/qq-3f9ea0723925) |
 | **Claude 环境检测** | `fuck-claude.vercel.app` | AI 账号辅助 | 免费 | 检测时区、语言、字体和 WebRTC 等浏览器环境信号，提供 Claude 使用环境的第三方风险参考及相关资料。 | [名片页 ↗](https://aibuy.top/share/tool/tool-fuck-claude) |
