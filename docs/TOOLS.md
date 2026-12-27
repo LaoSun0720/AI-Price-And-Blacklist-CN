@@ -1,6 +1,6 @@
 # 🧰 AIBuy 实用 AI 工具完整导航大全（全站 480 款）
 
-> 最近同步：`2026-12-27 18:16 CST` ｜ 全站共收录 `480` 款实用 AI 工具（对话大模型 / AI 编程 / AI 视频 / AI 绘画 / 语音音乐 / Agent 自动化 / 学术办公）｜ 在线检索：[**AIBuy 实用工具**](https://aibuy.top/?view=tools)
+> 最近同步：`2026-12-28 00:15 CST` ｜ 全站共收录 `480` 款实用 AI 工具（对话大模型 / AI 编程 / AI 视频 / AI 绘画 / 语音音乐 / Agent 自动化 / 学术办公）｜ 在线检索：[**AIBuy 实用工具**](https://aibuy.top/?view=tools)
 
 ## AI 工具（34）
 
@@ -160,8 +160,8 @@
 | **LINUX DO** | `linux.do` | 免费 | 中文技术交流社区，讨论开发、AI 工具、服务器与互联网资源。 | [详情 ↗](https://aibuy.top/share/tool/catalog-1942297501005cdd5e) |
 | **LINUX SB** | `linux.sb` | 免费 | 技术与互联网话题交流社区，浏览讨论和用户分享的资源信息。 | [详情 ↗](https://aibuy.top/share/tool/catalog-223b96a3a3ee0bc9de) |
 | **Reddit** | `reddit.com` | 免费 | 按兴趣主题组织的社区平台，浏览讨论、分享内容并参与技术与生活话题。 | [详情 ↗](https://aibuy.top/share/tool/catalog-5e32528bd231ceb8f8) |
-| **NodeSeek** | `nodeseek.com` | 免费 | 中文服务器、VPS、网络线路与自托管技术交流社区。 | [详情 ↗](https://aibuy.top/share/tool/curated-nodeseek) |
 | **V2EX** | `v2ex.com` | 免费 | 老牌中文开发者与创意工作者社区，讨论编程、服务器、AI 工具与独立产品。 | [详情 ↗](https://aibuy.top/share/tool/curated-v2ex) |
+| **NodeSeek** | `nodeseek.com` | 免费 | 中文服务器、VPS、网络线路与自托管技术交流社区。 | [详情 ↗](https://aibuy.top/share/tool/curated-nodeseek) |
 | **小众软件** | `appinn.com` | 免费 | 专注发掘免费、小巧、实用与开源软件的中文工具分享与交流社区。 | [详情 ↗](https://aibuy.top/share/tool/curated-appinn) |
 | **Hacker News** | `news.ycombinator.com` | 免费 | Y Combinator 旗下极简无广告科技社区，聚合前沿 AI、开源项目与工程深度讨论。 | [详情 ↗](https://aibuy.top/share/tool/curated-hacker-news) |
 | **HelloGitHub** | `hellogithub.com` | 免费 | 面向中文开发者的开源项目月刊与精选社区，持续发掘有趣且实用的 GitHub 宝藏项目。 | [详情 ↗](https://aibuy.top/share/tool/curated-hellogithub) |
@@ -318,6 +318,25 @@
 | **Codex 开发规范** | `github.com` | 免费 | 面向 Codex 编程工作流的开发规范与指引。 | [详情 ↗](https://aibuy.top/share/tool/qq-5dcc44390838) |
 | **Codex Image2 Skill** | `github.com` | 免费 | 在 Codex 工作流中进行图像生成的技能项目。 | [详情 ↗](https://aibuy.top/share/tool/qq-a1ae3d9ccd32) |
 
+## 博客（14）
+
+| 工具名称 | 官方域名 | 计费方式 | 简介 | 名片页 |
+| :--- | :--- | :---: | :--- | :---: |
+| **Lil'Log** | `lilianweng.github.io` | 免费 | AI 研究员 Lilian Weng 的深度技术博客，系统梳理大模型、Agent、对齐与扩散模型原理。免费无广告。 | [详情 ↗](https://aibuy.top/share/tool/curated-lilian-weng-blog) |
+| **阮一峰的网络日志** | `ruanyifeng.com` | 免费 | 知名中文技术博客与科技爱好者周刊，每周精选全球前沿 AI 工具、开源项目与技术文章。 | [详情 ↗](https://aibuy.top/share/tool/curated-ruanyifeng-blog) |
+| **Ahead of AI** | `magazine.sebastianraschka.com` | 部分付费 | Sebastian Raschka 撰写的机器学习技术 Newsletter，深入讲解大模型架构、训练方法、论文及 AI 技术… | [详情 ↗](https://aibuy.top/share/tool/ahead-of-ai) |
+| **AI at Meta Blog** | `ai.meta.com` | 免费 | Meta 官方 AI 技术博客，发布生成式 AI、开源模型、计算机视觉和多模态研究进展。免费阅读。 | [详情 ↗](https://aibuy.top/share/tool/ai-at-meta-blog) |
+| **Anthropic News** | `anthropic.com` | 免费 | Anthropic 官方新闻与研究文章，重点覆盖 Claude、AI 安全、模型能力与技术进展。免费阅读。 | [详情 ↗](https://aibuy.top/share/tool/anthropic-news) |
+| **Eugene Yan** | `eugeneyan.com` | 免费 | 专注机器学习工程、LLM 评估与生产落地经验的技术博客，干货密集且清爽无广告。 | [详情 ↗](https://aibuy.top/share/tool/curated-eugene-yan-blog) |
+| **Jay Alammar** | `jalammar.github.io` | 免费 | 以直观图解闻名的大模型与 Transformer 科普博客，深入浅出讲解神经网络与推理机制。免费无广告。 | [详情 ↗](https://aibuy.top/share/tool/curated-jay-alammar-blog) |
+| **Google DeepMind Blog** | `deepmind.google` | 免费 | Google DeepMind 官方技术博客，分享 Gemini、机器人、科学研究及前沿 AI 技术成果。免费阅读。 | [详情 ↗](https://aibuy.top/share/tool/google-deepmind-blog) |
+| **Hugging Face Blog** | `huggingface.co` | 免费 | Hugging Face 官方及社区博客，提供开源模型介绍、机器学习教程和模型部署实践。免费阅读。 | [详情 ↗](https://aibuy.top/share/tool/hugging-face-blog) |
+| **Interconnects** | `interconnects.ai` | 部分付费 | Nathan Lambert 创办的 AI 研究 Newsletter，深入分析开源模型、后训练、强化学习与前沿模型生态。部分… | [详情 ↗](https://aibuy.top/share/tool/interconnects) |
+| **Latent Space** | `latent.space` | 部分付费 | 面向 AI 工程师的技术媒体与 Newsletter，涵盖模型发布、AI Agent、工程实践及行业访谈。提供免费内容与付费会… | [详情 ↗](https://aibuy.top/share/tool/latent-space) |
+| **OpenAI News** | `openai.com` | 免费 | OpenAI 官方资讯站，发布 GPT 模型、AI 研究成果、产品更新及安全技术文章。免费阅读。 | [详情 ↗](https://aibuy.top/share/tool/openai-news) |
+| **Simon Willison's Weblog** | `simonwillison.net` | 部分付费 | 知名开发者 Simon Willison 的个人技术博客，长期关注大语言模型、AI 编程、工具调用和实际开发实验。文章免费，另… | [详情 ↗](https://aibuy.top/share/tool/simon-willison-s-weblog) |
+| **The Batch** | `deeplearning.ai` | 免费 | DeepLearning.AI 推出的 AI 行业 Newsletter，由吴恩达团队整理模型进展、研究论文和重要行业新闻。免… | [详情 ↗](https://aibuy.top/share/tool/the-batch) |
+
 ## 二步验证（15）
 
 | 工具名称 | 官方域名 | 计费方式 | 简介 | 名片页 |
@@ -433,25 +452,6 @@
 | **RustDesk** | `rustdesk.com` | 免费 | 开源远程桌面，可自建中继服务器，免费。 | [详情 ↗](https://aibuy.top/share/tool/rustdesk) |
 | **TeamViewer** | `teamviewer.com` | 部分付费 | 老牌远程控制软件，个人非商用免费，商用付费。 | [详情 ↗](https://aibuy.top/share/tool/teamviewer) |
 | **ToDesk** | `todesk.com` | 部分付费 | 国内远程控制软件，个人基础版免费。 | [详情 ↗](https://aibuy.top/share/tool/todesk) |
-
-## 博客（14）
-
-| 工具名称 | 官方域名 | 计费方式 | 简介 | 名片页 |
-| :--- | :--- | :---: | :--- | :---: |
-| **Lil'Log** | `lilianweng.github.io` | 免费 | AI 研究员 Lilian Weng 的深度技术博客，系统梳理大模型、Agent、对齐与扩散模型原理。免费无广告。 | [详情 ↗](https://aibuy.top/share/tool/curated-lilian-weng-blog) |
-| **阮一峰的网络日志** | `ruanyifeng.com` | 免费 | 知名中文技术博客与科技爱好者周刊，每周精选全球前沿 AI 工具、开源项目与技术文章。 | [详情 ↗](https://aibuy.top/share/tool/curated-ruanyifeng-blog) |
-| **Ahead of AI** | `magazine.sebastianraschka.com` | 部分付费 | Sebastian Raschka 撰写的机器学习技术 Newsletter，深入讲解大模型架构、训练方法、论文及 AI 技术… | [详情 ↗](https://aibuy.top/share/tool/ahead-of-ai) |
-| **AI at Meta Blog** | `ai.meta.com` | 免费 | Meta 官方 AI 技术博客，发布生成式 AI、开源模型、计算机视觉和多模态研究进展。免费阅读。 | [详情 ↗](https://aibuy.top/share/tool/ai-at-meta-blog) |
-| **Anthropic News** | `anthropic.com` | 免费 | Anthropic 官方新闻与研究文章，重点覆盖 Claude、AI 安全、模型能力与技术进展。免费阅读。 | [详情 ↗](https://aibuy.top/share/tool/anthropic-news) |
-| **Eugene Yan** | `eugeneyan.com` | 免费 | 专注机器学习工程、LLM 评估与生产落地经验的技术博客，干货密集且清爽无广告。 | [详情 ↗](https://aibuy.top/share/tool/curated-eugene-yan-blog) |
-| **Jay Alammar** | `jalammar.github.io` | 免费 | 以直观图解闻名的大模型与 Transformer 科普博客，深入浅出讲解神经网络与推理机制。免费无广告。 | [详情 ↗](https://aibuy.top/share/tool/curated-jay-alammar-blog) |
-| **Google DeepMind Blog** | `deepmind.google` | 免费 | Google DeepMind 官方技术博客，分享 Gemini、机器人、科学研究及前沿 AI 技术成果。免费阅读。 | [详情 ↗](https://aibuy.top/share/tool/google-deepmind-blog) |
-| **Hugging Face Blog** | `huggingface.co` | 免费 | Hugging Face 官方及社区博客，提供开源模型介绍、机器学习教程和模型部署实践。免费阅读。 | [详情 ↗](https://aibuy.top/share/tool/hugging-face-blog) |
-| **Interconnects** | `interconnects.ai` | 部分付费 | Nathan Lambert 创办的 AI 研究 Newsletter，深入分析开源模型、后训练、强化学习与前沿模型生态。部分… | [详情 ↗](https://aibuy.top/share/tool/interconnects) |
-| **Latent Space** | `latent.space` | 部分付费 | 面向 AI 工程师的技术媒体与 Newsletter，涵盖模型发布、AI Agent、工程实践及行业访谈。提供免费内容与付费会… | [详情 ↗](https://aibuy.top/share/tool/latent-space) |
-| **OpenAI News** | `openai.com` | 免费 | OpenAI 官方资讯站，发布 GPT 模型、AI 研究成果、产品更新及安全技术文章。免费阅读。 | [详情 ↗](https://aibuy.top/share/tool/openai-news) |
-| **Simon Willison's Weblog** | `simonwillison.net` | 部分付费 | 知名开发者 Simon Willison 的个人技术博客，长期关注大语言模型、AI 编程、工具调用和实际开发实验。文章免费，另… | [详情 ↗](https://aibuy.top/share/tool/simon-willison-s-weblog) |
-| **The Batch** | `deeplearning.ai` | 免费 | DeepLearning.AI 推出的 AI 行业 Newsletter，由吴恩达团队整理模型进展、研究论文和重要行业新闻。免… | [详情 ↗](https://aibuy.top/share/tool/the-batch) |
 
 ## 邮箱工具（18）
 
