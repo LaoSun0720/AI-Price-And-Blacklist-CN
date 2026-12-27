@@ -1,26 +1,26 @@
 {
   "schemaVersion": 5,
   "date": "2026-12-27",
-  "updatedAt": "2026-12-27 06:16 CST",
+  "updatedAt": "2026-12-27 12:16 CST",
   "specCount": 61,
-  "totalAvailableOffers": 407,
+  "totalAvailableOffers": 416,
   "specs": [
     {
       "id": "7279cc22358b568d058502e2",
       "name": "ChatGPT 普号",
       "category": "ChatGPT",
       "cleanMinPrice": 0.02,
-      "medianPrice": 0.515,
+      "medianPrice": 0.53,
       "maxPrice": 27.43,
       "currency": "CNY",
-      "availableCount": 32,
+      "availableCount": 35,
       "cleanLowestMerchant": "若真不烧心小店（对接ruozhen）"
     },
     {
       "id": "b38b2b47ceaf437181d7c59e",
       "name": "ChatGPT Go 代充",
       "category": "ChatGPT",
-      "cleanMinPrice": 27.76,
+      "cleanMinPrice": 27.75,
       "medianPrice": 27.89,
       "maxPrice": 29.5,
       "currency": "CNY",
@@ -31,12 +31,12 @@
       "id": "3e8050cea7782edbb6f780e1",
       "name": "ChatGPT Plus 成品号",
       "category": "ChatGPT",
-      "cleanMinPrice": 60.0,
-      "medianPrice": 60.0,
-      "maxPrice": 150.0,
+      "cleanMinPrice": 13.74,
+      "medianPrice": 22.0,
+      "maxPrice": 48.4,
       "currency": "CNY",
-      "availableCount": 6,
-      "cleanLowestMerchant": "Cobra"
+      "availableCount": 7,
+      "cleanLowestMerchant": "FranklyBuilds的AI小店"
     },
     {
       "id": "23e14963a3f30dc9d3ec8fbd",
@@ -57,7 +57,7 @@
       "medianPrice": 945.0,
       "maxPrice": 3515.0,
       "currency": "CNY",
-      "availableCount": 34,
+      "availableCount": 32,
       "cleanLowestMerchant": "知客AI（对接：ZKAI）"
     },
     {
@@ -76,21 +76,21 @@
       "name": "ChatGPT Pro 代充",
       "category": "ChatGPT",
       "cleanMinPrice": 582.0,
-      "medianPrice": 964.79,
+      "medianPrice": 970.0,
       "maxPrice": 3422.95,
       "currency": "CNY",
-      "availableCount": 35,
+      "availableCount": 38,
       "cleanLowestMerchant": "王哈哈Ai"
     },
     {
       "id": "f9f29735d3c58d1570d46277",
       "name": "ChatGPT Team / Business 成品号",
       "category": "ChatGPT",
-      "cleanMinPrice": 14.06,
-      "medianPrice": 21.2,
-      "maxPrice": 46.64,
+      "cleanMinPrice": 13.74,
+      "medianPrice": 14.06,
+      "maxPrice": 34.35,
       "currency": "CNY",
-      "availableCount": 9,
+      "availableCount": 12,
       "cleanLowestMerchant": "FranklyBuilds的AI小店"
     },
     {
@@ -108,9 +108,9 @@
       "id": "a8118a54d053afdcd69d1ff5",
       "name": "ChatGPT Team / Business 代充",
       "category": "ChatGPT",
-      "cleanMinPrice": 14.38,
-      "medianPrice": 14.38,
-      "maxPrice": 14.38,
+      "cleanMinPrice": 13.99,
+      "medianPrice": 13.99,
+      "maxPrice": 13.99,
       "currency": "CNY",
       "availableCount": 1,
       "cleanLowestMerchant": "AI小墨（对接🐴：XIAOMO）"
@@ -131,7 +131,7 @@
       "name": "Claude 普号",
       "category": "Claude",
       "cleanMinPrice": 1.03,
-      "medianPrice": 1.8,
+      "medianPrice": 1.79,
       "maxPrice": 8.5,
       "currency": "CNY",
       "availableCount": 8,
@@ -156,7 +156,7 @@
       "medianPrice": 142.0,
       "maxPrice": 180.4,
       "currency": "CNY",
-      "availableCount": 11,
+      "availableCount": 10,
       "cleanLowestMerchant": "Aisou智充"
     },
     {
@@ -165,7 +165,7 @@
       "category": "Claude",
       "cleanMinPrice": 1028.0,
       "medianPrice": 1262.83,
-      "maxPrice": 2158.8,
+      "maxPrice": 2117.68,
       "currency": "CNY",
       "availableCount": 8,
       "cleanLowestMerchant": "AI低价源头站"
@@ -200,7 +200,7 @@
       "medianPrice": 17.6,
       "maxPrice": 18.73,
       "currency": "CNY",
-      "availableCount": 9,
+      "availableCount": 10,
       "cleanLowestMerchant": "奶龙小屋"
     },
     {
@@ -220,7 +220,7 @@
       "category": "Gemini",
       "cleanMinPrice": 27.0,
       "medianPrice": 27.0,
-      "maxPrice": 48.0,
+      "maxPrice": 30.87,
       "currency": "CNY",
       "availableCount": 3,
       "cleanLowestMerchant": "Gemini 小当家 【代理对接 X-AI-HEIMAO】"
@@ -240,22 +240,22 @@
       "id": "fc897b98ac9928181f91bb03",
       "name": "Gemini Pro 代充",
       "category": "Gemini",
-      "cleanMinPrice": 36.19,
+      "cleanMinPrice": 33.2,
       "medianPrice": 64.25,
       "maxPrice": 64.25,
       "currency": "CNY",
       "availableCount": 2,
-      "cleanLowestMerchant": "水水ai小铺"
+      "cleanLowestMerchant": "土豆AI小铺"
     },
     {
       "id": "270cd5ff604057dfd8cde2fe",
       "name": "Gemini Ultra 成品号",
       "category": "Gemini",
       "cleanMinPrice": 150.0,
-      "medianPrice": 382.5,
-      "maxPrice": 1398.0,
+      "medianPrice": 261.0,
+      "maxPrice": 574.2,
       "currency": "CNY",
-      "availableCount": 18,
+      "availableCount": 20,
       "cleanLowestMerchant": "Claude Pro独享席位·Claude Max独享席位·Claude Ultra独享席位·美国云Mac mini电脑方案·美国家宽直发·代理对接：sss333"
     },
     {
@@ -317,22 +317,22 @@
       "id": "751c3b1548316d7cbd089ec2",
       "name": "SuperGrok 成品号",
       "category": "Grok",
-      "cleanMinPrice": 74.2,
-      "medianPrice": 74.2,
-      "maxPrice": 185.5,
+      "cleanMinPrice": 660.0,
+      "medianPrice": 660.0,
+      "maxPrice": 684.74,
       "currency": "CNY",
-      "availableCount": 5,
-      "cleanLowestMerchant": "月饼店铺"
+      "availableCount": 6,
+      "cleanLowestMerchant": "Aisou智充"
     },
     {
       "id": "574dd0791749fe4c3c01c5cb",
       "name": "SuperGrok 代充",
       "category": "Grok",
-      "cleanMinPrice": 441.42,
+      "cleanMinPrice": 415.09,
       "medianPrice": 660.0,
-      "maxPrice": 722.7,
+      "maxPrice": 720.5,
       "currency": "CNY",
-      "availableCount": 13,
+      "availableCount": 12,
       "cleanLowestMerchant": "水水ai小铺"
     },
     {
@@ -343,7 +343,7 @@
       "medianPrice": 608.0,
       "maxPrice": 1880.0,
       "currency": "CNY",
-      "availableCount": 9,
+      "availableCount": 10,
       "cleanLowestMerchant": "X的ai小店"
     },
     {
@@ -361,23 +361,23 @@
       "id": "2ff5a0f38607ae906353a42f",
       "name": "Gmail 邮箱",
       "category": "邮箱",
-      "cleanMinPrice": 1.21,
+      "cleanMinPrice": 0.37,
       "medianPrice": 5.14,
       "maxPrice": 12.0,
       "currency": "CNY",
-      "availableCount": 7,
-      "cleanLowestMerchant": "AI创星【代理码1122】"
+      "availableCount": 8,
+      "cleanLowestMerchant": "水水ai小铺"
     },
     {
       "id": "f3995c1f3676e3cb50b3a14a",
       "name": "Outlook / Hotmail 邮箱",
       "category": "邮箱",
       "cleanMinPrice": 0.02,
-      "medianPrice": 0.03,
+      "medianPrice": 0.04,
       "maxPrice": 8.22,
       "currency": "CNY",
-      "availableCount": 10,
-      "cleanLowestMerchant": "口粮Mail"
+      "availableCount": 8,
+      "cleanLowestMerchant": "ai源头"
     },
     {
       "id": "fa5f24ce13a9faf93a40913e",
@@ -438,12 +438,12 @@
       "id": "58f4b6ec326c6580422c209e",
       "name": "Dreamina / 即梦 代充",
       "category": "其他",
-      "cleanMinPrice": 31.87,
-      "medianPrice": 31.87,
-      "maxPrice": 31.87,
+      "cleanMinPrice": 31.86,
+      "medianPrice": 31.86,
+      "maxPrice": 31.86,
       "currency": "CNY",
       "availableCount": 1,
-      "cleanLowestMerchant": "小鸟 ai"
+      "cleanLowestMerchant": "水水ai小铺"
     },
     {
       "id": "5d80e96cd6113f560dc04846",
@@ -472,8 +472,8 @@
       "name": "Kiro Pro 成品号",
       "category": "其他",
       "cleanMinPrice": 97.5,
-      "medianPrice": 173.8,
-      "maxPrice": 274.5,
+      "medianPrice": 145.8,
+      "maxPrice": 188.0,
       "currency": "CNY",
       "availableCount": 8,
       "cleanLowestMerchant": "真的不赚钱，就为了交个朋友"
@@ -561,7 +561,7 @@
       "category": "其他",
       "cleanMinPrice": 0.15,
       "medianPrice": 0.21,
-      "maxPrice": 0.22,
+      "maxPrice": 0.25,
       "currency": "CNY",
       "availableCount": 4,
       "cleanLowestMerchant": "MuseAi的神"
@@ -581,9 +581,9 @@
       "id": "01cfdf202dcf8cd3fe1e9c0f",
       "name": "Notion 代充",
       "category": "其他",
-      "cleanMinPrice": 5.49,
-      "medianPrice": 5.49,
-      "maxPrice": 5.49,
+      "cleanMinPrice": 5.39,
+      "medianPrice": 5.39,
+      "maxPrice": 5.39,
       "currency": "CNY",
       "availableCount": 1,
       "cleanLowestMerchant": "水水ai小铺"
@@ -594,7 +594,7 @@
       "category": "其他",
       "cleanMinPrice": 300.0,
       "medianPrice": 400.0,
-      "maxPrice": 513.97,
+      "maxPrice": 512.7,
       "currency": "CNY",
       "availableCount": 3,
       "cleanLowestMerchant": "月饼科技社"
@@ -670,10 +670,10 @@
       "name": "通用接码",
       "category": "接码",
       "cleanMinPrice": 1.03,
-      "medianPrice": 1.34,
+      "medianPrice": 1.12,
       "maxPrice": 1.74,
       "currency": "CNY",
-      "availableCount": 6,
+      "availableCount": 5,
       "cleanLowestMerchant": "狗儿"
     }
   ]
