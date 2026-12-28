@@ -1,6 +1,6 @@
 # 🎨 2026 热门 AI 视频生成、AI 绘画生图、AI 语音克隆、AI 音乐与办公工具大全
 
-> 更新时间：`2026-12-28 18:16 CST` ｜ 全站共收录 `480` 款正版 AI 工具 ｜ 在线分类筛选与搜索：[**AIBuy 实用 AI 工具库（aibuy.top/?view=tools）**](https://aibuy.top/?view=tools)
+> 更新时间：`2026-12-29 00:16 CST` ｜ 全站共收录 `520` 款正版 AI 工具 ｜ 在线分类筛选与搜索：[**AIBuy 实用 AI 工具库（aibuy.top/?view=tools）**](https://aibuy.top/?view=tools)
 
 覆盖 **AI 视频生成（Sora、Runway、可灵 Kling、即梦、海螺 Hailuo、Vidu、Pika、Veo、HeyGen）**、**AI 绘画与设计（Midjourney、Flux、Stable Diffusion、ComfyUI、Recraft、Ideogram）**、**AI 语音与音乐（ElevenLabs、Suno、Udio、Fish Audio）** 及 **AI PPT / 效率办公（Gamma、Notion AI）** 等热门工具官网入口与计费对比。
 
@@ -26,19 +26,24 @@
 | **Unsplash** | 设计与素材 | `unsplash.com` | 免费 | 高质量免费图片素材库，可商用。 | [详情 ↗](https://aibuy.top/share/tool/unsplash) |
 | **Canva** | 国外知名 | `canva.com` | 部分付费 | 在线设计平台，提供模板、演示文稿和 AI 创作工具。 | [详情 ↗](https://aibuy.top/share/tool/canva) |
 | **Content Credentials 验证** | AI 内容鉴别 | `contentcredentials.org` | 免费 | C2PA 内容凭证查验，查看图片来源和 AI 生成标记，免费。 | [详情 ↗](https://aibuy.top/share/tool/content-credentials) |
+| **Addy Osmani Agent Skills** | Agent Skills | `github.com` | 免费 | 由 Addy Osmani 维护的生产级软件工程 Agent Skills 集合（skills.addy.ie），沉淀… | [详情 ↗](https://aibuy.top/share/tool/curated-addyosmani-agent-skills) |
 | **AFFiNE** | 效率办公 | `affine.pro` | 部分付费 | 融合文档、白板与数据库的开源一体化知识工作空间，支持本地优先与自托管部署。 | [详情 ↗](https://aibuy.top/share/tool/curated-affine) |
 | **AI or Not** | AI 内容鉴别 | `aiornot.com` | 部分付费 | 多模态 AI 生成内容识别平台，支持文本、图片、音频与深度伪造来源检测。 | [详情 ↗](https://aibuy.top/share/tool/curated-aiornot) |
 | **Black Forest Labs** | 国外知名 | `bfl.ai` | 部分付费 | FLUX 系列顶级图像生成模型研发团队官网，提供模型发布资讯与官方 API 入口。 | [详情 ↗](https://aibuy.top/share/tool/curated-black-forest-labs) |
 | **Blender** | 设计与素材 | `blender.org` | 免费 | 全球知名开源免费 3D 建模、动画、视频剪辑与渲染创作套件，完全无广告。 | [详情 ↗](https://aibuy.top/share/tool/curated-blender) |
 | **Calibre** | 效率办公 | `calibre-ebook.com` | 免费 | 功能全面的免费开源电子书管理、阅读与格式转换工具，支持 EPUB、PDF 与 Kindle。 | [详情 ↗](https://aibuy.top/share/tool/curated-calibre) |
+| **chatgpt2api** | API 自建 | `github.com` | 免费 | Go 语言编写的高并发开源协议网关，支持文本、生图与语音转写，兼容 OpenAI 接口与号池管理。 | [详情 ↗](https://aibuy.top/share/tool/curated-chatgpt2api-basketikun) |
 | **CheckCC** | AI 账号辅助 | `github.com` | 免费 | 专为 Claude 使用环境与账号风控设计的开源检测项目，排查 IP、时区与浏览器特征一致性。 | [详情 ↗](https://aibuy.top/share/tool/curated-check-cc) |
 | **豆包** | AI 工具 | `doubao.com` | 部分付费 | 字节跳动官方 AI 助手，支持中文对话、写作、搜索、语音交互与图像生成。免费无广告。 | [详情 ↗](https://aibuy.top/share/tool/curated-doubao) |
 | **Draw.io** | 效率办公 | `app.diagrams.net` | 免费 | 免费开源无广告的在线与离线流程图、架构图及 UML 绘制工具，免注册即用。 | [详情 ↗](https://aibuy.top/share/tool/curated-drawio) |
 | **fal.ai** | 开放平台 | `fal.ai` | 按量计费 | 面向多模态生成模型的极速推理 API 平台，支持 FLUX、视频与音频模型按次调用。 | [详情 ↗](https://aibuy.top/share/tool/curated-fal-ai) |
+| **FFmpeg Skill** | Agent Skills | `github.com` | 免费 | 面向 Claude Code、Cursor 与 Codex 的本地 FFmpeg 视频剪辑技能，一句话完成字幕、竖屏、… | [详情 ↗](https://aibuy.top/share/tool/curated-ffmpeg-skill) |
 | **Firecrawl** | AI 搭建 | `firecrawl.dev` | 部分付费 | 专为大模型设计的开源网页抓取与结构化工具，可将网站转为干净的 Markdown 与 JSON。开源可自建。 | [详情 ↗](https://aibuy.top/share/tool/curated-firecrawl) |
 | **Fish Audio** | 国外知名 | `fish.audio` | 部分付费 | 开源驱动的高自然度多语言 AI 语音合成与声音克隆平台，中文与情感停顿表现出色。 | [详情 ↗](https://aibuy.top/share/tool/curated-fish-audio) |
 | **Flameshot** | 效率办公 | `flameshot.org` | 免费 | 跨平台开源截图与标注工具，支持箭头、马赛克、序号与快捷保存，清爽无广告。 | [详情 ↗](https://aibuy.top/share/tool/curated-flameshot) |
+| **Freefall** | AI 工具 | `github.com` | 免费 | 开源 macOS 语音与屏幕操作 Agent（freefall.run），OpenAI Skydive 开源替代，说话… | [详情 ↗](https://aibuy.top/share/tool/curated-freefall) |
 | **HeyGen** | 国外知名 | `heygen.com` | 部分付费 | AI 数字人播报与多语言视频唇形同步翻译平台，适合产品介绍与出海视频制作。 | [详情 ↗](https://aibuy.top/share/tool/curated-heygen) |
+| **HyperFrames** | 设计与素材 | `github.com` | 免费 | HeyGen 开源 AI 视频编辑器（hyperframes.studio），支持配合 Claude Code / C… | [详情 ↗](https://aibuy.top/share/tool/curated-hyperframes) |
 | **IINA** | 效率办公 | `iina.io` | 免费 | 基于 mpv 的现代开源 macOS 视频播放器，界面简洁、支持海量格式与在线字幕，无广告。 | [详情 ↗](https://aibuy.top/share/tool/curated-iina) |
 | **沉浸式翻译** | 效率办公 | `immersivetranslate.com` | 部分付费 | 双语对照网页、PDF 与视频字幕翻译扩展，支持接入多家 AI 大模型提升译文质量。 | [详情 ↗](https://aibuy.top/share/tool/curated-immersive-translate) |
 | **剪映** | 国外知名 | `capcut.cn` | 部分付费 | 跨平台全能视频剪辑软件，内置 AI 字幕识别、智能配音与一键成片工具。 | [详情 ↗](https://aibuy.top/share/tool/curated-jianying-capcut) |
@@ -55,6 +60,7 @@
 | **Mermaid Live** | 设计与素材 | `mermaid.live` | 免费 | 开源文本转流程图、时序图与架构图在线编辑器，直接粘贴 AI 生成的 Mermaid 代码即可出图。 | [详情 ↗](https://aibuy.top/share/tool/curated-mermaid-live) |
 | **NoMachine** | 远程协助 | `nomachine.com` | 部分付费 | 高性能跨平台远程桌面软件，支持流畅音视频传输与局域网直连，个人版免费无广告。 | [详情 ↗](https://aibuy.top/share/tool/curated-nomachine) |
 | **NotebookLM** | AI 工具 | `notebooklm.google.com` | 免费 | Google 推出的 AI 资料研究与笔记助手，基于上传文档生成问答、大纲与音频播客。免费使用。 | [详情 ↗](https://aibuy.top/share/tool/curated-notebooklm) |
+| **Open Design** | 设计与素材 | `github.com` | 免费 | 本地优先开源协作 AI 设计 Agent 工作台（open-design.ai），一站式与 Agent 共同创作原型、… | [详情 ↗](https://aibuy.top/share/tool/curated-open-design) |
 | **Penpot** | 设计与素材 | `penpot.app` | 免费 | 开源跨平台界面设计与原型协作工具，支持原生 SVG、CSS 导出与自托管部署。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-penpot) |
 | **Raycast** | 效率办公 | `raycast.com` | 部分付费 | 高颜值现代桌面启动器与效率工具，支持剪贴板历史、窗口管理与海量社区扩展。基础版免费。 | [详情 ↗](https://aibuy.top/share/tool/curated-raycast) |
 | **Rectangle** | 效率办公 | `rectangleapp.com` | 免费 | 轻量开源的 macOS 窗口分屏与快捷键管理工具，无广告且即装即用。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-rectangle-app) |
@@ -69,8 +75,10 @@
 | **通义万相** | 设计与素材 | `tongyi.aliyun.com` | 部分付费 | 阿里云官方 AI 创意作画与视频生成平台，支持文生图、涂鸦作画与电商场景生成。 | [详情 ↗](https://aibuy.top/share/tool/curated-tongyi-wanxiang) |
 | **Typst** | 效率办公 | `typst.app` | 免费 | 现代化极速开源排版系统，语法简洁、实时预览，可作为 LaTeX 的轻量高效替代方案。 | [详情 ↗](https://aibuy.top/share/tool/curated-typst) |
 | **Udio** | 国外知名 | `udio.com` | 部分付费 | 高音质 AI 音乐与人声创作平台，支持风格精细控制、分段续写与音轨拆分。免费增值。 | [详情 ↗](https://aibuy.top/share/tool/curated-udio) |
+| **Unslop** | Agent Skills | `github.com` | 免费 | 专注消除粗糙模板感的 Claude Skill，自动重构配色、层级与留白，将速成原型打磨为精致设计界面。 | [详情 ↗](https://aibuy.top/share/tool/curated-unslop) |
 | **Upscayl** | 设计与素材 | `upscayl.org` | 免费 | 开源跨平台离线 AI 图片无损超分放大工具，本地运行保护隐私且完全免费无广告。 | [详情 ↗](https://aibuy.top/share/tool/curated-upscayl) |
 | **Vidu** | 国外知名 | `vidu.com` | 部分付费 | 支持多主体一致性参考生视频的 AI 视频创作平台，适合动漫与剧情短片制作。 | [详情 ↗](https://aibuy.top/share/tool/curated-vidu-ai) |
+| **VoiceStudio** | AI 工具 | `github.com` | 免费 | 开源全本地运行 ElevenLabs 替代工具（voicestudio.sh），支持 646 种语言的声音克隆、语音设… | [详情 ↗](https://aibuy.top/share/tool/curated-voicestudio) |
 | **WasItAI** | AI 内容鉴别 | `wasitai.com` | 部分付费 | 在线 AI 图片来源检测工具，综合分析图像特征与 C2PA 内容凭证以辨别真伪。 | [详情 ↗](https://aibuy.top/share/tool/curated-wasitai) |
 | **Xinference** | API 自建 | `github.com` | 免费 | 开源分布式 AI 模型推理框架，一条命令即可部署语言、语音与多模态模型并提供兼容 API。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-xinference) |
 | **DeepL** | 效率办公 | `deepl.com` | 部分付费 | 高质量 AI 翻译工具，免费增值。 | [详情 ↗](https://aibuy.top/share/tool/deepl) |
@@ -105,4 +113,4 @@
 | **XMind** | 效率办公 | `xmind.cn` | 部分付费 | 思维导图软件，免费增值。 | [详情 ↗](https://aibuy.top/share/tool/xmind) |
 | **语雀** | 效率办公 | `yuque.com` | 部分付费 | 蚂蚁集团的在线文档与知识库，免费增值。 | [详情 ↗](https://aibuy.top/share/tool/yuque) |
 
-- 查看完整 **480 款 AI 工具全分类索引** 👉 [**`docs/TOOLS.md`**](./TOOLS.md) 或访问 [**aibuy.top/?view=tools**](https://aibuy.top/?view=tools)。
+- 查看完整 **520 款 AI 工具全分类索引** 👉 [**`docs/TOOLS.md`**](./TOOLS.md) 或访问 [**aibuy.top/?view=tools**](https://aibuy.top/?view=tools)。

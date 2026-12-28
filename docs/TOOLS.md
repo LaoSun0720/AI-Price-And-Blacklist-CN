@@ -1,8 +1,8 @@
-# 🧰 AIBuy 实用 AI 工具完整导航大全（全站 480 款）
+# 🧰 AIBuy 实用 AI 工具完整导航大全（全站 520 款）
 
-> 最近同步：`2026-12-28 18:16 CST` ｜ 全站共收录 `480` 款实用 AI 工具（对话大模型 / AI 编程 / AI 视频 / AI 绘画 / 语音音乐 / Agent 自动化 / 学术办公）｜ 在线检索：[**AIBuy 实用工具**](https://aibuy.top/?view=tools)
+> 最近同步：`2026-12-29 00:16 CST` ｜ 全站共收录 `520` 款实用 AI 工具（对话大模型 / AI 编程 / AI 视频 / AI 绘画 / 语音音乐 / Agent 自动化 / 学术办公）｜ 在线检索：[**AIBuy 实用工具**](https://aibuy.top/?view=tools)
 
-## AI 工具（34）
+## AI 工具（36）
 
 | 工具名称 | 官方域名 | 计费方式 | 简介 | 名片页 |
 | :--- | :--- | :---: | :--- | :---: |
@@ -27,12 +27,14 @@
 | **豆包** | `doubao.com` | 部分付费 | 字节跳动官方 AI 助手，支持中文对话、写作、搜索、语音交互与图像生成。免费无广告。 | [详情 ↗](https://aibuy.top/share/tool/curated-doubao) |
 | **Exa** | `exa.ai` | 部分付费 | 面向 AI 应用与研究的神经语义搜索引擎，提供网页检索与开发者 API。 | [详情 ↗](https://aibuy.top/share/tool/curated-exa-ai) |
 | **Felo AI** | `felo.ai` | 部分付费 | 跨语言实时 AI 搜索引擎，支持多语种资料检索、思维导图与演示文稿生成。免费增值。 | [详情 ↗](https://aibuy.top/share/tool/curated-felo-ai) |
+| **Freefall** | `github.com` | 免费 | 开源 macOS 语音与屏幕操作 Agent（freefall.run），OpenAI Skydive 开源替代，说话即可自动… | [详情 ↗](https://aibuy.top/share/tool/curated-freefall) |
 | **HuggingChat** | `huggingface.co` | 免费 | Hugging Face 推出的免费开源模型在线对话平台，可零门槛体验前沿开源大模型。免费无广告。 | [详情 ↗](https://aibuy.top/share/tool/curated-huggingchat) |
 | **秘塔 AI 搜索** | `metaso.cn` | 部分付费 | 无广告中文 AI 搜索引擎，直接整理来源引用、思维导图与深度研究报告。免费增值。 | [详情 ↗](https://aibuy.top/share/tool/curated-metaso) |
 | **NextChat** | `github.com` | 免费 | 轻量开源跨平台 AI 对话客户端，支持一键自部署与自定义多模型 API。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-nextchat) |
 | **NotebookLM** | `notebooklm.google.com` | 免费 | Google 推出的 AI 资料研究与笔记助手，基于上传文档生成问答、大纲与音频播客。免费使用。 | [详情 ↗](https://aibuy.top/share/tool/curated-notebooklm) |
 | **OpenClaw** | `openclaw.ai` | 免费 | 爆火开源本地个人 AI 助手框架，打通 IM 聊天软件、浏览器自动化与定时任务执行。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-openclaw) |
 | **Page Assist** | `github.com` | 免费 | 开源浏览器本地 AI 侧边栏扩展，可直连 Ollama 或兼容 API 进行网页总结与对话。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-page-assist) |
+| **VoiceStudio** | `github.com` | 免费 | 开源全本地运行 ElevenLabs 替代工具（voicestudio.sh），支持 646 种语言的声音克隆、语音设计、视频… | [详情 ↗](https://aibuy.top/share/tool/curated-voicestudio) |
 | **Kimi** | `kimi.com` | 部分付费 | Moonshot AI 的中文助手，适合资料阅读、搜索和长文整理。 | [详情 ↗](https://aibuy.top/share/tool/kimi) |
 | **Meta AI** | `meta.ai` | 部分付费 | Meta 的 AI 助手，提供对话、搜索和图片创作。 | [详情 ↗](https://aibuy.top/share/tool/major-meta-ai) |
 | **Le Chat** | `chat.mistral.ai` | 部分付费 | Mistral AI 的官方对话产品，支持研究、写作和文件处理。 | [详情 ↗](https://aibuy.top/share/tool/major-mistral) |
@@ -111,6 +113,38 @@
 | **Adobe Firefly** | `firefly.adobe.com` | 部分付费 | Adobe 的生成式创作工具，覆盖图片、设计和视频工作流。 | [详情 ↗](https://aibuy.top/share/tool/major-firefly) |
 | **Notion AI** | `notion.so` | 部分付费 | 在 Notion 中整理文档、搜索知识和辅助写作的 AI 功能。 | [详情 ↗](https://aibuy.top/share/tool/major-notion-ai) |
 
+## 模型检测真伪（27）
+
+| 工具名称 | 官方域名 | 计费方式 | 简介 | 名片页 |
+| :--- | :--- | :---: | :--- | :---: |
+| **Dubias（原 lm-detector）** | `github.com` | 免费 | 原名 lm-detector（lm.ikale.io），GitHub 热门开源大模型行为指纹检测工具与参考库，提供 Web 端… | [详情 ↗](https://aibuy.top/share/tool/curated-dubias-lm-detector) |
+| **满血AI** | `manxue.ai` | 免费 | 提供糖果测试、检测导航和可疑样本参考，辅助判断 AI 模型是否存在降级或冒用。 | [详情 ↗](https://aibuy.top/share/tool/tool-manxue) |
+| **RelayRadar 中转雷达** | `github.com` | 免费 | 开源 AI 中转站质量监控与验真工具，通过行为指纹检测降智漂移、暗注提示词与计费异常。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-relay-radar) |
+| **Artificial Analysis** | `artificialanalysis.ai` | 免费 | 独立 AI 模型性能、输出速度、延迟与价格基准评测榜单，客观对比主流模型与 API 供应商。 | [详情 ↗](https://aibuy.top/share/tool/curated-artificial-analysis) |
+| **Claude Detector** | `github.com` | 免费 | 开源 Claude API 中转掺假黑盒检测平台，内置 19 项自动探针甄别套壳与异常计费。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-claude-detector) |
+| **AI Model Fingerprint 数据集** | `github.com` | 免费 | 开源 AI 模型随机数分布指纹数据集，收录 17 款主流模型经 OpenRouter 采样的原始响应与相似度对比分析。 | [详情 ↗](https://aibuy.top/share/tool/curated-ai-model-fingerprint) |
+| **ccfingerprint** | `github.com` | 免费 | 开源 AI 模型身份指纹与降智检测工具，结合能力/知识探针与本地确定性评分，识别中转站偷换模型与推理降级。 | [详情 ↗](https://aibuy.top/share/tool/curated-ccfingerprint) |
+| **Chanshui 掺水审计站** | `github.com` | 免费 | 开源可自托管 LLM 网关审计工作台（chanshui.dev），提供模型指纹归因、缓存/工具调用/思考链证据与完整度评分。 | [详情 ↗](https://aibuy.top/share/tool/curated-chanshui) |
+| **Claude Model Fingerprint** | `github.com` | 免费 | 面向 Claude Code 与 AI Agent 的开源诊断技能，通过自省与压力测试排查当前 API 是否为官方原版 Cla… | [详情 ↗](https://aibuy.top/share/tool/curated-claude-skill-model-fingerprint) |
+| **Codex Candy Eval** | `github.com` | 免费 | 面向 CLIProxyAPI 的开源 Codex 降智测试插件，结合糖果题与模型指纹检测账号或渠道是否出现隐性降智。 | [详情 ↗](https://aibuy.top/share/tool/curated-cpa-codex-candy-eval) |
+| **hlwy-ai-checker** | `github.com` | 免费 | 基于 LLM 行为指纹的开源第三方 AI API 验真工具，排查中转站掺假、换模与渠道一致性问题。 | [详情 ↗](https://aibuy.top/share/tool/curated-hlwy-ai-checker) |
+| **LiveBench** | `livebench.ai` | 免费 | 持续更新防污染的开源大模型综合评测基准，定期刷新数学、编程与推理测试题。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-livebench) |
+| **llm-fingerprint-detector** | `github.com` | 免费 | 基于《One Token Is Enough》论文的零依赖 TypeScript 开源 CLI，通过单 Token 分布的 J… | [详情 ↗](https://aibuy.top/share/tool/curated-llm-fingerprint-detector) |
+| **llm-verify** | `github.com` | 免费 | 开源第三方 AI API 取证检测工具，内置 36 组行为指纹探针，帮助识别用廉价模型冒充 Claude 或 ChatGPT… | [详情 ↗](https://aibuy.top/share/tool/curated-llm-verify) |
+| **LLMmap** | `github.com` | 免费 | USENIX Security 开源主动式大模型指纹识别工具，类似大模型领域的 Nmap，仅需 3–8 次黑盒探测即可识别底层… | [详情 ↗](https://aibuy.top/share/tool/curated-llmmap) |
+| **Model Check** | `github.com` | 免费 | 开源 Claude / OpenAI API 中转站体检框架（model-check.org），分层排查功能阉割、模型掺水、流… | [详情 ↗](https://aibuy.top/share/tool/curated-model-check-core) |
+| **OpenCompass** | `opencompass.org.cn` | 免费 | 上海人工智能实验室推出的开源大模型综合评测体系与榜单，覆盖中英文多维度能力测试。 | [详情 ↗](https://aibuy.top/share/tool/curated-opencompass) |
+| **Promptfoo** | `promptfoo.dev` | 免费 | 开源本地 LLM 提示词对比、回归评测与安全红队测试工具，可用于自检 API 输出质量与一致性。 | [详情 ↗](https://aibuy.top/share/tool/curated-promptfoo) |
+| **SWE-bench** | `swebench.com` | 免费 | 基于真实 GitHub 仓库 Issue 与单元测试的权威 AI 编程能力评测基准与公开榜单。 | [详情 ↗](https://aibuy.top/share/tool/curated-swe-bench) |
+| **Uni-LLM-Bench** | `github.com` | 免费 | 开源自托管轻量化 LLM API 基准测试平台，同时支持模型指纹比对与多维模型质量评测。 | [详情 ↗](https://aibuy.top/share/tool/curated-uni-llm-bench) |
+| **ModelTrace** | `github.com` | 免费 | 开源模型身份与一致性检测项目，检测结果供参考。 | [详情 ↗](https://aibuy.top/share/tool/qq-e62c4d28395a) |
+| **禾维 AI** | `hvoyai.com` | 免费 | 检测 AI API 的连通性、响应特征与模型一致性，提供中转站实测数据。 | [详情 ↗](https://aibuy.top/share/tool/verify-hvoyai) |
+| **大模型照妖镜** | `llmtest.cn` | 免费 | 从协议、响应结构、身份一致性与签名等维度检测 API 模型，辅助识别可疑接口。 | [详情 ↗](https://aibuy.top/share/tool/verify-llmtest) |
+| **MODELOC** | `modeloc.com` | 免费 | 检测中转站模型与官方模型的一致性，提供可信度榜单与检测记录。 | [详情 ↗](https://aibuy.top/share/tool/verify-modeloc) |
+| **Ofox 模型验真** | `ofox.ai` | 免费 | 比较 API 响应与 Claude、GPT、Gemini 基准的行为特征，查看逐项检测结果。 | [详情 ↗](https://aibuy.top/share/tool/verify-ofox) |
+| **Veridrop** | `veridrop.org` | 免费 | 通过 Claude 签名、协议字段与行为特征检查模型一致性，并提供检测报告。 | [详情 ↗](https://aibuy.top/share/tool/verify-veridrop) |
+| **真测 Ztest** | `ztest.ai` | 免费 | 提供中转站模型真实性、响应质量与可用性检测及可信度排行。 | [详情 ↗](https://aibuy.top/share/tool/verify-ztest) |
+
 ## AI 账号辅助（37）
 
 | 工具名称 | 官方域名 | 计费方式 | 简介 | 名片页 |
@@ -166,7 +200,7 @@
 | **Hacker News** | `news.ycombinator.com` | 免费 | Y Combinator 旗下极简无广告科技社区，聚合前沿 AI、开源项目与工程深度讨论。 | [详情 ↗](https://aibuy.top/share/tool/curated-hacker-news) |
 | **HelloGitHub** | `hellogithub.com` | 免费 | 面向中文开发者的开源项目月刊与精选社区，持续发掘有趣且实用的 GitHub 宝藏项目。 | [详情 ↗](https://aibuy.top/share/tool/curated-hellogithub) |
 
-## 开发工具（26）
+## 开发工具（28）
 
 | 工具名称 | 官方域名 | 计费方式 | 简介 | 名片页 |
 | :--- | :--- | :---: | :--- | :---: |
@@ -176,7 +210,9 @@
 | **Bruno** | `usebruno.com` | 免费 | 轻量开源、本地文件优先的 API 调试客户端，无需云端账号、无广告且天然适配 Git 协作。 | [详情 ↗](https://aibuy.top/share/tool/curated-bruno-api) |
 | **CyberChef** | `gchq.github.io` | 免费 | 开源纯浏览器端数据编解码、加解密、压缩与格式分析工具箱，离线可用无广告。 | [详情 ↗](https://aibuy.top/share/tool/curated-cyberchef) |
 | **DBeaver** | `dbeaver.io` | 部分付费 | 跨平台通用数据库客户端，支持 PostgreSQL、MySQL、SQLite 等数十种数据库，社区版免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-dbeaver) |
+| **DeskDive** | `github.com` | 免费 | 纯 Rust 编写的超轻量跨平台桌面接管引擎（&lt;=25MB，deskdive.dev），&lt;6ms 截屏并提供 MCP 服务，兼… | [详情 ↗](https://aibuy.top/share/tool/curated-deskdive) |
 | **Ghostty** | `ghostty.org` | 免费 | 原生 GPU 加速的跨平台开源终端模拟器，启动极快、零广告且深度契合系统原生体验。 | [详情 ↗](https://aibuy.top/share/tool/curated-ghostty) |
+| **GPU Task Manager** | `github.com` | 免费 | 面向 Windows/Linux/WSL 的开源 GPU 任务管理器，实时展示分进程显存、算力与 LLM KV-Cache 占… | [详情 ↗](https://aibuy.top/share/tool/curated-gputaskman) |
 | **Hoppscotch** | `hoppscotch.io` | 免费 | 开源轻量网页端 API 开发与测试套件，支持 REST、GraphQL 与 WebSocket，清爽无广告。 | [详情 ↗](https://aibuy.top/share/tool/curated-hoppscotch) |
 | **IT-Tools** | `it-tools.tech` | 免费 | 开源无广告开发者在线工具箱，聚合编解码、加密哈希、JSON/YAML、正则与网络换算。 | [详情 ↗](https://aibuy.top/share/tool/curated-it-tools) |
 | **JSON Crack** | `jsoncrack.com` | 部分付费 | 开源数据结构可视化工具，将 JSON、YAML、XML 与 CSV 一键渲染为交互式关系图谱。 | [详情 ↗](https://aibuy.top/share/tool/curated-json-crack) |
@@ -197,26 +233,6 @@
 | **Visual Studio Code** | `code.visualstudio.com` | 免费 | 微软免费开源的代码编辑器，插件生态丰富。 | [详情 ↗](https://aibuy.top/share/tool/vscode) |
 | **Wireshark** | `wireshark.org` | 免费 | 专业开源网络协议分析工具，可抓取和分析网络数据包，排查 TCP、DNS、TLS 等协议问题。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/wireshark) |
 
-## 模型检测真伪（15）
-
-| 工具名称 | 官方域名 | 计费方式 | 简介 | 名片页 |
-| :--- | :--- | :---: | :--- | :---: |
-| **满血AI** | `manxue.ai` | 免费 | 提供糖果测试、检测导航和可疑样本参考，辅助判断 AI 模型是否存在降级或冒用。 | [详情 ↗](https://aibuy.top/share/tool/tool-manxue) |
-| **RelayRadar 中转雷达** | `github.com` | 免费 | 开源 AI 中转站质量监控与验真工具，通过行为指纹检测降智漂移、暗注提示词与计费异常。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-relay-radar) |
-| **Artificial Analysis** | `artificialanalysis.ai` | 免费 | 独立 AI 模型性能、输出速度、延迟与价格基准评测榜单，客观对比主流模型与 API 供应商。 | [详情 ↗](https://aibuy.top/share/tool/curated-artificial-analysis) |
-| **Claude Detector** | `github.com` | 免费 | 开源 Claude API 中转掺假黑盒检测平台，内置 19 项自动探针甄别套壳与异常计费。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-claude-detector) |
-| **LiveBench** | `livebench.ai` | 免费 | 持续更新防污染的开源大模型综合评测基准，定期刷新数学、编程与推理测试题。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-livebench) |
-| **OpenCompass** | `opencompass.org.cn` | 免费 | 上海人工智能实验室推出的开源大模型综合评测体系与榜单，覆盖中英文多维度能力测试。 | [详情 ↗](https://aibuy.top/share/tool/curated-opencompass) |
-| **Promptfoo** | `promptfoo.dev` | 免费 | 开源本地 LLM 提示词对比、回归评测与安全红队测试工具，可用于自检 API 输出质量与一致性。 | [详情 ↗](https://aibuy.top/share/tool/curated-promptfoo) |
-| **SWE-bench** | `swebench.com` | 免费 | 基于真实 GitHub 仓库 Issue 与单元测试的权威 AI 编程能力评测基准与公开榜单。 | [详情 ↗](https://aibuy.top/share/tool/curated-swe-bench) |
-| **ModelTrace** | `github.com` | 免费 | 开源模型身份与一致性检测项目，检测结果供参考。 | [详情 ↗](https://aibuy.top/share/tool/qq-e62c4d28395a) |
-| **禾维 AI** | `hvoyai.com` | 免费 | 检测 AI API 的连通性、响应特征与模型一致性，提供中转站实测数据。 | [详情 ↗](https://aibuy.top/share/tool/verify-hvoyai) |
-| **大模型照妖镜** | `llmtest.cn` | 免费 | 从协议、响应结构、身份一致性与签名等维度检测 API 模型，辅助识别可疑接口。 | [详情 ↗](https://aibuy.top/share/tool/verify-llmtest) |
-| **MODELOC** | `modeloc.com` | 免费 | 检测中转站模型与官方模型的一致性，提供可信度榜单与检测记录。 | [详情 ↗](https://aibuy.top/share/tool/verify-modeloc) |
-| **Ofox 模型验真** | `ofox.ai` | 免费 | 比较 API 响应与 Claude、GPT、Gemini 基准的行为特征，查看逐项检测结果。 | [详情 ↗](https://aibuy.top/share/tool/verify-ofox) |
-| **Veridrop** | `veridrop.org` | 免费 | 通过 Claude 签名、协议字段与行为特征检查模型一致性，并提供检测报告。 | [详情 ↗](https://aibuy.top/share/tool/verify-veridrop) |
-| **真测 Ztest** | `ztest.ai` | 免费 | 提供中转站模型真实性、响应质量与可用性检测及可信度排行。 | [详情 ↗](https://aibuy.top/share/tool/verify-ztest) |
-
 ## 提链工具（7）
 
 | 工具名称 | 官方域名 | 计费方式 | 简介 | 名片页 |
@@ -229,29 +245,38 @@
 | **KakaoPay 提链 · 169abc** | `kakaopay.169abc.xyz` | 免费 | 用于生成或提取 AI 订阅支付链接的第三方工具，支持方式以站内说明为准。 | [详情 ↗](https://aibuy.top/share/tool/qq-6a599d718f48) |
 | **GPT 荷兰提链** | `github.com` | 免费 | 用于提取 ChatGPT 荷兰地区支付链接的开源工具。 | [详情 ↗](https://aibuy.top/share/tool/qq-e33846a7b709) |
 
-## AI 编程（32）
+## AI 编程（41）
 
 | 工具名称 | 官方域名 | 计费方式 | 简介 | 名片页 |
 | :--- | :--- | :---: | :--- | :---: |
 | **Cursor** | `cursor.com` | 部分付费 | 面向开发者的 AI 代码编辑器。 | [详情 ↗](https://aibuy.top/share/tool/catalog-26211cab28047f90f4) |
+| **agent-autoloop** | `github.com` | 免费 | 让命令行 AI Agent 在后台持续自动接活与推进任务，平时静默运行，仅在遇到关键决策时发卡片提醒人工拍板。 | [详情 ↗](https://aibuy.top/share/tool/curated-agent-autoloop) |
 | **Aider** | `aider.chat` | 免费 | 开源终端 AI 结对编程工具，深度集成 Git 仓库并支持主流云端与本地模型。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-aider) |
 | **Augment Code** | `augmentcode.com` | 部分付费 | 面向大型工程代码库的 AI 编程助手，擅长深度上下文索引与跨文件重构。 | [详情 ↗](https://aibuy.top/share/tool/curated-augment-code) |
 | **Bolt.new** | `bolt.new` | 部分付费 | StackBlitz 推出的浏览器内 AI 全栈开发工具，即时生成、运行并预览 Web 应用。 | [详情 ↗](https://aibuy.top/share/tool/curated-bolt-new) |
 | **ccusage** | `ccusage.com` | 免费 | 开发者常用 Claude Code 与 Codex 本地用量统计工具，按日、周与会话精准追踪 Token 与成本。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-ccusage) |
+| **Claude Cage** | `github.com` | 免费 | 专为 Claude 打造的开源轻量化隔离虚拟机，防网络泄露，支持多账号隔离管理、远程部署与移动端操控。 | [详情 ↗](https://aibuy.top/share/tool/curated-claude-cage) |
 | **Claude Code** | `code.claude.com` | 部分付费 | Anthropic 官方终端 AI 编程代理，支持代码库理解、多文件修改与命令行执行。 | [详情 ↗](https://aibuy.top/share/tool/curated-claude-code) |
 | **Cline** | `github.com` | 免费 | 开源 VS Code 自主编程代理插件，支持自定义模型 API、终端命令和文件编辑。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-cline) |
 | **Codex Plugin for Claude Code** | `github.com` | 免费 | OpenAI 官方推出的 Claude Code 插件，可在 Claude Code 工作流中直接调用 Codex 审查与委派… | [详情 ↗](https://aibuy.top/share/tool/curated-codex-plugin-cc) |
 | **Continue** | `continue.dev` | 免费 | 开源 AI 编程插件，支持 VS Code 与 JetBrains，可自由接入 Ollama 或任意 API。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-continue-dev) |
+| **dsh-Go** | `github.com` | 免费 | 把 DeepSeek Harness、Claude Code、Codex、Antigravity 等 Agent 装进口袋，支… | [详情 ↗](https://aibuy.top/share/tool/curated-dsh-go) |
+| **Floorplan** | `github.com` | 免费 | 由 Claude 或 Codex 生成交互式白话代码架构地图，直观展示项目各模块之间的调用与数据流关系。 | [详情 ↗](https://aibuy.top/share/tool/curated-floorplan) |
 | **Gemini CLI** | `github.com` | 免费 | Google 官方开源终端 AI 代理，直接在命令行读写代码、执行工具与接入 MCP。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-gemini-cli) |
 | **GitHub Copilot** | `github.com` | 部分付费 | GitHub 官方 AI 编程助手，提供代码补全、对话编辑与 Pull Request 审查，含免费额度。 | [详情 ↗](https://aibuy.top/share/tool/curated-github-copilot) |
 | **Goose** | `github.com` | 免费 | 开源本地 AI 编程与自动化代理，支持桌面端与命令行并深度集成 MCP 扩展。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-goose-agent) |
+| **gstack** | `github.com` | 免费 | 热门开源 AI 编程交付工作流套件，为 Claude Code 等编码 Agent 提供代码审查、QA 验证、危险命令拦截与带… | [详情 ↗](https://aibuy.top/share/tool/curated-gstack) |
 | **Kiro** | `kiro.dev` | 部分付费 | AWS 推出的规范驱动 AI 开发 IDE，从需求文档、设计稿到任务拆解协同开发。 | [详情 ↗](https://aibuy.top/share/tool/curated-kiro-dev) |
 | **Lovable** | `lovable.dev` | 部分付费 | 对话式 AI 全栈应用生成平台，快速构建前后端网页产品并支持导出 GitHub 代码。 | [详情 ↗](https://aibuy.top/share/tool/curated-lovable-dev) |
+| **OpenBot** | `github.com` | 免费 | 本地优先开源多 Agent 桌面工作台，将 Codex、Claude Code、Gemini 与 Grok 整合在同一协同环境… | [详情 ↗](https://aibuy.top/share/tool/curated-openbot) |
 | **OpenHands** | `github.com` | 免费 | 开源自主软件工程代理平台，在安全沙箱容器中完成编码、测试与问题修复。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-openhands) |
 | **Orca** | `github.com` | 免费 | 开源多代理 AI 编程编排平台，支持用现有订阅并行调度 Claude Code、Codex、Grok 等多机器人。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-orca-agents) |
 | **Replit** | `replit.com` | 部分付费 | 云端在线开发与部署平台，内置 AI Agent 协助生成、调试并一键上线应用。 | [详情 ↗](https://aibuy.top/share/tool/curated-replit) |
 | **Roo Code** | `roocode.com` | 免费 | 开源多角色 AI 编程扩展，支持自定义工作模式、MCP 接入与任意兼容 API。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-roo-code) |
+| **T3 Code** | `github.com` | 免费 | 开源跨设备 AI 编程控制台（t3.codes），支持从任意电脑或手机远程管理与操控 Claude Code、Codex 等终… | [详情 ↗](https://aibuy.top/share/tool/curated-t3code) |
+| **TokenEconomizer** | `github.com` | 免费 | 微软开源的经验驱动黑盒成本控制框架，帮助编码 Agent 在保持代码质量的前提下显著压缩 Token 开销。 | [详情 ↗](https://aibuy.top/share/tool/curated-tokeneconomizer) |
 | **Trae** | `trae.ai` | 部分付费 | 字节跳动推出的 AI 原生 IDE，支持多模型切换与项目级智能代码生成。 | [详情 ↗](https://aibuy.top/share/tool/curated-trae) |
+| **Understand-Anything** | `github.com` | 免费 | 将任意代码库转为可交互、可检索的知识图谱，无缝适配 Claude Code、Codex、Cursor、Copilot 与 Ge… | [详情 ↗](https://aibuy.top/share/tool/curated-understand-anything) |
 | **v0** | `v0.app` | 部分付费 | Vercel 推出的 AI 前端与全栈界面生成工具，支持组件实时预览与代码导出。 | [详情 ↗](https://aibuy.top/share/tool/curated-v0-app) |
 | **Windsurf** | `windsurf.com` | 部分付费 | AI 原生代码编辑器，提供 Cascade 多步编程代理与全仓库上下文补全。 | [详情 ↗](https://aibuy.top/share/tool/curated-windsurf) |
 | **Zed** | `zed.dev` | 免费 | Rust 编写的高性能开源代码编辑器，内置多模型 AI 助手与多人协同编辑。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-zed-editor) |
@@ -266,7 +291,7 @@
 | **OpenAI Codex CLI** | `github.com` | 免费 | OpenAI 的开源编程代理，可在终端中处理代码任务。 | [详情 ↗](https://aibuy.top/share/tool/qq-8c3dc2a0187c) |
 | **Google Antigravity** | `antigravity.google` | 部分付费 | Google 的 AI 开发工具，面向代理编程与项目开发。 | [详情 ↗](https://aibuy.top/share/tool/qq-e4dd774cd864) |
 
-## API 自建（20）
+## API 自建（24）
 
 | 工具名称 | 官方域名 | 计费方式 | 简介 | 名片页 |
 | :--- | :--- | :---: | :--- | :---: |
@@ -274,12 +299,16 @@
 | **One Hub** | `github.com` | 免费 | 开源多渠道大模型 API 聚合与分发管理系统，支持多供应商路由、额度控制与统计面板。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-one-hub) |
 | **Claude Code Hub** | `github.com` | 免费 | 现代化开源 Claude Code 与 Codex API 代理平台，提供多供应商负载均衡、上下文缓存与统计。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-claude-code-hub) |
 | **ccapi** | `github.com` | 免费 | 开源 Claude Code 与 Codex 多中转配置管理工具，支持一键切换接口、环境变量与延迟测试。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-ccapi-manager) |
+| **chatgpt2api** | `github.com` | 免费 | Go 语言编写的高并发开源协议网关，支持文本、生图与语音转写，兼容 OpenAI 接口与号池管理。 | [详情 ↗](https://aibuy.top/share/tool/curated-chatgpt2api-basketikun) |
 | **Claude Code Nexus** | `github.com` | 免费 | 轻量开源 Claude Code 边缘代理网关，可将请求无缝转发至任意 OpenAI 兼容 API。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-claude-code-nexus) |
 | **CLIProxyAPI** | `github.com` | 免费 | 将主流 AI 编程 CLI 转为兼容 OpenAI 与 Claude 协议的开源本地代理网关。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-cliproxyapi) |
 | **Higress AI Gateway** | `higress.cn` | 免费 | 开源云原生 AI 网关，支持多模型统一代理、Token 限流、语义缓存与内容安全防护。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-higress) |
 | **llama-swap** | `github.com` | 免费 | 轻量开源本地模型按需切换代理，配合 llama.cpp 自动加载与卸载不同模型并提供统一 API。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-llama-swap) |
+| **Magpie** | `github.com` | 免费 | 开源多订阅额度聚合网关（usemagpie.ai），把 Claude、ChatGPT、Copilot、GLM、Kimi 等订阅… | [详情 ↗](https://aibuy.top/share/tool/curated-magpie) |
+| **OmniRoute** | `github.com` | 免费 | 开源多供应商 AI 接口聚合网关（omniroute.online），统一 OpenAI 兼容入口，支持智能路由、配额降级切换… | [详情 ↗](https://aibuy.top/share/tool/curated-omniroute) |
 | **One API** | `github.com` | 免费 | 经典开源大模型接口管理与分发系统，以标准 OpenAI 格式统一接入多家主流模型。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-one-api) |
 | **Portkey AI Gateway** | `github.com` | 免费 | 轻量快速的开源 AI API 网关，支持 200+ 模型统一接口、自动重试、降级回退与缓存。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-portkey-gateway) |
+| **RTK** | `github.com` | 免费 | 单二进制零依赖 Rust 开源 CLI 代理，在常见开发命令输出上削减 60%–90% LLM Token 消耗，适配 Cla… | [详情 ↗](https://aibuy.top/share/tool/curated-rtk) |
 | **SGLang** | `github.com` | 免费 | 高性能开源大模型与多模态推理服务框架，通过 RadixAttention 显著提升吞吐与响应速度。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-sglang) |
 | **TensorRT-LLM** | `github.com` | 免费 | NVIDIA 官方开源大模型 GPU 推理优化与服务框架，充分发挥显卡算力吞吐。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-tensorrt-llm) |
 | **TensorZero** | `github.com` | 免费 | Rust 编写的开源高性能 LLM 网关与观测优化框架，统一模型路由、回退与实验评估。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-tensorzero) |
@@ -291,15 +320,20 @@
 | **Ollama** | `github.com` | 免费 | 本地大语言模型运行与管理工具，支持下载和运行多种开源模型，并向本机或局域网提供模型 API。核心本地运行功能免费开源。 | [详情 ↗](https://aibuy.top/share/tool/ollama) |
 | **vLLM** | `github.com` | 免费 | 面向大语言模型在线服务的开源高吞吐推理引擎，支持批处理调度、GPU 推理及兼容 OpenAI 的 API 服务。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/vllm) |
 
-## Agent Skills（22）
+## Agent Skills（29）
 
 | 工具名称 | 官方域名 | 计费方式 | 简介 | 名片页 |
 | :--- | :--- | :---: | :--- | :---: |
 | **OpenAI Codex Skills** | `github.com` | 免费 | OpenAI 官方 Codex 技能目录，提供可复用技能及安装说明。 | [详情 ↗](https://aibuy.top/share/tool/major-openai-codex-skills) |
+| **Addy Osmani Agent Skills** | `github.com` | 免费 | 由 Addy Osmani 维护的生产级软件工程 Agent Skills 集合（skills.addy.ie），沉淀架构设计… | [详情 ↗](https://aibuy.top/share/tool/curated-addyosmani-agent-skills) |
+| **Agent-Reach** | `github.com` | 免费 | 给 AI Agent 装上全网阅读与检索能力的开源 CLI，覆盖 X、Reddit、YouTube、GitHub、B站与小红书… | [详情 ↗](https://aibuy.top/share/tool/curated-agent-reach) |
+| **agy-fast** | `github.com` | 免费 | 面向 Google Antigravity（CLI/Desktop/IDE）的非侵入式开源 MCP 加速插件，降低模型往返轮次… | [详情 ↗](https://aibuy.top/share/tool/curated-agy-fast) |
 | **Awesome MCP Servers** | `github.com` | 免费 | 社区精选的优质 MCP Server 目录，覆盖浏览器、数据库、文件与研发自动化工作流。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-awesome-mcp-servers) |
+| **Caveman** | `github.com` | 免费 | 爆火的极简表达 Agent Skill 与本地代理，大幅压缩回复与工具输出 Token，同时支持完整还原原始详细内容。 | [详情 ↗](https://aibuy.top/share/tool/curated-caveman) |
 | **Claude-BugHunter** | `github.com` | 免费 | 开源 Claude Code 安全审计与红队技能包，内置 85 项安全 Skills 与漏洞检测模式。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-claude-bughunter) |
 | **Context7** | `context7.com` | 免费 | 为 AI 编程助手实时注入最新版开源库文档与代码示例的 MCP 服务，避免模型幻觉。免费使用。 | [详情 ↗](https://aibuy.top/share/tool/curated-context7) |
 | **FastMCP** | `github.com` | 免费 | 简洁高效的开源 Python MCP 服务器开发框架，几行代码即可将本地工具与接口封装为 MCP 服务。 | [详情 ↗](https://aibuy.top/share/tool/curated-fastmcp) |
+| **FFmpeg Skill** | `github.com` | 免费 | 面向 Claude Code、Cursor 与 Codex 的本地 FFmpeg 视频剪辑技能，一句话完成字幕、竖屏、去停顿与… | [详情 ↗](https://aibuy.top/share/tool/curated-ffmpeg-skill) |
 | **Glama MCP** | `glama.ai` | 免费 | 收录海量开源 MCP Server 的在线目录与评分索引，支持按分类筛选与查看维护状态。 | [详情 ↗](https://aibuy.top/share/tool/curated-glama-mcp) |
 | **last30days-skill** | `github.com` | 免费 | 热门开源实时社媒调研 Agent 技能，自动聚合近 30 天 X、Reddit、HN 与 YouTube 讨论。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-last30days-skill) |
 | **MCP Servers 官方库** | `github.com` | 免费 | Model Context Protocol 官方参考服务器与社区集成索引，连接各类工具与数据源。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-mcp-servers-official) |
@@ -309,6 +343,8 @@
 | **Serena MCP** | `github.com` | 免费 | 开源语义代码检索与符号级编辑 MCP 工具，帮助编程代理高效理解并精准修改大型代码库。 | [详情 ↗](https://aibuy.top/share/tool/curated-serena-mcp) |
 | **skills.sh** | `skills.sh` | 免费 | Agent Skills 精选分发目录，支持命令行一键为 Claude Code 等代理安装高质量开发技能。 | [详情 ↗](https://aibuy.top/share/tool/curated-skills-sh) |
 | **Smithery** | `smithery.ai` | 免费 | 开放的 MCP Server 发现、托管与一键安装注册表平台，方便快速检索并接入各类 Agent 工具。 | [详情 ↗](https://aibuy.top/share/tool/curated-smithery-ai) |
+| **Taste Skill** | `github.com` | 免费 | 热门开源前端审美 Agent 技能包（tasteskill.dev），通过美术指导、参考图约束与浏览器自检告别千篇一律的 AI… | [详情 ↗](https://aibuy.top/share/tool/curated-taste-skill) |
+| **Unslop** | `github.com` | 免费 | 专注消除粗糙模板感的 Claude Skill，自动重构配色、层级与留白，将速成原型打磨为精致设计界面。 | [详情 ↗](https://aibuy.top/share/tool/curated-unslop) |
 | **Anthropic 官方 Skills** | `github.com` | 免费 | Anthropic 官方 Agent Skills 示例与技能库，涵盖文档、设计和开发任务。 | [详情 ↗](https://aibuy.top/share/tool/major-anthropic-skills) |
 | **Cloudflare Skills** | `github.com` | 免费 | Cloudflare 官方 Agent 技能库，帮助 AI 开发、部署和维护 Cloudflare 平台应用。 | [详情 ↗](https://aibuy.top/share/tool/major-cloudflare-skills) |
 | **Google Stitch Skills** | `github.com` | 免费 | 配合 Stitch MCP 使用的 Agent 技能库，连接界面设计、原型与前端开发工作流。 | [详情 ↗](https://aibuy.top/share/tool/major-google-stitch-skills) |
@@ -407,19 +443,21 @@
 | **Hiddify** | `github.com` | 免费 | 免费开源的跨平台代理客户端，支持 Windows、Android、iOS、macOS 和 Linux，可导入多种代理配置。 | [详情 ↗](https://aibuy.top/share/tool/hiddify) |
 | **sing-box** | `github.com` | 免费 | 开源通用代理平台及网络工具，支持多种代理协议、DNS 规则、TUN 与复杂路由配置。免费开源，不出售节点。 | [详情 ↗](https://aibuy.top/share/tool/sing-box) |
 
-## 设计与素材（25）
+## 设计与素材（27）
 
 | 工具名称 | 官方域名 | 计费方式 | 简介 | 名片页 |
 | :--- | :--- | :---: | :--- | :---: |
 | **ComfyUI** | `comfy.org` | 免费 | 开源节点式 AI 图像与视频生成引擎，支持 FLUX、Stable Diffusion 与丰富社区工作流。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-comfyui) |
 | **Unsplash** | `unsplash.com` | 免费 | 高质量免费图片素材库，可商用。 | [详情 ↗](https://aibuy.top/share/tool/unsplash) |
 | **Blender** | `blender.org` | 免费 | 全球知名开源免费 3D 建模、动画、视频剪辑与渲染创作套件，完全无广告。 | [详情 ↗](https://aibuy.top/share/tool/curated-blender) |
+| **HyperFrames** | `github.com` | 免费 | HeyGen 开源 AI 视频编辑器（hyperframes.studio），支持配合 Claude Code / Codex… | [详情 ↗](https://aibuy.top/share/tool/curated-hyperframes) |
 | **即梦 AI** | `jimeng.jianying.com` | 部分付费 | 字节跳动推出的中文 AI 图像与视频创作平台，中文语义理解出色，每日赠送免费积分无广告。 | [详情 ↗](https://aibuy.top/share/tool/curated-jimeng-ai) |
 | **Krita** | `krita.org` | 免费 | 专业免费开源数字绘画与插画软件，社区生态丰富并支持接入 AI 生成辅助插件。 | [详情 ↗](https://aibuy.top/share/tool/curated-krita) |
 | **LiblibAI 哩布哩布** | `liblib.art` | 部分付费 | 中文 AI 绘画模型与在线生图社区，聚合海量 LoRA 模型与在线 ComfyUI 工作流。 | [详情 ↗](https://aibuy.top/share/tool/curated-liblib-ai) |
 | **Lucide** | `lucide.dev` | 免费 | 开源简洁一致的现代 SVG 图标库，支持直接复制 SVG 代码与前端组件。免费开源无广告。 | [详情 ↗](https://aibuy.top/share/tool/curated-lucide-icons) |
 | **Manim** | `manim.community` | 免费 | 开源 Python 科学可视化与数学动画引擎，广泛用于知识科普视频与高质量图表制作。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-manim) |
 | **Mermaid Live** | `mermaid.live` | 免费 | 开源文本转流程图、时序图与架构图在线编辑器，直接粘贴 AI 生成的 Mermaid 代码即可出图。 | [详情 ↗](https://aibuy.top/share/tool/curated-mermaid-live) |
+| **Open Design** | `github.com` | 免费 | 本地优先开源协作 AI 设计 Agent 工作台（open-design.ai），一站式与 Agent 共同创作原型、网页、动… | [详情 ↗](https://aibuy.top/share/tool/curated-open-design) |
 | **Penpot** | `penpot.app` | 免费 | 开源跨平台界面设计与原型协作工具，支持原生 SVG、CSS 导出与自托管部署。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-penpot) |
 | **Simple Icons** | `simpleicons.org` | 免费 | 收录数千个知名科技产品与品牌官方 SVG 矢量图标的开源图标库，免费无广告。 | [详情 ↗](https://aibuy.top/share/tool/curated-simple-icons) |
 | **Squoosh** | `squoosh.app` | 免费 | Google 开源浏览器本地图片压缩与格式转换工具，支持 WebP/AVIF 实时对比，不上传服务器。免费无广告。 | [详情 ↗](https://aibuy.top/share/tool/curated-squoosh) |
@@ -526,7 +564,7 @@
 | **XMind** | `xmind.cn` | 部分付费 | 思维导图软件，免费增值。 | [详情 ↗](https://aibuy.top/share/tool/xmind) |
 | **语雀** | `yuque.com` | 部分付费 | 蚂蚁集团的在线文档与知识库，免费增值。 | [详情 ↗](https://aibuy.top/share/tool/yuque) |
 
-## AI 搭建（33）
+## AI 搭建（34）
 
 | 工具名称 | 官方域名 | 计费方式 | 简介 | 名片页 |
 | :--- | :--- | :---: | :--- | :---: |
@@ -545,6 +583,7 @@
 | **LM Studio** | `lmstudio.ai` | 免费 | 桌面端本地大模型运行与调试工具，一键下载 GGUF/MLX 模型并提供兼容 OpenAI 的本地 API。个人免费。 | [详情 ↗](https://aibuy.top/share/tool/curated-lm-studio) |
 | **Mem0** | `github.com` | 免费 | 开源 AI Agent 长期记忆层，为对话与智能体应用提供跨会话个性化记忆管理。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-mem0) |
 | **n8n** | `n8n.io` | 部分付费 | 开源可视化工作流与 AI Agent 自动化平台，支持自部署与数百种应用节点编排。社区自建免费。 | [详情 ↗](https://aibuy.top/share/tool/curated-n8n) |
+| **Paperclip** | `github.com` | 免费 | 高人气开源 AI Agent 团队管理与调度工作台（paperclip.ing），支持多任务编排、权限审批与进度追踪。 | [详情 ↗](https://aibuy.top/share/tool/curated-paperclip) |
 | **Perplexica** | `github.com` | 免费 | 开源可自托管的 AI 搜索引擎，结合 SearXNG 与本地或云端大模型实现无广告隐私检索。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-perplexica) |
 | **Pydantic AI** | `ai.pydantic.dev` | 免费 | Pydantic 团队推出的类型安全开源 Python AI Agent 框架，注重结构化输出与生产可靠性。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-pydantic-ai) |
 | **RAGFlow** | `github.com` | 免费 | 基于深度文档理解的开源 RAG 引擎，擅长复杂 PDF 与表格解析及可溯源知识库问答。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-ragflow) |
@@ -586,13 +625,14 @@
 | **Oracle Cloud** | `oracle.com` | 部分付费 | 甲骨文云，有永久免费套餐和付费云主机。 | [详情 ↗](https://aibuy.top/share/tool/oracle-cloud) |
 | **Vultr** | `vultr.com` | 按量计费 | 海外 VPS 云服务器，按小时计费，付费。 | [详情 ↗](https://aibuy.top/share/tool/vultr) |
 
-## AI 内容鉴别（11）
+## AI 内容鉴别（12）
 
 | 工具名称 | 官方域名 | 计费方式 | 简介 | 名片页 |
 | :--- | :--- | :---: | :--- | :---: |
 | **Content Credentials 验证** | `contentcredentials.org` | 免费 | C2PA 内容凭证查验，查看图片来源和 AI 生成标记，免费。 | [详情 ↗](https://aibuy.top/share/tool/content-credentials) |
 | **Copyleaks** | `copyleaks.com` | 部分付费 | AI 内容与抄袭检测平台，付费为主，有免费试用。 | [详情 ↗](https://aibuy.top/share/tool/copyleaks) |
 | **AI or Not** | `aiornot.com` | 部分付费 | 多模态 AI 生成内容识别平台，支持文本、图片、音频与深度伪造来源检测。 | [详情 ↗](https://aibuy.top/share/tool/curated-aiornot) |
+| **lmscan** | `github.com` | 免费 | 零依赖、可完全离线运行的开源 AI 文本鉴别与模型来源指纹工具，定位开源版 GPTZero 替代方案。 | [详情 ↗](https://aibuy.top/share/tool/curated-lmscan) |
 | **Sightengine AI 检测** | `sightengine.com` | 部分付费 | 专业 AI 生成图像在线识别入口，支持主流文生图模型置信度分析与内容审核。 | [详情 ↗](https://aibuy.top/share/tool/curated-sightengine-ai) |
 | **Slop or Not** | `slopornot.ai` | 免费 | 免费在线 AI 文本与图片鉴别工具，支持识别 SynthID 隐式水印、C2PA 凭证与像素特征。 | [详情 ↗](https://aibuy.top/share/tool/curated-slopornot) |
 | **WasItAI** | `wasitai.com` | 部分付费 | 在线 AI 图片来源检测工具，综合分析图像特征与 C2PA 内容凭证以辨别真伪。 | [详情 ↗](https://aibuy.top/share/tool/curated-wasitai) |
