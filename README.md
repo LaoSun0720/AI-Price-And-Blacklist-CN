@@ -12,7 +12,7 @@
 > 买 **ChatGPT Plus / Pro**、**Claude Pro / Max (Claude Code)**、**Cursor**、**Gemini**、**Grok** 成品号/代充，或对接 **API 中转 / AI 跑付号池**，最怕两件事：**引流假低价（日卡/试用号冒充月卡）** 和 **付完款遇到跑路站**。
 > 本仓库由 [**AIBuy（aibuy.top）**](https://aibuy.top) 每 6 小时自动同步全网公开在售报价（**已自动剔除日卡/引流异常噪点与缺货天价占位**）、跑付台子实时汇率/情报及社区核验的防骗黑名单，**免登录免费查真实底价、下单前 10 秒查黑名单**。
 
-🕒 **最近同步时间**：`2026-12-28 06:15 CST` ｜ 📊 **当前聚合在售报价**：`397` 条 ｜ 🤝 **在线供需对接帖**：`7,269` 条 ｜ 🧰 **收录实用 AI 工具**：`480` 款
+🕒 **最近同步时间**：`2026-12-28 12:15 CST` ｜ 📊 **当前聚合在售报价**：`404` 条 ｜ 🤝 **在线供需对接帖**：`7,269` 条 ｜ 🧰 **收录实用 AI 工具**：`480` 款
 
 ## 🧭 快速入口（AIBuy 网页版实时交互 & MCP 接入）
 
@@ -44,22 +44,22 @@
 | ChatGPT | **ChatGPT Plus 代充** | **¥107** | ➖ 持平 | ¥108 | ¥148.4 | 7 家 | 熊猫卡网 | [查全部渠道 ↗](https://aibuy.top/share/price/23e14963a3f30dc9d3ec8fbd) |
 | ChatGPT | **ChatGPT Pro 成品号** | **¥1221** | 🔺 +¥821.38 | ¥1221 | ¥1221 | 1 家 | 幽羊 AI | [查全部渠道 ↗](https://aibuy.top/share/price/ccd5e41005f8a346559981e1) |
 | ChatGPT | **ChatGPT Pro 代充** | **¥741.6** | 🔺 +¥159.6 | ¥741.6 | ¥741.6 | 1 家 | 诺亚的AI小铺 | [查全部渠道 ↗](https://aibuy.top/share/price/8819a10cd70d42fff8d230bc) |
-| Claude | **Claude Pro 成品号** | **¥205.6** | 🟢 ↓¥4.4 | ¥160 | ~¥514 | 6 家 | 鲸鱼 AI | [查全部渠道 ↗](https://aibuy.top/share/price/ebfa81fd4e9f544bad3aee1b) |
-| Claude | **Claude Pro 代充** | **¥128** | ➖ 持平 | ¥142 | ¥210 | 10 家 | Aisou智充 | [查全部渠道 ↗](https://aibuy.top/share/price/4d4cade2e889e33c27b50faa) |
+| Claude | **Claude Pro 成品号** | **¥205.6** | 🟢 ↓¥4.4 | ¥160 | ~¥514 | 7 家 | 鲸鱼 AI | [查全部渠道 ↗](https://aibuy.top/share/price/ebfa81fd4e9f544bad3aee1b) |
+| Claude | **Claude Pro 代充** | **¥128** | ➖ 持平 | ¥142 | ¥153.99 | 9 家 | Aisou智充 | [查全部渠道 ↗](https://aibuy.top/share/price/4d4cade2e889e33c27b50faa) |
 | Claude | **Claude Max 成品号** | **¥1287.5** | 🔺 +¥51.5 | ¥1287.5 | ¥1287.5 | 1 家 | 青蛙AI·低价源头 | [查全部渠道 ↗](https://aibuy.top/share/price/d6b8ff0c2f880f87affd282e) |
 | 其他 | **Cursor 成品号** | **¥92.11** | ➖ 持平 | ¥190 | ¥906.4 | 5 家 | 奶小崽专卖小铺 | [查全部渠道 ↗](https://aibuy.top/share/price/8f663b60bfb807e96b9cba0e) |
 | 其他 | **Cursor 普号** | **¥0.8** | ➖ 持平 | ¥2 | ¥5.9 | 4 家 | 海海星星AI | [查全部渠道 ↗](https://aibuy.top/share/price/1006410c4001379007533ead) |
 | Gemini | **Gemini Pro 成品号** | **¥30.87** | ➖ 持平 | ¥30.87 | ¥150 | 3 家 | 土豆AI小铺 | [查全部渠道 ↗](https://aibuy.top/share/price/564953cb34cfef194f8a0d2f) |
 | Gemini | **Gemini Ultra 5x 成品号** | **¥498** | ➖ 持平 | ¥498 | ¥594 | 8 家 | Claude Pro独享席位·Claude… | [查全部渠道 ↗](https://aibuy.top/share/price/4a7d64ec2b1d13be52afc5cf) |
-| ChatGPT | **ChatGPT Team / Business 成品号** | **¥9.27** | 🔺 +¥0.87 | ¥10.5 | ¥131.25 | 8 家 | Grape AI🍇全网最低价 对接马：Gr… | [查全部渠道 ↗](https://aibuy.top/share/price/f9f29735d3c58d1570d46277) |
-| Claude | **Claude Team 成品号** | **¥192.75** | 🟢 ↓¥218.45 | ¥512.97 | ¥1169.88 | 7 家 | 水水ai小铺 | [查全部渠道 ↗](https://aibuy.top/share/price/90eb1c49fcb20b357cd40ec4) |
+| ChatGPT | **ChatGPT Team / Business 成品号** | **¥9.27** | 🔺 +¥0.87 | ¥10.5 | ¥131.25 | 10 家 | Grape AI🍇全网最低价 对接马：Gr… | [查全部渠道 ↗](https://aibuy.top/share/price/f9f29735d3c58d1570d46277) |
+| Claude | **Claude Team 成品号** | **¥411.2** | ➖ 持平 | ¥1082.26 | ¥1200 | 7 家 | 小鸟 ai | [查全部渠道 ↗](https://aibuy.top/share/price/90eb1c49fcb20b357cd40ec4) |
 | ChatGPT | **ChatGPT Go 成品号** | **¥29.62** | ➖ 持平 | ¥29.62 | ¥29.62 | 1 家 | 水水ai小铺 | [查全部渠道 ↗](https://aibuy.top/share/price/1a400bf1c50c380adaac16a7) |
 | ChatGPT | **ChatGPT Go 代充** | **¥26.99** | 🟢 ↓¥0.76 | ¥27.76 | ¥29.5 | 9 家 | 大个儿---欢迎分销--对接：97dg | [查全部渠道 ↗](https://aibuy.top/share/price/b38b2b47ceaf437181d7c59e) |
 | ChatGPT | **Codex 官方点数 卡密** | **¥75** | ➖ 持平 | ¥75 | ¥75 | 1 家 | AI源头批发旗舰店 | [查全部渠道 ↗](https://aibuy.top/share/price/194980c5721f0a3ea085c587) |
-| Grok | **Grok 普号** | **¥0.01** | ➖ 持平 | ¥0.05 | ¥0.5 | 5 家 | FranklyBuilds的AI小店 | [查全部渠道 ↗](https://aibuy.top/share/price/ab189cddcd492ecca09f3ea8) |
-| ChatGPT | **ChatGPT 普号** | **¥0.02** | ➖ 持平 | ¥0.5 | ¥2.5 | 33 家 | 风早小店 | [查全部渠道 ↗](https://aibuy.top/share/price/7279cc22358b568d058502e2) |
+| Grok | **Grok 普号** | **¥0.01** | ➖ 持平 | ¥0.03 | ¥0.5 | 5 家 | FranklyBuilds的AI小店 | [查全部渠道 ↗](https://aibuy.top/share/price/ab189cddcd492ecca09f3ea8) |
+| ChatGPT | **ChatGPT 普号** | **¥0.02** | ➖ 持平 | ¥0.3 | ¥2.5 | 34 家 | 风早小店 | [查全部渠道 ↗](https://aibuy.top/share/price/7279cc22358b568d058502e2) |
 | Claude | **Claude 普号** | **¥1.03** | ➖ 持平 | ¥1.77 | ¥90 | 10 家 | 老白AI | [查全部渠道 ↗](https://aibuy.top/share/price/1cce234bcb9272410c3f4fbf) |
-| ChatGPT | **ChatGPT Pro 500 成品号** | **¥719.6** | ➖ 持平 | ¥1188 | ¥1353 | 16 家 | AI批发 | [查全部渠道 ↗](https://aibuy.top/share/price/a1162b4e14a08aeb6f1272a7) |
+| ChatGPT | **ChatGPT Pro 500 成品号** | **¥719.6** | ➖ 持平 | ¥1188 | ¥1353 | 17 家 | AI批发 | [查全部渠道 ↗](https://aibuy.top/share/price/a1162b4e14a08aeb6f1272a7) |
 
 > 📌 **去噪说明**：已自动过滤把「1 天体验卡 / 共享试用号」标进月卡规格的引流假低价，并对离群缺货占位高价做去噪截断（带 `~` 标记）。查看每日独立榜单见 👉 [**`docs/DAILY_TOP20.md`**](./docs/DAILY_TOP20.md)，查看 **全部 78 个规格** 见 👉 [**`docs/PRICE_FULL.md`**](./docs/PRICE_FULL.md)。
 
@@ -86,9 +86,9 @@
 | **tmd** | Claude | 带F 4.5r/刀 · 不带F 4.1r/刀 | - | team_premium / 5x / 20x… | 🟢稳 6 / 🔴掉 13 | [实时页 ↗](https://aibuy.top/share/paofu/pf_tmd) |
 | **173-18088** | Claude | 单价 1.6r/刀 | 6.7 | all / pro / team / 5x /… | 🟢稳 0 / 🔴掉 3 | [实时页 ↗](https://aibuy.top/share/paofu/pf_173-18088) |
 | **never** | Gemini | 带F 1.3r/刀 · 不带F 0.8r/刀 | 6.7 | all / pro / ultra | 🟢稳 4 / 🔴掉 3 | [实时页 ↗](https://aibuy.top/share/paofu/pf_never) |
+| **supper** | Claude | 单价 3.9r/刀 | - | all / pro / team / 5x /… | 🟢稳 1 / 🔴掉 1 | [实时页 ↗](https://aibuy.top/share/paofu/pf_supper) |
 | **量序云** | Gemini | 带F 1.3r/刀 · 不带F 0.8r/刀 | - | all / pro / ultra | 🟢稳 1 / 🔴掉 10 | [实时页 ↗](https://aibuy.top/share/paofu/pf_pf-1796652310) |
 | **闪电** | Claude | 单价 3.5r/刀 | 6.75 | all / pro / team / 5x /… | 🟢稳 0 / 🔴掉 4 | [实时页 ↗](https://aibuy.top/share/paofu/pf_shandian) |
-| **supper** | Claude | 单价 3.9r/刀 | - | all / pro / team / 5x /… | 🟢稳 0 / 🔴掉 1 | [实时页 ↗](https://aibuy.top/share/paofu/pf_supper) |
 | **S1** | Claude | 带F 2.5r/刀 · 不带F 2.1r/刀 | 6.7 | all / pro / team / 5x /… | 🟢稳 0 / 🔴掉 0 | [实时页 ↗](https://aibuy.top/share/paofu/pf_s1) |
 | **202-8098** | Claude | 单价 2.8r/刀 | 6.75 | all / pro / team / 5x /… | 🟢稳 0 / 🔴掉 0 | [实时页 ↗](https://aibuy.top/share/paofu/pf_202-8098) |
 | **熊猫** | Claude | 单价 1.9r/刀 | - | pro / 5x / 20x | 🟢稳 0 / 🔴掉 0 | [实时页 ↗](https://aibuy.top/share/paofu/pf_panda) |
