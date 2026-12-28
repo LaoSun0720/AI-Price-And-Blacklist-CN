@@ -1,6 +1,6 @@
 # 💻 2026 AI 编程工具省钱订阅与防封指南：Claude Pro / Claude Max 20x (Claude Code) vs Cursor Pro vs Windsurf / Copilot
 
-> 更新时间：`2026-12-28 12:15 CST` ｜ 实时底价对比：[**AIBuy AI 编程账号比价库**](https://aibuy.top/?view=deals) ｜ 开发者 AI 工具库：[**aibuy.top/?view=tools**](https://aibuy.top/?view=tools)
+> 更新时间：`2026-12-28 18:16 CST` ｜ 实时底价对比：[**AIBuy AI 编程账号比价库**](https://aibuy.top/?view=deals) ｜ 开发者 AI 工具库：[**aibuy.top/?view=tools**](https://aibuy.top/?view=tools)
 
 针对使用 **Claude Code CLI**、**Cursor Pro**、**Windsurf**、**GitHub Copilot**、**Cline / Roo Code**、**Trae**、**Augment Code**、**v0 / Bolt.new / Lovable** 的程序员与独立开发者，实时汇总全网独享账号、正规代充及原生 Coding API 源头行情。
 
@@ -9,12 +9,12 @@
 | 编程订阅 / 账号规格 | 去噪真实底价 | 日涨跌 | 市场中位价 | 在售店铺 | 当前最低价店铺 | 实时比价 |
 | :--- | :---: | :---: | :---: | :---: | :--- | :---: |
 | **Codex 官方点数 卡密** | **¥75** | ➖ 持平 | ¥75 | 1 家 | AI源头批发旗舰店 | [对比全部报价 ↗](https://aibuy.top/share/price/194980c5721f0a3ea085c587) |
-| **Claude 普号** | **¥1.03** | ➖ 持平 | ¥1.77 | 10 家 | 老白AI | [对比全部报价 ↗](https://aibuy.top/share/price/1cce234bcb9272410c3f4fbf) |
-| **Claude Pro 成品号** | **¥205.6** | 🟢 ↓¥4.4 | ¥160 | 7 家 | 鲸鱼 AI | [对比全部报价 ↗](https://aibuy.top/share/price/ebfa81fd4e9f544bad3aee1b) |
-| **Claude Pro 代充** | **¥128** | ➖ 持平 | ¥142 | 9 家 | Aisou智充 | [对比全部报价 ↗](https://aibuy.top/share/price/4d4cade2e889e33c27b50faa) |
+| **Claude 普号** | **¥1.03** | ➖ 持平 | ¥1.77 | 12 家 | 老白AI | [对比全部报价 ↗](https://aibuy.top/share/price/1cce234bcb9272410c3f4fbf) |
+| **Claude Pro 成品号** | **¥205.6** | 🟢 ↓¥4.4 | ¥160 | 8 家 | 鲸鱼 AI | [对比全部报价 ↗](https://aibuy.top/share/price/ebfa81fd4e9f544bad3aee1b) |
+| **Claude Pro 代充** | **¥128** | ➖ 持平 | ¥142 | 10 家 | Aisou智充 | [对比全部报价 ↗](https://aibuy.top/share/price/4d4cade2e889e33c27b50faa) |
 | **Claude Max 5x 成品号** | **¥1236** | ➖ 持平 | ¥1311 | 2 家 | 海神-Ai-大玩家（招代理） | [对比全部报价 ↗](https://aibuy.top/share/price/d2ff3c4d5cf94a251f2885ea) |
-| **Claude Max 5x 代充** | **¥720** | ➖ 持平 | ¥720 | 6 家 | Aisou智充 | [对比全部报价 ↗](https://aibuy.top/share/price/e465cd469a36821cb99579f0) |
-| **Claude Max 20x 成品号** | **¥1013** | ➖ 持平 | ¥1050.6 | 5 家 | AI低价源头站 | [对比全部报价 ↗](https://aibuy.top/share/price/9a22ebb003f16d00f8ff1644) |
+| **Claude Max 5x 代充** | **¥720** | ➖ 持平 | ¥720 | 6 家 | 小久 | [对比全部报价 ↗](https://aibuy.top/share/price/e465cd469a36821cb99579f0) |
+| **Claude Max 20x 成品号** | **¥2158.79** | ➖ 持平 | ¥1589.99 | 6 家 | 水水ai小铺 | [对比全部报价 ↗](https://aibuy.top/share/price/9a22ebb003f16d00f8ff1644) |
 | **Claude Max 20x 代充** | **¥1450** | ➖ 持平 | ¥1529 | 12 家 | 小久 | [对比全部报价 ↗](https://aibuy.top/share/price/e6e244b2e0953e157bf045c9) |
 | **Claude Max 成品号** | **¥1287.5** | 🔺 +¥51.5 | ¥1287.5 | 1 家 | 青蛙AI·低价源头 | [对比全部报价 ↗](https://aibuy.top/share/price/d6b8ff0c2f880f87affd282e) |
 | **Claude Team 成品号** | **¥411.2** | ➖ 持平 | ¥1082.26 | 7 家 | 小鸟 ai | [对比全部报价 ↗](https://aibuy.top/share/price/90eb1c49fcb20b357cd40ec4) |

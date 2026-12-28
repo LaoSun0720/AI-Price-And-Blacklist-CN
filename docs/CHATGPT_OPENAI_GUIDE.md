@@ -1,6 +1,6 @@
 # 🤖 2026 ChatGPT Plus / ChatGPT Pro / Team / Sora / Codex 国内购买、正规代充与防降智全指南
 
-> 更新时间：`2026-12-28 12:15 CST` ｜ 实时库存比价：[**AIBuy ChatGPT 比价专区（aibuy.top）**](https://aibuy.top/?view=deals)
+> 更新时间：`2026-12-28 18:16 CST` ｜ 实时库存比价：[**AIBuy ChatGPT 比价专区（aibuy.top）**](https://aibuy.top/?view=deals)
 
 覆盖 **ChatGPT Plus（GPT-4o / GPT-4.5 / GPT-5 / o3 / o4-mini）**、**ChatGPT Pro（\$200 无限满血档 + Sora 高清额度）**、**ChatGPT Team / Business 团队席位**、**ChatGPT Go**、**ChatGPT 普号** 与 **OpenAI Codex 官方点数卡密** 的国内实时去噪底价与充值避坑方法（WildCard 野卡、FomePay、Dupay 停服后最新实测方案）。
 
@@ -8,22 +8,21 @@
 
 | 规格名称 | 去噪真实底价 | 日涨跌 | 市场中位价 | 在售店铺 | 当前最低价店铺 | 实时比价 |
 | :--- | :---: | :---: | :---: | :---: | :--- | :---: |
-| **ChatGPT 普号** | **¥0.02** | ➖ 持平 | ¥0.3 | 34 家 | 风早小店 | [对比全部报价 ↗](https://aibuy.top/share/price/7279cc22358b568d058502e2) |
-| **ChatGPT Go 成品号** | **¥29.62** | ➖ 持平 | ¥29.62 | 1 家 | 水水ai小铺 | [对比全部报价 ↗](https://aibuy.top/share/price/1a400bf1c50c380adaac16a7) |
-| **ChatGPT Go 代充** | **¥26.99** | 🟢 ↓¥0.76 | ¥27.76 | 9 家 | 大个儿---欢迎分销--对接：97dg | [对比全部报价 ↗](https://aibuy.top/share/price/b38b2b47ceaf437181d7c59e) |
+| **ChatGPT 普号** | **¥0.02** | ➖ 持平 | ¥0.1 | 34 家 | 狗儿 | [对比全部报价 ↗](https://aibuy.top/share/price/7279cc22358b568d058502e2) |
+| **ChatGPT Go 成品号** | **¥29.17** | ➖ 持平 | ¥29.17 | 1 家 | 水水ai小铺 | [对比全部报价 ↗](https://aibuy.top/share/price/1a400bf1c50c380adaac16a7) |
+| **ChatGPT Go 代充** | **¥26.98** | 🟢 ↓¥0.77 | ¥27.75 | 9 家 | 大个儿---欢迎分销--对接：97dg | [对比全部报价 ↗](https://aibuy.top/share/price/b38b2b47ceaf437181d7c59e) |
 | **ChatGPT Plus 成品号** | **¥60** | 🔺 +¥38 | ¥60 | 5 家 | Cobra | [对比全部报价 ↗](https://aibuy.top/share/price/3e8050cea7782edbb6f780e1) |
 | **ChatGPT Plus 代充** | **¥107** | ➖ 持平 | ¥108 | 7 家 | 熊猫卡网 | [对比全部报价 ↗](https://aibuy.top/share/price/23e14963a3f30dc9d3ec8fbd) |
-| **ChatGPT Pro 100 成品号** | **¥495** | ➖ 持平 | ¥570 | 14 家 | Ai小铺 | [对比全部报价 ↗](https://aibuy.top/share/price/b9042fae1a537f1779c4cf89) |
+| **ChatGPT Pro 100 成品号** | **¥495** | ➖ 持平 | ¥528.84 | 12 家 | Ai小铺 | [对比全部报价 ↗](https://aibuy.top/share/price/b9042fae1a537f1779c4cf89) |
 | **ChatGPT Pro 100 共享拼车** | **¥133.9** | ➖ 持平 | ¥286 | 2 家 | JieAiTop | [对比全部报价 ↗](https://aibuy.top/share/price/4343ba1d7f6b0ebbcc5b32d1) |
 | **ChatGPT Pro 100 代充** | **¥582** | ➖ 持平 | ¥610 | 10 家 | 王哈哈Ai | [对比全部报价 ↗](https://aibuy.top/share/price/bd92484bcc08369b2322bc9d) |
-| **ChatGPT Pro 200 成品号** | **¥275** | ➖ 持平 | ¥760 | 12 家 | Ai小铺 | [对比全部报价 ↗](https://aibuy.top/share/price/0e09d2c3f36e92bbfa8dfb8e) |
+| **ChatGPT Pro 200 成品号** | **¥275** | ➖ 持平 | ¥760 | 11 家 | Ai小铺 | [对比全部报价 ↗](https://aibuy.top/share/price/0e09d2c3f36e92bbfa8dfb8e) |
 | **ChatGPT Pro 200 共享拼车** | **¥440** | ➖ 持平 | ¥550 | 3 家 | Ai小铺 | [对比全部报价 ↗](https://aibuy.top/share/price/0022e432e341d27e3f7890dc) |
-| **ChatGPT Pro 200 代充** | **¥621.94** | ➖ 持平 | ¥980 | 7 家 | qi iOS | [对比全部报价 ↗](https://aibuy.top/share/price/36b0d3a474477922abc18267) |
-| **ChatGPT Pro 500 成品号** | **¥719.6** | ➖ 持平 | ¥1188 | 17 家 | AI批发 | [对比全部报价 ↗](https://aibuy.top/share/price/a1162b4e14a08aeb6f1272a7) |
+| **ChatGPT Pro 200 代充** | **¥970** | ➖ 持平 | ¥980 | 5 家 | 购物 - DN发卡网 | [对比全部报价 ↗](https://aibuy.top/share/price/36b0d3a474477922abc18267) |
+| **ChatGPT Pro 500 成品号** | **¥719.6** | ➖ 持平 | ¥1185 | 18 家 | AI批发 | [对比全部报价 ↗](https://aibuy.top/share/price/a1162b4e14a08aeb6f1272a7) |
 | **ChatGPT Pro 500 代充** | **¥2900** | ➖ 持平 | ¥2960 | 7 家 | 购物 - DN发卡网 | [对比全部报价 ↗](https://aibuy.top/share/price/410c93fb72a226f2967d559d) |
 | **ChatGPT Pro 成品号** | **¥1221** | 🔺 +¥821.38 | ¥1221 | 1 家 | 幽羊 AI | [对比全部报价 ↗](https://aibuy.top/share/price/ccd5e41005f8a346559981e1) |
-| **ChatGPT Pro 代充** | **¥741.6** | 🔺 +¥159.6 | ¥741.6 | 1 家 | 诺亚的AI小铺 | [对比全部报价 ↗](https://aibuy.top/share/price/8819a10cd70d42fff8d230bc) |
-| **ChatGPT Team / Business 成品号** | **¥9.27** | 🔺 +¥0.87 | ¥10.5 | 10 家 | Grape AI🍇全网最低价 对接马：Gr… | [对比全部报价 ↗](https://aibuy.top/share/price/f9f29735d3c58d1570d46277) |
+| **ChatGPT Team / Business 成品号** | **¥7.35** | 🟢 ↓¥1.05 | ¥8.75 | 13 家 | FranklyBuilds的AI小店 | [对比全部报价 ↗](https://aibuy.top/share/price/f9f29735d3c58d1570d46277) |
 | **ChatGPT Team / Business 共享拼车** | **¥9.33** | ➖ 持平 | ¥9.33 | 1 家 | 掌管token的神 | [对比全部报价 ↗](https://aibuy.top/share/price/c28ba14d469483d3da374566) |
 | **ChatGPT Team / Business 代充** | **¥1099.45** | ➖ 持平 | ¥1099.45 | 1 家 | 101科技 | [对比全部报价 ↗](https://aibuy.top/share/price/a8118a54d053afdcd69d1ff5) |
 | **Codex 官方点数 卡密** | **¥75** | ➖ 持平 | ¥75 | 1 家 | AI源头批发旗舰店 | [对比全部报价 ↗](https://aibuy.top/share/price/194980c5721f0a3ea085c587) |

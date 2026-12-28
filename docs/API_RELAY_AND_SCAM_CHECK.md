@@ -1,6 +1,6 @@
 # 🛡️ 2026 AI API 中转站防跑路、防掺水降智核验指南 & 交易防骗黑名单查询
 
-> 更新时间：`2026-12-28 12:15 CST` ｜ 防骗曝光库：[**AIBuy 诈骗曝光黑名单（aibuy.top/?view=risk）**](https://aibuy.top/?view=risk) ｜ 源头 API 供需榜：[**AIBuy 资源对接**](https://aibuy.top/)
+> 更新时间：`2026-12-28 18:16 CST` ｜ 防骗曝光库：[**AIBuy 诈骗曝光黑名单（aibuy.top/?view=risk）**](https://aibuy.top/?view=risk) ｜ 源头 API 供需榜：[**AIBuy 资源对接**](https://aibuy.top/)
 
 在贴吧、知乎、抖音或开发者社群找 **OpenAI / Claude (Claude Code) / Gemini / DeepSeek API 中转站** 时，最常见的三大坑是：**① 充完大额余额直接关站跑路**、**② 挂羊头卖狗肉（标 Claude Opus/Sonnet 或满血 GPT，底层偷换廉价小模型或逆向残血掺水降智）**、**③ 虚假倍率暗改计费 Token 倍数**。
 
@@ -15,9 +15,13 @@
 
 | 类型 | 类别 | 供需标题 | 发布者 | 日期 | 查看详情 |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| `供应` | API / Token | 官key：kimi3.1/deepseek/glm5.4/minimax M4/happywan/se… | www | 2026-12-28 | [原帖 ↗](https://aibuy.top/share/post/10075) |
+| `供应` | API / Token | 一手ccmax0注 复签/现签 可coding/蒸馏，全货，测试+ | k9s | 2026-12-28 | [原帖 ↗](https://aibuy.top/share/post/10073) |
+| `求购` | API / Token | 寻合作，稳定一手池来谈。 | jackzhang | 2026-12-28 | [原帖 ↗](https://aibuy.top/share/post/10072) |
 | `供应` | API / Token | gpt x 0.049 不降智禁破甲 | huojili | 2026-12-25 | [原帖 ↗](https://aibuy.top/share/post/10068) |
 | `求购` | 成品号 / 代充 | 找靠谱长期号商，可以长期合作稳定的，一手货源，需要Gemini，Gpt，Claude.我是中转站长，认… | alltokens | 2026-12-23 | [原帖 ↗](https://aibuy.top/share/post/10067) |
 | `供应` | 成品号 / 代充 | 【GPT 源头代充】 | WtHpd? | 2026-12-22 | [原帖 ↗](https://aibuy.top/share/post/10066) |
+| `供应` | API / Token | 官key：k3.1/ds/M4/glm/happywan 5.9折，另有 B300/H200 整机、模组 | www | 2026-12-21 | [原帖 ↗](https://aibuy.top/share/post/10074) |
 | `供应` | API / Token | gpt婆j0.18x,过cyber，gpt-蓝队; | xujs | 2026-12-20 | [原帖 ↗](https://aibuy.top/share/post/10065) |
 | `供应` | API / Token | GPT-6.3-Astra｜0.02x 有量0.01甚至0.008 | 词元君 | 2026-12-13 | [原帖 ↗](https://aibuy.top/share/post/10063) |
 | `供应` | API / Token | 【CCmax】 有思维链0.65/0注入全透传可蒸0.88/0注有现签1.5/coding原生正价2.0 | iuyzj | 2026-12-11 | [原帖 ↗](https://aibuy.top/share/post/10061) |
@@ -26,15 +30,12 @@
 | `求购` | API / Token | 收 oai官key azgpt 能蒸馏的不能蒸馏的都要 | xgood | 2026-12-11 | [原帖 ↗](https://aibuy.top/share/post/10057) |
 | `供应` | API / Token | ccmax 0注现签源头（不返时间戳），满血企业蒸馏，有需要联系 | k9s | 2026-12-10 | [原帖 ↗](https://aibuy.top/share/post/10056) |
 | `供应` | API / Token | https://luoyexia.top/ | 落叶API | 2026-12-10 | [原帖 ↗](https://aibuy.top/share/post/10055) |
-| `求购` | API / Token | 来个源头的gpt中转，可看号池的一天10B的量 | gpt大王 | 2026-12-10 | [原帖 ↗](https://aibuy.top/share/post/10054) |
-| `供应` | API / Token | 无审核ds1017 首字三秒内 tps300+ 全峰0.35 量大可谈 oranexa.top | orange | 2026-12-10 | [原帖 ↗](https://aibuy.top/share/post/10053) |
-| `求购` | API / Token | 来个无审查的minmaxh3 价格高勿扰哈 | aaa775033 | 2026-12-10 | [原帖 ↗](https://aibuy.top/share/post/10052) |
-| `供应` | API / Token | Deepseek 官Key0.35 | Codemax | 2026-12-10 | [原帖 ↗](https://aibuy.top/share/post/10051) |
 
 ## 三、最新社区已核验 AI 交易防骗黑名单（节选）
 
 | 涉事账号 / 域名 | 平台 | 风险类型 | 涉及金额 | 曝光标题 | 证据档案 |
 | :--- | :--- | :--- | :---: | :--- | :---: |
+| `2447728213` | QQ | 交易风险预警 | ¥55.00 | QQ 2447728213 打包售卖 11 个所谓“二验”ChatGPT 账号（¥55… | [查看证据 ↗](https://aibuy.top/share/risk/63) |
 | `神马中转API` | 中转站 / 独立站 | 中转站跑路 / 关站 | 预存额度受损 | 神马中转 API 2026年7月前后停服下线风险档案（小微 API 中转站严禁大额预存） | [查看证据 ↗](https://aibuy.top/share/risk/55) |
 | `pandoranext.com` | 中转站 / 独立站 | 货不对板 / 坐地起价 | 谨防仿冒收费 | PandoraNext（pandoranext.com / zhile.io）已于 2… | [查看证据 ↗](https://aibuy.top/share/risk/54) |
 | `openai-sb.com` | 中转站 / 独立站 | 中转站跑路 / 关站 | 原站余额失效 | OpenAI-SB（openai-sb.com）第三方 API 中转站已关停失效，谨防… | [查看证据 ↗](https://aibuy.top/share/risk/53) |
