@@ -1,8 +1,8 @@
-# 🧰 AIBuy 实用 AI 工具完整导航大全（全站 520 款）
+# 🧰 AIBuy 实用 AI 工具完整导航大全（全站 521 款）
 
-> 最近同步：`2026-12-29 20:52 CST` ｜ 全站共收录 `520` 款实用 AI 工具（对话大模型 / AI 编程 / AI 视频 / AI 绘画 / 语音音乐 / Agent 自动化 / 学术办公）｜ 在线检索：[**AIBuy 实用工具**](https://aibuy.top/?view=tools)
+> 最近同步：`2026-12-30 00:17 CST` ｜ 全站共收录 `521` 款实用 AI 工具（对话大模型 / AI 编程 / AI 视频 / AI 绘画 / 语音音乐 / Agent 自动化 / 学术办公）｜ 在线检索：[**AIBuy 实用工具**](https://aibuy.top/?view=tools)
 
-## AI 工具（36）
+## AI 工具（37）
 
 | 工具名称 | 官方域名 | 计费方式 | 简介 | 名片页 |
 | :--- | :--- | :---: | :--- | :---: |
@@ -42,6 +42,7 @@
 | **B.AI** | `b.ai` | 部分付费 | AI 助手与对话应用入口。 | [详情 ↗](https://aibuy.top/share/tool/qq-483429ba1319) |
 | **FutureSearch** | `futuresearch.ai` | 部分付费 | 面向研究任务的 AI 搜索与信息分析服务。 | [详情 ↗](https://aibuy.top/share/tool/qq-fc5f913e98d0) |
 | **AnyScript** | `anyscript.app` | 部分付费 | 把 YouTube 视频和 Shorts、TikTok 短视频、Instagram Reels 转成可阅读和复制的文本，便于做… | [详情 ↗](https://aibuy.top/share/tool/sub-13) |
+| **KidzTale** | `kidztale.com` | 付费 | 根据孩子的兴趣生成专属睡前故事，支持用家长录制的声音样本生成故事旁白。 | [详情 ↗](https://aibuy.top/share/tool/sub-15) |
 
 ## 开放平台（24）
 
@@ -393,6 +394,38 @@
 | **Microsoft Authenticator** | `microsoft.com` | 免费 | 微软官方免费身份验证 App，支持 TOTP 动态验证码，以及 Microsoft 账号的登录确认和无密码登录。 | [详情 ↗](https://aibuy.top/share/tool/microsoft-authenticator) |
 | **Yubico Authenticator** | `yubico.com` | 免费 | Yubico 提供的免费验证器，可配合兼容的 YubiKey 硬件安全密钥管理 TOTP 验证码。软件免费，硬件需购买。 | [详情 ↗](https://aibuy.top/share/tool/yubico-authenticator) |
 
+## 设计与素材（27）
+
+| 工具名称 | 官方域名 | 计费方式 | 简介 | 名片页 |
+| :--- | :--- | :---: | :--- | :---: |
+| **Unsplash** | `unsplash.com` | 免费 | 高质量免费图片素材库，可商用。 | [详情 ↗](https://aibuy.top/share/tool/unsplash) |
+| **ComfyUI** | `comfy.org` | 免费 | 开源节点式 AI 图像与视频生成引擎，支持 FLUX、Stable Diffusion 与丰富社区工作流。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-comfyui) |
+| **Blender** | `blender.org` | 免费 | 全球知名开源免费 3D 建模、动画、视频剪辑与渲染创作套件，完全无广告。 | [详情 ↗](https://aibuy.top/share/tool/curated-blender) |
+| **HyperFrames** | `github.com` | 免费 | HeyGen 开源 AI 视频编辑器（hyperframes.studio），支持配合 Claude Code / Codex… | [详情 ↗](https://aibuy.top/share/tool/curated-hyperframes) |
+| **即梦 AI** | `jimeng.jianying.com` | 部分付费 | 字节跳动推出的中文 AI 图像与视频创作平台，中文语义理解出色，每日赠送免费积分无广告。 | [详情 ↗](https://aibuy.top/share/tool/curated-jimeng-ai) |
+| **Krita** | `krita.org` | 免费 | 专业免费开源数字绘画与插画软件，社区生态丰富并支持接入 AI 生成辅助插件。 | [详情 ↗](https://aibuy.top/share/tool/curated-krita) |
+| **LiblibAI 哩布哩布** | `liblib.art` | 部分付费 | 中文 AI 绘画模型与在线生图社区，聚合海量 LoRA 模型与在线 ComfyUI 工作流。 | [详情 ↗](https://aibuy.top/share/tool/curated-liblib-ai) |
+| **Lucide** | `lucide.dev` | 免费 | 开源简洁一致的现代 SVG 图标库，支持直接复制 SVG 代码与前端组件。免费开源无广告。 | [详情 ↗](https://aibuy.top/share/tool/curated-lucide-icons) |
+| **Manim** | `manim.community` | 免费 | 开源 Python 科学可视化与数学动画引擎，广泛用于知识科普视频与高质量图表制作。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-manim) |
+| **Mermaid Live** | `mermaid.live` | 免费 | 开源文本转流程图、时序图与架构图在线编辑器，直接粘贴 AI 生成的 Mermaid 代码即可出图。 | [详情 ↗](https://aibuy.top/share/tool/curated-mermaid-live) |
+| **Open Design** | `github.com` | 免费 | 本地优先开源协作 AI 设计 Agent 工作台（open-design.ai），一站式与 Agent 共同创作原型、网页、动… | [详情 ↗](https://aibuy.top/share/tool/curated-open-design) |
+| **Penpot** | `penpot.app` | 免费 | 开源跨平台界面设计与原型协作工具，支持原生 SVG、CSS 导出与自托管部署。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-penpot) |
+| **Simple Icons** | `simpleicons.org` | 免费 | 收录数千个知名科技产品与品牌官方 SVG 矢量图标的开源图标库，免费无广告。 | [详情 ↗](https://aibuy.top/share/tool/curated-simple-icons) |
+| **Squoosh** | `squoosh.app` | 免费 | Google 开源浏览器本地图片压缩与格式转换工具，支持 WebP/AVIF 实时对比，不上传服务器。免费无广告。 | [详情 ↗](https://aibuy.top/share/tool/curated-squoosh) |
+| **Tabler Icons** | `tabler.io` | 免费 | 提供数千款高一致性线框与填充 SVG 矢量图标，支持自定义描边与颜色一键复制。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-tabler-icons) |
+| **通义万相** | `tongyi.aliyun.com` | 部分付费 | 阿里云官方 AI 创意作画与视频生成平台，支持文生图、涂鸦作画与电商场景生成。 | [详情 ↗](https://aibuy.top/share/tool/curated-tongyi-wanxiang) |
+| **Upscayl** | `upscayl.org` | 免费 | 开源跨平台离线 AI 图片无损超分放大工具，本地运行保护隐私且完全免费无广告。 | [详情 ↗](https://aibuy.top/share/tool/curated-upscayl) |
+| **Figma** | `figma.com` | 部分付费 | 在线协作界面与原型设计工具，内置 AI 功能，免费增值。 | [详情 ↗](https://aibuy.top/share/tool/figma) |
+| **稿定设计** | `gaoding.com` | 部分付费 | 国内在线平面设计与模板平台，带 AI 工具，免费增值。 | [详情 ↗](https://aibuy.top/share/tool/gaoding) |
+| **iconfont 阿里巴巴矢量图标库** | `iconfont.cn` | 免费 | 阿里出品的矢量图标库，图标可免费下载使用。 | [详情 ↗](https://aibuy.top/share/tool/iconfont) |
+| **Ideogram** | `ideogram.ai` | 部分付费 | 擅长文字排版的 AI 生图工具，免费增值。 | [详情 ↗](https://aibuy.top/share/tool/ideogram) |
+| **Google Stitch** | `stitch.withgoogle.com` | 免费 | Google 的 AI 界面设计工具，通过文字或参考图生成网页和移动端界面原型。 | [详情 ↗](https://aibuy.top/share/tool/major-google-stitch) |
+| **Pexels** | `pexels.com` | 免费 | 免费可商用的图片和视频素材库。 | [详情 ↗](https://aibuy.top/share/tool/pexels) |
+| **78AI** | `78ai.me` | 部分付费 | 第三方 AI 图像生成与创作平台。 | [详情 ↗](https://aibuy.top/share/tool/qq-50f7c5d316ec) |
+| **恐龙 AI 生图** | `dklimage.com` | 部分付费 | AI 图像生成与创作工具，将文字描述转为图片。 | [详情 ↗](https://aibuy.top/share/tool/qq-b3be2c1571ea) |
+| **Recraft** | `recraft.ai` | 部分付费 | AI 生成矢量图、图标和插画，免费增值。 | [详情 ↗](https://aibuy.top/share/tool/recraft) |
+| **remove.bg** | `remove.bg` | 部分付费 | AI 一键抠图去背景，少量免费，高清下载需付费。 | [详情 ↗](https://aibuy.top/share/tool/remove-bg) |
+
 ## 在线服务（28）
 
 | 工具名称 | 官方域名 | 计费方式 | 简介 | 名片页 |
@@ -442,38 +475,6 @@
 | **FlClash** | `github.com` | 免费 | 基于 Flutter 和 Mihomo 的开源代理客户端，支持桌面与 Android，提供订阅管理、规则分流和流量查看。免费无… | [详情 ↗](https://aibuy.top/share/tool/flclash) |
 | **Hiddify** | `github.com` | 免费 | 免费开源的跨平台代理客户端，支持 Windows、Android、iOS、macOS 和 Linux，可导入多种代理配置。 | [详情 ↗](https://aibuy.top/share/tool/hiddify) |
 | **sing-box** | `github.com` | 免费 | 开源通用代理平台及网络工具，支持多种代理协议、DNS 规则、TUN 与复杂路由配置。免费开源，不出售节点。 | [详情 ↗](https://aibuy.top/share/tool/sing-box) |
-
-## 设计与素材（27）
-
-| 工具名称 | 官方域名 | 计费方式 | 简介 | 名片页 |
-| :--- | :--- | :---: | :--- | :---: |
-| **ComfyUI** | `comfy.org` | 免费 | 开源节点式 AI 图像与视频生成引擎，支持 FLUX、Stable Diffusion 与丰富社区工作流。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-comfyui) |
-| **Unsplash** | `unsplash.com` | 免费 | 高质量免费图片素材库，可商用。 | [详情 ↗](https://aibuy.top/share/tool/unsplash) |
-| **Blender** | `blender.org` | 免费 | 全球知名开源免费 3D 建模、动画、视频剪辑与渲染创作套件，完全无广告。 | [详情 ↗](https://aibuy.top/share/tool/curated-blender) |
-| **HyperFrames** | `github.com` | 免费 | HeyGen 开源 AI 视频编辑器（hyperframes.studio），支持配合 Claude Code / Codex… | [详情 ↗](https://aibuy.top/share/tool/curated-hyperframes) |
-| **即梦 AI** | `jimeng.jianying.com` | 部分付费 | 字节跳动推出的中文 AI 图像与视频创作平台，中文语义理解出色，每日赠送免费积分无广告。 | [详情 ↗](https://aibuy.top/share/tool/curated-jimeng-ai) |
-| **Krita** | `krita.org` | 免费 | 专业免费开源数字绘画与插画软件，社区生态丰富并支持接入 AI 生成辅助插件。 | [详情 ↗](https://aibuy.top/share/tool/curated-krita) |
-| **LiblibAI 哩布哩布** | `liblib.art` | 部分付费 | 中文 AI 绘画模型与在线生图社区，聚合海量 LoRA 模型与在线 ComfyUI 工作流。 | [详情 ↗](https://aibuy.top/share/tool/curated-liblib-ai) |
-| **Lucide** | `lucide.dev` | 免费 | 开源简洁一致的现代 SVG 图标库，支持直接复制 SVG 代码与前端组件。免费开源无广告。 | [详情 ↗](https://aibuy.top/share/tool/curated-lucide-icons) |
-| **Manim** | `manim.community` | 免费 | 开源 Python 科学可视化与数学动画引擎，广泛用于知识科普视频与高质量图表制作。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-manim) |
-| **Mermaid Live** | `mermaid.live` | 免费 | 开源文本转流程图、时序图与架构图在线编辑器，直接粘贴 AI 生成的 Mermaid 代码即可出图。 | [详情 ↗](https://aibuy.top/share/tool/curated-mermaid-live) |
-| **Open Design** | `github.com` | 免费 | 本地优先开源协作 AI 设计 Agent 工作台（open-design.ai），一站式与 Agent 共同创作原型、网页、动… | [详情 ↗](https://aibuy.top/share/tool/curated-open-design) |
-| **Penpot** | `penpot.app` | 免费 | 开源跨平台界面设计与原型协作工具，支持原生 SVG、CSS 导出与自托管部署。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-penpot) |
-| **Simple Icons** | `simpleicons.org` | 免费 | 收录数千个知名科技产品与品牌官方 SVG 矢量图标的开源图标库，免费无广告。 | [详情 ↗](https://aibuy.top/share/tool/curated-simple-icons) |
-| **Squoosh** | `squoosh.app` | 免费 | Google 开源浏览器本地图片压缩与格式转换工具，支持 WebP/AVIF 实时对比，不上传服务器。免费无广告。 | [详情 ↗](https://aibuy.top/share/tool/curated-squoosh) |
-| **Tabler Icons** | `tabler.io` | 免费 | 提供数千款高一致性线框与填充 SVG 矢量图标，支持自定义描边与颜色一键复制。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-tabler-icons) |
-| **通义万相** | `tongyi.aliyun.com` | 部分付费 | 阿里云官方 AI 创意作画与视频生成平台，支持文生图、涂鸦作画与电商场景生成。 | [详情 ↗](https://aibuy.top/share/tool/curated-tongyi-wanxiang) |
-| **Upscayl** | `upscayl.org` | 免费 | 开源跨平台离线 AI 图片无损超分放大工具，本地运行保护隐私且完全免费无广告。 | [详情 ↗](https://aibuy.top/share/tool/curated-upscayl) |
-| **Figma** | `figma.com` | 部分付费 | 在线协作界面与原型设计工具，内置 AI 功能，免费增值。 | [详情 ↗](https://aibuy.top/share/tool/figma) |
-| **稿定设计** | `gaoding.com` | 部分付费 | 国内在线平面设计与模板平台，带 AI 工具，免费增值。 | [详情 ↗](https://aibuy.top/share/tool/gaoding) |
-| **iconfont 阿里巴巴矢量图标库** | `iconfont.cn` | 免费 | 阿里出品的矢量图标库，图标可免费下载使用。 | [详情 ↗](https://aibuy.top/share/tool/iconfont) |
-| **Ideogram** | `ideogram.ai` | 部分付费 | 擅长文字排版的 AI 生图工具，免费增值。 | [详情 ↗](https://aibuy.top/share/tool/ideogram) |
-| **Google Stitch** | `stitch.withgoogle.com` | 免费 | Google 的 AI 界面设计工具，通过文字或参考图生成网页和移动端界面原型。 | [详情 ↗](https://aibuy.top/share/tool/major-google-stitch) |
-| **Pexels** | `pexels.com` | 免费 | 免费可商用的图片和视频素材库。 | [详情 ↗](https://aibuy.top/share/tool/pexels) |
-| **78AI** | `78ai.me` | 部分付费 | 第三方 AI 图像生成与创作平台。 | [详情 ↗](https://aibuy.top/share/tool/qq-50f7c5d316ec) |
-| **恐龙 AI 生图** | `dklimage.com` | 部分付费 | AI 图像生成与创作工具，将文字描述转为图片。 | [详情 ↗](https://aibuy.top/share/tool/qq-b3be2c1571ea) |
-| **Recraft** | `recraft.ai` | 部分付费 | AI 生成矢量图、图标和插画，免费增值。 | [详情 ↗](https://aibuy.top/share/tool/recraft) |
-| **remove.bg** | `remove.bg` | 部分付费 | AI 一键抠图去背景，少量免费，高清下载需付费。 | [详情 ↗](https://aibuy.top/share/tool/remove-bg) |
 
 ## 远程协助（11）
 
