@@ -1,6 +1,6 @@
 # 🛡️ 2026 AI API 中转站防跑路、防掺水降智核验指南 & 交易防骗黑名单查询
 
-> 更新时间：`2026-12-29 12:15 CST` ｜ 防骗曝光库：[**AIBuy 诈骗曝光黑名单（aibuy.top/?view=risk）**](https://aibuy.top/?view=risk) ｜ 源头 API 供需榜：[**AIBuy 资源对接**](https://aibuy.top/)
+> 更新时间：`2026-12-29 18:15 CST` ｜ 防骗曝光库：[**AIBuy 诈骗曝光黑名单（aibuy.top/?view=risk）**](https://aibuy.top/?view=risk) ｜ 源头 API 供需榜：[**AIBuy 资源对接**](https://aibuy.top/)
 
 在贴吧、知乎、抖音或开发者社群找 **OpenAI / Claude (Claude Code) / Gemini / DeepSeek API 中转站** 时，最常见的三大坑是：**① 充完大额余额直接关站跑路**、**② 挂羊头卖狗肉（标 Claude Opus/Sonnet 或满血 GPT，底层偷换廉价小模型或逆向残血掺水降智）**、**③ 虚假倍率暗改计费 Token 倍数**。
 
@@ -15,6 +15,7 @@
 
 | 类型 | 类别 | 供需标题 | 发布者 | 日期 | 查看详情 |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| `求购` | API / Token | cc 跑量,一手价格量大来谈，呜呜呜呜呜呜 | 猫咪微信yesmat | 2026-12-29 | [原帖 ↗](https://aibuy.top/share/post/10076) |
 | `供应` | API / Token | 官key：kimi3.1/deepseek/glm5.4/minimax M4/happywan/se… | www | 2026-12-28 | [原帖 ↗](https://aibuy.top/share/post/10075) |
 | `供应` | API / Token | 一手ccmax0注 复签/现签 可coding/蒸馏，全货，测试+ | k9s | 2026-12-28 | [原帖 ↗](https://aibuy.top/share/post/10073) |
 | `求购` | API / Token | 寻合作，稳定一手池来谈。 | jackzhang | 2026-12-28 | [原帖 ↗](https://aibuy.top/share/post/10072) |
@@ -29,7 +30,6 @@
 | `供应` | API / Token | 005稳定不降智gpt | 落叶API | 2026-12-11 | [原帖 ↗](https://aibuy.top/share/post/10058) |
 | `求购` | API / Token | 收 oai官key azgpt 能蒸馏的不能蒸馏的都要 | xgood | 2026-12-11 | [原帖 ↗](https://aibuy.top/share/post/10057) |
 | `供应` | API / Token | ccmax 0注现签源头（不返时间戳），满血企业蒸馏，有需要联系 | k9s | 2026-12-10 | [原帖 ↗](https://aibuy.top/share/post/10056) |
-| `供应` | API / Token | https://luoyexia.top/ | 落叶API | 2026-12-10 | [原帖 ↗](https://aibuy.top/share/post/10055) |
 
 ## 三、最新社区已核验 AI 交易防骗黑名单（节选）
 
