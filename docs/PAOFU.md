@@ -1,6 +1,6 @@
 # ⚡ AI 跑付号池完整目录、每日情报与实时报价
 
-> 最近同步：`2026-12-29 06:16 CST` ｜ 共 `24` 家已收录通道 ｜ 实时投票与最新情报：[**AIBuy 跑付台子**](https://aibuy.top/?view=paofu)
+> 最近同步：`2026-12-29 12:15 CST` ｜ 共 `24` 家已收录通道 ｜ 实时投票与最新情报：[**AIBuy 跑付台子**](https://aibuy.top/?view=paofu)
 > 💡 **代理开户须知**：各跑付台子官网均关闭公开自助注册；如需上号跑付，请联系 AIBuy 官方跑付代理专员（Telegram [`@DNB0808`](https://t.me/DNB0808)）免费代理开户后登录结算。
 
 ## 📡 最新跑付每日情报速递
@@ -17,7 +17,7 @@
 
 | 台子名称 | 模型 | 任务类型 | 参考单价 | 汇率 | 支持档位 | 限制说明 | 社区投票 | 详情 |
 | :--- | :---: | :---: | :--- | :---: | :--- | :--- | :---: | :---: |
-| **tmd** | Claude | 速刷 | 带F 4.5r/刀 · 不带F 4.1r/刀 | - | team_premium / 5x / 20x / ultra | 只能上 Max / Ultra / Premium | 🟢6 / 🔴13 | [查看 ↗](https://aibuy.top/share/paofu/pf_tmd) |
+| **tmd** | Claude | 速刷 | 带F 4.5r/刀 · 不带F 4.1r/刀 | - | team_premium / 5x / 20x / ultra | 只能上 Max / Ultra / Premium | 🟢6 / 🔴14 | [查看 ↗](https://aibuy.top/share/paofu/pf_tmd) |
 | **173-18088** | Claude | Coding | 单价 1.6r/刀 | 6.7 | all / pro / team / 5x / 20x | 无限制上号 · 只打 O | 🟢0 / 🔴3 | [查看 ↗](https://aibuy.top/share/paofu/pf_173-18088) |
 | **never** | Gemini | 蒸馏 | 带F 1.3r/刀 · 不带F 0.8r/刀 | 6.7 | all / pro / ultra | 可上 Pro / Ultra | 🟢4 / 🔴3 | [查看 ↗](https://aibuy.top/share/paofu/pf_never) |
 | **supper** | Claude | 蒸馏 | 单价 3.9r/刀 | - | all / pro / team / 5x / 20x | 无限制上号 | 🟢1 / 🔴1 | [查看 ↗](https://aibuy.top/share/paofu/pf_supper) |
