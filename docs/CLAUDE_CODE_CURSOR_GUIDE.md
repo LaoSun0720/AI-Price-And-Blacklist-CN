@@ -1,6 +1,6 @@
 # 💻 2026 AI 编程工具省钱订阅与防封指南：Claude Pro / Claude Max 20x (Claude Code) vs Cursor Pro vs Windsurf / Copilot
 
-> 更新时间：`2026-12-31 00:15 CST` ｜ 实时底价对比：[**AIBuy AI 编程账号比价库**](https://aibuy.top/?view=deals) ｜ 开发者 AI 工具库：[**aibuy.top/?view=tools**](https://aibuy.top/?view=tools)
+> 更新时间：`2026-12-31 00:51 CST` ｜ 实时底价对比：[**AIBuy AI 编程账号比价库**](https://aibuy.top/deals/cursor) ｜ 开发者 AI 工具库：[**aibuy.top/tools**](https://aibuy.top/tools)
 
 针对使用 **Claude Code CLI**、**Cursor Pro**、**Windsurf**、**GitHub Copilot**、**Cline / Roo Code**、**Trae**、**Augment Code**、**v0 / Bolt.new / Lovable** 的程序员与独立开发者，实时汇总全网独享账号、正规代充及原生 Coding API 源头行情。
 
@@ -10,12 +10,12 @@
 | :--- | :---: | :---: | :---: | :---: | :--- | :---: |
 | **Codex 官方点数 卡密** | **¥65.4** | 🟢 ↓¥9.6 | ¥70.35 | 11 家 | 小鸟 ai | [对比全部报价 ↗](https://aibuy.top/share/price/194980c5721f0a3ea085c587) |
 | **Codex 官方点数 代充** | **¥91** | ➖ 持平 | ¥94.25 | 3 家 | LToken AI 小铺 | [对比全部报价 ↗](https://aibuy.top/share/price/b88afc142b9000e4a8237ee1) |
-| **Claude 普号（未过 KYC）** | **¥0.84** | 🔺 +¥0.81 | ¥7 | 50 家 | 水水ai小铺 | [对比全部报价 ↗](https://aibuy.top/share/price/305cf1ce454caed6e4726483) |
+| **Claude 普号（未过 KYC）** | **¥0.84** | 🔺 +¥0.81 | ¥7 | 51 家 | 水水ai小铺 | [对比全部报价 ↗](https://aibuy.top/share/price/305cf1ce454caed6e4726483) |
 | **Claude 普号（已过 KYC）** | **¥85** | ➖ 持平 | ¥130 | 13 家 | Claude普号源头 | [对比全部报价 ↗](https://aibuy.top/share/price/148ccbfa7cc633a1e526b1a2) |
 | **Claude KYC 认证服务** | **¥60** | ➖ 持平 | ¥130 | 37 家 | 优质AI科技 | [对比全部报价 ↗](https://aibuy.top/share/price/430f8e3747d994888b60616a) |
 | **Claude Pro 日抛 / 速刷号** | **¥178.25** | ➖ 持平 | ¥1012 | 2 家 | AIBuy 自营 | [对比全部报价 ↗](https://aibuy.top/share/price/087cf2bc044779ae756fc253) |
 | **Claude Pro 成品号** | **¥120** | 🟢 ↓¥80 | ¥288 | 68 家 | Esfine | [对比全部报价 ↗](https://aibuy.top/share/price/ebfa81fd4e9f544bad3aee1b) |
-| **Claude Pro 代充** | **¥128** | ➖ 持平 | ¥164.98 | 30 家 | Aisou智充 | [对比全部报价 ↗](https://aibuy.top/share/price/4d4cade2e889e33c27b50faa) |
+| **Claude Pro 代充** | **¥128** | ➖ 持平 | ¥165 | 30 家 | Aisou智充 | [对比全部报价 ↗](https://aibuy.top/share/price/4d4cade2e889e33c27b50faa) |
 | **Claude Pro 代充（含过 KYC）** | **¥185.5** | ➖ 持平 | ¥156.88 | 4 家 | 码愿AI | [对比全部报价 ↗](https://aibuy.top/share/price/49ffbb1f97b2840363c573ff) |
 | **Claude Max 5x 成品号** | **¥490** | 🟢 ↓¥710 | ¥1300 | 15 家 | AI工具大全 | [对比全部报价 ↗](https://aibuy.top/share/price/d2ff3c4d5cf94a251f2885ea) |
 | **Claude Max 5x 代充（质保订阅）** | **¥720** | ➖ 持平 | ¥901 | 25 家 | 小久 | [对比全部报价 ↗](https://aibuy.top/share/price/a57ccd015e3cfba4f455b808) |
@@ -42,7 +42,7 @@
 
 ## 二、Claude Code / Cursor 选型与 Anthropic 防封号核心技巧
 
-1. **日常主力写代码（Cursor Pro）**：官网直充 \$20/月（约 ¥145），在 [**AIBuy 比价库**](https://aibuy.top/?view=deals) 对比 **Cursor 独享成品号** 当前去噪底价仅 **¥695.75**，临时体验 **Cursor 普号** 仅 **¥0.78**。
+1. **日常主力写代码（Cursor Pro）**：官网直充 \$20/月（约 ¥145），在 [**AIBuy 比价库**](https://aibuy.top/deals) 对比 **Cursor 独享成品号** 当前去噪底价仅 **¥695.75**，临时体验 **Cursor 普号** 仅 **¥0.78**。
 2. **重度 Agent 自动重构（Claude Code + Claude Pro / Max 5x 20x）**：**Claude Pro 代充**底价 **¥128**、**成品号** **¥120**；全天候高并发跑 Claude Code 选 **Claude Max 成品号**（底价 **¥800**）或在 [**AIBuy 资源对接**](https://aibuy.top/) 对接 `0 注入全透传原生签名` 的 CCMax Coding API。
 3. **Claude 防封铁律**：固定单一欧美/日本纯净 IP、不要频繁切换多国节点、避免使用被污染的免费机场公共出口。
 

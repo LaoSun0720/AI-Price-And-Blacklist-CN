@@ -1,6 +1,6 @@
 # ⚙️ 搭完 Sub2API / NewAPI 后去哪找稳定跑付渠道？2026 按刀结算牌价与流速实操避坑
 
-> 实时在榜 24 家渠道单价与投票：[**AIBuy 跑付行情板**](https://aibuy.top/?view=paofu) ｜ 在线专题版：[**网页阅读 ↗**](https://aibuy.top/guides/sub2api-newapi-paofu-channels.html)
+> 实时在榜 24 家渠道单价与投票：[**AIBuy 跑付行情板**](https://aibuy.top/paofu) ｜ 在线专题版：[**网页阅读 ↗**](https://aibuy.top/guides/sub2api-newapi-paofu-channels.html)
 
 ![跑付挂牌单价与真实流速净收益对比图](../assets/03-paofu-velocity.png)
 
@@ -18,8 +18,8 @@
 
 ## 二、选台与防跑路三步闭环
 
-1. **先按模型与任务类型分筛**：在 [**Claude 跑付专区**](https://aibuy.top/?view=paofu&pf_model=claude) 与 [**Gemini 跑付专区**](https://aibuy.top/?view=paofu&pf_model=gemini) 区分 `Coding 平稳档`、`蒸馏` 与 `高门槛速刷档`；
-2. **先查域名黑名单背调**：大批量挂号前，在 [**AIBuy 诈骗曝光查询**](https://aibuy.top/?view=risk) 检索目标台子域名与备用 IP（支持全拼/简拼与自动纠错）；
+1. **先按模型与任务类型分筛**：在 [**Claude 跑付专区**](https://aibuy.top/paofu/claude) 与 [**Gemini 跑付专区**](https://aibuy.top/paofu/gemini) 区分 `Coding 平稳档`、`蒸馏` 与 `高门槛速刷档`；
+2. **先查域名黑名单背调**：大批量挂号前，在 [**AIBuy 诈骗曝光查询**](https://aibuy.top/risk) 检索目标台子域名与备用 IP（支持全拼/简拼与自动纠错）；
 3. **一键申请一级代理后台**：点击目标台子卡片右下角 **「代理开户」** 核清准入档位与 T+ 账期，先小量跑通首个结算周期再扩量。
 
 ![六类AI渠道商品交付物与售后风险矩阵](../assets/04-six-types-risk.png)

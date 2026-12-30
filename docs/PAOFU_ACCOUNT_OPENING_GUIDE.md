@@ -1,6 +1,6 @@
 # 🔑 跑付台子官网为什么没有注册入口？2026 封闭跑付平台一级代理开户与结算防扣量清单
 
-> 实时牌价与一键开户入口：[**AIBuy 跑付台子行情板（https://aibuy.top/?view=paofu）**](https://aibuy.top/?view=paofu) ｜ 在线排版阅读：[**网页专题版**](https://aibuy.top/guides/paofu-account-opening.html)
+> 实时牌价与一键开户入口：[**AIBuy 跑付台子行情板（https://aibuy.top/paofu）**](https://aibuy.top/paofu) ｜ 在线排版阅读：[**网页专题版**](https://aibuy.top/guides/paofu-account-opening.html)
 
 ![跑付台子开户防扣量四步核验图](../assets/02-paofu-4steps.png)
 
@@ -19,6 +19,6 @@
 
 ## 二、正规免费代理开户直达姿势
 
-无需在各个广告群里找来路不明的二手代开：直接打开 [**AIBuy 跑付台子板块（https://aibuy.top/?view=paofu）**](https://aibuy.top/?view=paofu)，筛选符合手里号型的台子卡片，点击卡片右下角 **「代理开户」** 按钮即可一键复制带渠道名与参考单价的标准询价单，对接官方跑付专员（Telegram `@DNB0808`）免费开通一级代理结算后台。
+无需在各个广告群里找来路不明的二手代开：直接打开 [**AIBuy 跑付台子板块（https://aibuy.top/paofu）**](https://aibuy.top/paofu)，筛选符合手里号型的台子卡片，点击卡片右下角 **「代理开户」** 按钮即可一键复制带渠道名与参考单价的标准询价单，对接官方跑付专员（Telegram `@DNB0808`）免费开通一级代理结算后台。
 
 > ⚠️ **安全红线**：正规代理开户仅需确认业务档位与预计日量，凡是一上来索要个人主力账号密码、手机验证码或私人生产 API 密钥的，一律直接拉黑。
