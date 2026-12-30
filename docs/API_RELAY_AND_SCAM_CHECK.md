@@ -1,6 +1,6 @@
 # 🛡️ 2026 AI API 中转站防跑路、防掺水降智核验指南 & 交易防骗黑名单查询
 
-> 更新时间：`2026-12-30 12:16 CST` ｜ 防骗曝光库：[**AIBuy 诈骗曝光黑名单（aibuy.top/?view=risk）**](https://aibuy.top/?view=risk) ｜ 源头 API 供需榜：[**AIBuy 资源对接**](https://aibuy.top/)
+> 更新时间：`2026-12-30 18:16 CST` ｜ 防骗曝光库：[**AIBuy 诈骗曝光黑名单（aibuy.top/?view=risk）**](https://aibuy.top/?view=risk) ｜ 源头 API 供需榜：[**AIBuy 资源对接**](https://aibuy.top/)
 
 在贴吧、知乎、抖音或开发者社群找 **OpenAI / Claude (Claude Code) / Gemini / DeepSeek API 中转站** 时，最常见的三大坑是：**① 充完大额余额直接关站跑路**、**② 挂羊头卖狗肉（标 Claude Opus/Sonnet 或满血 GPT，底层偷换廉价小模型或逆向残血掺水降智）**、**③ 虚假倍率暗改计费 Token 倍数**。
 
@@ -35,16 +35,8 @@
 
 | 涉事账号 / 域名 | 平台 | 风险类型 | 涉及金额 | 曝光标题 | 证据档案 |
 | :--- | :--- | :--- | :---: | :--- | :---: |
+| `zl.lingxuapi.com` | 中转站 / 独立站 | 交易风险预警 | ¥149.75 | LXAI（zl.lingxuapi.com / QQ 646244428）Claude… | [查看证据 ↗](https://aibuy.top/share/risk/64) |
 | `2447728213` | QQ | 交易风险预警 | ¥55.00 | QQ 2447728213 打包售卖 11 个所谓“二验”ChatGPT 账号（¥55… | [查看证据 ↗](https://aibuy.top/share/risk/63) |
-| `神马中转API` | 中转站 / 独立站 | 中转站跑路 / 关站 | 预存额度受损 | 神马中转 API 2026年7月前后停服下线风险档案（小微 API 中转站严禁大额预存） | [查看证据 ↗](https://aibuy.top/share/risk/55) |
-| `pandoranext.com` | 中转站 / 独立站 | 交易风险预警 | 谨防仿冒收费 | PandoraNext（pandoranext.com / zhile.io）已于 2… | [查看证据 ↗](https://aibuy.top/share/risk/54) |
-| `openai-sb.com` | 中转站 / 独立站 | 中转站跑路 / 关站 | 原站余额失效 | OpenAI-SB（openai-sb.com）第三方 API 中转站已关停失效，谨防… | [查看证据 ↗](https://aibuy.top/share/risk/53) |
-| `binpay` | 中转站 / 独立站 | 交易风险预警 | 充值受限 / 通道失效 | BinPay 加密虚拟卡通道失效与停服风险预警（避免向无牌照 U 卡囤放余额） | [查看证据 ↗](https://aibuy.top/share/risk/52) |
-| `nobepay.com` | 中转站 / 独立站 | 交易风险预警 | 平台已停运 | NobePay（nobepay.com）虚拟卡平台已停运失效，避免通过不明代理继续充卡 | [查看证据 ↗](https://aibuy.top/share/risk/51) |
-| `card.onekey.so` | 中转站 / 独立站 | 交易风险预警 | 官方已清退停服 | OneKey Card（onekey.so）已于 2025年1月正式清退停服，警惕“复… | [查看证据 ↗](https://aibuy.top/share/risk/50) |
-| `dupay.one` | 中转站 / 独立站 | 交易风险预警 | 已停止服务 | DuPay / Depay（dupay.one）USDT 虚拟卡已官方公告终止服务，谨… | [查看证据 ↗](https://aibuy.top/share/risk/49) |
-| `bewildcard.com` | 中转站 / 独立站 | 交易风险预警 | 开卡费与卡内余额受限 | WildCard / 野卡（bewildcard.com / yeka.ai）2025… | [查看证据 ↗](https://aibuy.top/share/risk/48) |
-| `fomepay.com` | 中转站 / 独立站 | 交易风险预警 | 多笔余额无法提现 | FomePay / FomeCard（fomepay.com）虚拟卡平台崩盘失联，官网… | [查看证据 ↗](https://aibuy.top/share/risk/47) |
 | `zH201__1` | 微信 | 中转站跑路 / 关站 | ¥20 | “郝难人AI / 自动化凯哥”承诺随便退却偷改按次计费，拖延换 Sub2API 后注销… | [查看证据 ↗](https://aibuy.top/share/risk/46) |
 | `ai.max66.xyz` | 中转站 / 独立站 | 中转站跑路 / 关站 | ¥388 | MaxAI / MaxAPI（ai.max66.xyz / lingzhan.xyz）… | [查看证据 ↗](https://aibuy.top/share/risk/45) |
 
