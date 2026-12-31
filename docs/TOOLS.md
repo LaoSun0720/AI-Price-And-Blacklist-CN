@@ -1,6 +1,6 @@
 # 🧰 AIBuy 实用 AI 工具完整导航大全（全站 521 款）
 
-> 最近同步：`2026-12-31 06:16 CST` ｜ 全站共收录 `521` 款实用 AI 工具（对话大模型 / AI 编程 / AI 视频 / AI 绘画 / 语音音乐 / Agent 自动化 / 学术办公）｜ 在线检索：[**AIBuy 实用工具**](https://aibuy.top/tools)
+> 最近同步：`2026-12-31 12:16 CST` ｜ 全站共收录 `521` 款实用 AI 工具（对话大模型 / AI 编程 / AI 视频 / AI 绘画 / 语音音乐 / Agent 自动化 / 学术办公）｜ 在线检索：[**AIBuy 实用工具**](https://aibuy.top/tools)
 
 ## AI 工具（37）
 
@@ -151,9 +151,10 @@
 | 工具名称 | 官方域名 | 计费方式 | 简介 | 名片页 |
 | :--- | :--- | :---: | :--- | :---: |
 | **HeroSMS** | `hero-sms.com` | 按量计费 | 提供在线短信接收和 API 接入服务，可按平台及地区选择号码。 | [详情 ↗](https://aibuy.top/share/tool/catalog-eb7eb9f17aa8ad4c5b) |
-| **mail.com 邮箱** | `mail.com` | 部分付费 | 提供邮箱注册、邮件收发与网页邮箱管理。 | [详情 ↗](https://aibuy.top/share/tool/qq-48bf93ce6376) |
 | **Claude 环境检测** | `fuck-claude.vercel.app` | 免费 | 检测时区、语言、字体和 WebRTC 等浏览器环境信号，提供 Claude 使用环境的第三方风险参考及相关资料。 | [详情 ↗](https://aibuy.top/share/tool/tool-fuck-claude) |
+| **mail.com 邮箱** | `mail.com` | 部分付费 | 提供邮箱注册、邮件收发与网页邮箱管理。 | [详情 ↗](https://aibuy.top/share/tool/qq-48bf93ce6376) |
 | **Cloudflare Temp Email** | `github.com` | 免费 | 基于 Cloudflare Workers 与 Email Routing 的开源自建域名临时邮箱系统，支持收发邮件与 API。 | [详情 ↗](https://aibuy.top/share/tool/curated-cf-temp-email) |
+| **5sim** | `5sim.net` | 按量计费 | 在线短信接收平台，提供多地区号码选择及开发者 API 接口。 | [详情 ↗](https://aibuy.top/share/tool/major-5sim) |
 | **ZooProxy** | `console.zooproxy.com` | 按量计费 | 代理 IP 与网络接入服务，具体类型与区域以站内说明为准。 | [详情 ↗](https://aibuy.top/share/tool/qq-9e803387ada7) |
 | **Turb GPT Free Register** | `github.com` | 免费 | ChatGPT 账号注册、授权与账号管理相关的开源项目。 | [详情 ↗](https://aibuy.top/share/tool/qq-b6752dea9148) |
 | **浏览器指纹检测** | `who.1ms.dog` | 免费 | 检查浏览器指纹、IP、时区和语言一致性，辅助排查 DNS、WebRTC 泄漏及网络环境问题。 | [详情 ↗](https://aibuy.top/share/tool/tool-who-1ms-dog) |
@@ -173,7 +174,6 @@
 | **US Address Gen** | `usaddressgen.com` | 部分付费 | 免费美国真实格式地址与邮编生成工具，支持按免税州筛选并一键复制测试信息。 | [详情 ↗](https://aibuy.top/share/tool/curated-usaddressgen) |
 | **Virtual Browser** | `github.com` | 免费 | 开源免费本地指纹浏览器，基于 Chromium 支持多账号环境隔离与 30+ 浏览器指纹配置。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-virtual-browser) |
 | **IPQuality 体检脚本** | `github.com` | 免费 | 高人气开源 IP 质量体检脚本，一键检测 VPS 与代理多源风控评分、原生流媒体及 AI 解锁。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-xykt-ipquality) |
-| **5sim** | `5sim.net` | 按量计费 | 在线短信接收平台，提供多地区号码选择及开发者 API 接口。 | [详情 ↗](https://aibuy.top/share/tool/major-5sim) |
 | **DuckDuckGo Email Protection** | `duckduckgo.com` | 部分付费 | 用于隐藏邮箱地址和转发邮件的邮箱隐私保护服务。 | [详情 ↗](https://aibuy.top/share/tool/qq-133066d136b7) |
 | **IPDeep** | `ipdeep.com` | 按量计费 | 代理 IP 与网络接入服务，具体类型与区域以站内说明为准。 | [详情 ↗](https://aibuy.top/share/tool/qq-1dcc28ac52a2) |
 | **2fa.cn 验证器** | `2fa.cn` | 免费 | 在线 TOTP 动态验证码与二步验证辅助工具。 | [详情 ↗](https://aibuy.top/share/tool/qq-1dfd2e1d1cea) |
@@ -242,8 +242,8 @@
 | **UPI Zero Link** | `github.com` | 免费 | UPI 支付链接提取相关的开源工具。 | [详情 ↗](https://aibuy.top/share/tool/qq-769723b3fc70) |
 | **璃月 UPI 提链** | `upi.liyue888.top` | 免费 | 用于生成或提取 AI 订阅支付链接的第三方工具，支持方式以站内说明为准。 | [详情 ↗](https://aibuy.top/share/tool/qq-b3a289bccf24) |
 | **Team Codex 提链** | `oaipay.12001234.xyz` | 免费 | 用于生成或提取 AI 订阅支付链接的第三方工具，支持方式以站内说明为准。 | [详情 ↗](https://aibuy.top/share/tool/qq-3f9ea0723925) |
-| **PayNexus 提链** | `helan.myaiapi.top` | 免费 | 用于生成或提取 AI 订阅支付链接的第三方工具，支持方式以站内说明为准。 | [详情 ↗](https://aibuy.top/share/tool/qq-ad32f7699ea8) |
 | **KakaoPay 提链 · 169abc** | `kakaopay.169abc.xyz` | 免费 | 用于生成或提取 AI 订阅支付链接的第三方工具，支持方式以站内说明为准。 | [详情 ↗](https://aibuy.top/share/tool/qq-6a599d718f48) |
+| **PayNexus 提链** | `helan.myaiapi.top` | 免费 | 用于生成或提取 AI 订阅支付链接的第三方工具，支持方式以站内说明为准。 | [详情 ↗](https://aibuy.top/share/tool/qq-ad32f7699ea8) |
 | **GPT 荷兰提链** | `github.com` | 免费 | 用于提取 ChatGPT 荷兰地区支付链接的开源工具。 | [详情 ↗](https://aibuy.top/share/tool/qq-e33846a7b709) |
 
 ## AI 编程（41）
@@ -326,6 +326,7 @@
 | 工具名称 | 官方域名 | 计费方式 | 简介 | 名片页 |
 | :--- | :--- | :---: | :--- | :---: |
 | **OpenAI Codex Skills** | `github.com` | 免费 | OpenAI 官方 Codex 技能目录，提供可复用技能及安装说明。 | [详情 ↗](https://aibuy.top/share/tool/major-openai-codex-skills) |
+| **Codex 开发规范** | `github.com` | 免费 | 面向 Codex 编程工作流的开发规范与指引。 | [详情 ↗](https://aibuy.top/share/tool/qq-5dcc44390838) |
 | **Addy Osmani Agent Skills** | `github.com` | 免费 | 由 Addy Osmani 维护的生产级软件工程 Agent Skills 集合（skills.addy.ie），沉淀架构设计… | [详情 ↗](https://aibuy.top/share/tool/curated-addyosmani-agent-skills) |
 | **Agent-Reach** | `github.com` | 免费 | 给 AI Agent 装上全网阅读与检索能力的开源 CLI，覆盖 X、Reddit、YouTube、GitHub、B站与小红书… | [详情 ↗](https://aibuy.top/share/tool/curated-agent-reach) |
 | **agy-fast** | `github.com` | 免费 | 面向 Google Antigravity（CLI/Desktop/IDE）的非侵入式开源 MCP 加速插件，降低模型往返轮次… | [详情 ↗](https://aibuy.top/share/tool/curated-agy-fast) |
@@ -352,8 +353,23 @@
 | **HashiCorp Agent Skills** | `github.com` | 免费 | HashiCorp 官方技能与 Claude Code 插件集合，面向基础设施配置和开发工作流。 | [详情 ↗](https://aibuy.top/share/tool/major-hashicorp-skills) |
 | **Hugging Face Skills** | `github.com` | 免费 | Hugging Face 官方 Agent 技能库，覆盖模型、数据集和机器学习工作流。 | [详情 ↗](https://aibuy.top/share/tool/major-huggingface-skills) |
 | **Microsoft Skills** | `github.com` | 免费 | 微软官方 Skills、MCP 与 Agent 指导集合，帮助编码助手使用微软 SDK 和开发工具。 | [详情 ↗](https://aibuy.top/share/tool/major-microsoft-skills) |
-| **Codex 开发规范** | `github.com` | 免费 | 面向 Codex 编程工作流的开发规范与指引。 | [详情 ↗](https://aibuy.top/share/tool/qq-5dcc44390838) |
 | **Codex Image2 Skill** | `github.com` | 免费 | 在 Codex 工作流中进行图像生成的技能项目。 | [详情 ↗](https://aibuy.top/share/tool/qq-a1ae3d9ccd32) |
+
+## 远程协助（11）
+
+| 工具名称 | 官方域名 | 计费方式 | 简介 | 名片页 |
+| :--- | :--- | :---: | :--- | :---: |
+| **CrossDesk** | `github.com` | 免费 | 轻量跨平台开源远程桌面软件，支持低延迟连接与 Web 浏览器免客户端直接访问。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-crossdesk) |
+| **AnyDesk** | `anydesk.com` | 部分付费 | 轻量远程桌面软件，个人使用免费，商用付费。 | [详情 ↗](https://aibuy.top/share/tool/anydesk) |
+| **Chrome 远程桌面** | `remotedesktop.google.com` | 免费 | 谷歌免费远程桌面，浏览器即可使用。 | [详情 ↗](https://aibuy.top/share/tool/chrome-remote-desktop) |
+| **MeshCentral** | `meshcentral.com` | 免费 | 开源全功能自托管网页端远程桌面、终端与多设备集中管理工具，无需第三方中转。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-meshcentral) |
+| **Moonlight** | `moonlight-stream.org` | 免费 | 开源超低延迟远程串流客户端，配合 Sunshine 实现高帧率远程桌面与跨设备访问。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-moonlight) |
+| **NoMachine** | `nomachine.com` | 部分付费 | 高性能跨平台远程桌面软件，支持流畅音视频传输与局域网直连，个人版免费无广告。 | [详情 ↗](https://aibuy.top/share/tool/curated-nomachine) |
+| **Sunshine** | `app.lizardbyte.dev` | 免费 | 开源自托管远程桌面与高帧率串流服务端，跨平台支持硬件编码且完全免费无广告。 | [详情 ↗](https://aibuy.top/share/tool/curated-sunshine-stream) |
+| **Parsec** | `parsec.app` | 部分付费 | 低延迟远程桌面，适合游戏和设计，个人免费。 | [详情 ↗](https://aibuy.top/share/tool/parsec) |
+| **RustDesk** | `rustdesk.com` | 免费 | 开源远程桌面，可自建中继服务器，免费。 | [详情 ↗](https://aibuy.top/share/tool/rustdesk) |
+| **TeamViewer** | `teamviewer.com` | 部分付费 | 老牌远程控制软件，个人非商用免费，商用付费。 | [详情 ↗](https://aibuy.top/share/tool/teamviewer) |
+| **ToDesk** | `todesk.com` | 部分付费 | 国内远程控制软件，个人基础版免费。 | [详情 ↗](https://aibuy.top/share/tool/todesk) |
 
 ## 博客（14）
 
@@ -475,22 +491,6 @@
 | **FlClash** | `github.com` | 免费 | 基于 Flutter 和 Mihomo 的开源代理客户端，支持桌面与 Android，提供订阅管理、规则分流和流量查看。免费无… | [详情 ↗](https://aibuy.top/share/tool/flclash) |
 | **Hiddify** | `github.com` | 免费 | 免费开源的跨平台代理客户端，支持 Windows、Android、iOS、macOS 和 Linux，可导入多种代理配置。 | [详情 ↗](https://aibuy.top/share/tool/hiddify) |
 | **sing-box** | `github.com` | 免费 | 开源通用代理平台及网络工具，支持多种代理协议、DNS 规则、TUN 与复杂路由配置。免费开源，不出售节点。 | [详情 ↗](https://aibuy.top/share/tool/sing-box) |
-
-## 远程协助（11）
-
-| 工具名称 | 官方域名 | 计费方式 | 简介 | 名片页 |
-| :--- | :--- | :---: | :--- | :---: |
-| **CrossDesk** | `github.com` | 免费 | 轻量跨平台开源远程桌面软件，支持低延迟连接与 Web 浏览器免客户端直接访问。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-crossdesk) |
-| **AnyDesk** | `anydesk.com` | 部分付费 | 轻量远程桌面软件，个人使用免费，商用付费。 | [详情 ↗](https://aibuy.top/share/tool/anydesk) |
-| **Chrome 远程桌面** | `remotedesktop.google.com` | 免费 | 谷歌免费远程桌面，浏览器即可使用。 | [详情 ↗](https://aibuy.top/share/tool/chrome-remote-desktop) |
-| **MeshCentral** | `meshcentral.com` | 免费 | 开源全功能自托管网页端远程桌面、终端与多设备集中管理工具，无需第三方中转。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-meshcentral) |
-| **Moonlight** | `moonlight-stream.org` | 免费 | 开源超低延迟远程串流客户端，配合 Sunshine 实现高帧率远程桌面与跨设备访问。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-moonlight) |
-| **NoMachine** | `nomachine.com` | 部分付费 | 高性能跨平台远程桌面软件，支持流畅音视频传输与局域网直连，个人版免费无广告。 | [详情 ↗](https://aibuy.top/share/tool/curated-nomachine) |
-| **Sunshine** | `app.lizardbyte.dev` | 免费 | 开源自托管远程桌面与高帧率串流服务端，跨平台支持硬件编码且完全免费无广告。 | [详情 ↗](https://aibuy.top/share/tool/curated-sunshine-stream) |
-| **Parsec** | `parsec.app` | 部分付费 | 低延迟远程桌面，适合游戏和设计，个人免费。 | [详情 ↗](https://aibuy.top/share/tool/parsec) |
-| **RustDesk** | `rustdesk.com` | 免费 | 开源远程桌面，可自建中继服务器，免费。 | [详情 ↗](https://aibuy.top/share/tool/rustdesk) |
-| **TeamViewer** | `teamviewer.com` | 部分付费 | 老牌远程控制软件，个人非商用免费，商用付费。 | [详情 ↗](https://aibuy.top/share/tool/teamviewer) |
-| **ToDesk** | `todesk.com` | 部分付费 | 国内远程控制软件，个人基础版免费。 | [详情 ↗](https://aibuy.top/share/tool/todesk) |
 
 ## 邮箱工具（18）
 
