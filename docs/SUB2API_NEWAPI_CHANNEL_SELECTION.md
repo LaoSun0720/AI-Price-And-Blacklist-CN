@@ -1,6 +1,6 @@
 # ⚙️ 搭完 Sub2API / NewAPI 后去哪找稳定跑付渠道？2026 按刀结算牌价与流速实操避坑
 
-> 实时在榜 24 家渠道单价与投票：[**AIBuy 跑付行情板**](https://aibuy.top/paofu) ｜ 在线专题版：[**网页阅读 ↗**](https://aibuy.top/guides/sub2api-newapi-paofu-channels.html)
+> 实时在榜 25 家渠道单价与投票：[**AIBuy 跑付行情板**](https://aibuy.top/paofu) ｜ 在线专题版：[**网页阅读 ↗**](https://aibuy.top/guides/sub2api-newapi-paofu-channels.html)
 
 ![跑付挂牌单价与真实流速净收益对比图](../assets/03-paofu-velocity.png)
 

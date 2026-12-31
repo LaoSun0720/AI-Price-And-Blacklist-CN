@@ -1,6 +1,6 @@
 # 🌐 2026 Gemini Advanced (2.5 Pro / Ultra)、SuperGrok (Grok 3/4)、DeepSeek R1/V3、Perplexity 国内购买与选型指南
 
-> 更新时间：`2026-12-31 20:17 CST` ｜ 实时底价对比：[**AIBuy 全网 AI 比价库**](https://aibuy.top/deals) ｜ 免登录 AI 选型搜索：[**aibuy.top/ai-search**](https://aibuy.top/ai-search)
+> 更新时间：`2027-01-01 00:15 CST` ｜ 实时底价对比：[**AIBuy 全网 AI 比价库**](https://aibuy.top/deals) ｜ 免登录 AI 选型搜索：[**aibuy.top/ai-search**](https://aibuy.top/ai-search)
 
 汇总 **Google Gemini Pro / Gemini Ultra（Google One AI Premium / NotebookLM / Veo 额度）**、**xAI SuperGrok（Grok 3 / Grok 4 深度搜索）**、**DeepSeek R1 / V3 满血 API**、**Perplexity Pro** 以及配套 **Gmail / Outlook / iCloud 海外纯净邮箱与接码** 实时底价。
 
@@ -8,53 +8,53 @@
 
 | 分类 | 规格名称 | 去噪真实底价 | 日涨跌 | 市场中位价 | 在售店铺 | 当前最低价店铺 | 实时比价 |
 | :--- | :--- | :---: | :---: | :---: | :---: | :--- | :---: |
-| Gemini | **Gemini 普号** | **¥27** | ➖ 持平 | ¥61 | 6 家 | 码愿AI | [对比报价 ↗](https://aibuy.top/share/price/25a95b17eeda13631639ee85) |
-| Gemini | **Gemini 反重力白号** | **¥14.9** | ➖ 持平 | ¥30.48 | 38 家 | dog（代理22222） | [对比报价 ↗](https://aibuy.top/share/price/045125b96bab210c5ab05925) |
-| Gemini | **Gemini Plus 成品号** | **¥39** | ➖ 持平 | ¥48 | 3 家 | 杰哥AI铺 | [对比报价 ↗](https://aibuy.top/share/price/c21872e35d369f446817d949) |
-| Gemini | **Gemini Plus 激活链接** | **¥10.5** | ➖ 持平 | ¥33.99 | 8 家 | 还没想好 | [对比报价 ↗](https://aibuy.top/share/price/bb6cfbe3c055ba7b70785ac1) |
+| Gemini | **Gemini 普号** | **¥27** | ➖ 持平 | ¥28 | 4 家 | 码愿AI | [对比报价 ↗](https://aibuy.top/share/price/25a95b17eeda13631639ee85) |
+| Gemini | **Gemini 反重力白号** | **¥14.9** | ➖ 持平 | ¥31.8 | 40 家 | dog（代理22222） | [对比报价 ↗](https://aibuy.top/share/price/045125b96bab210c5ab05925) |
+| Gemini | **Gemini Plus 成品号** | **¥39** | ➖ 持平 | ¥48 | 2 家 | 杰哥AI铺 | [对比报价 ↗](https://aibuy.top/share/price/c21872e35d369f446817d949) |
+| Gemini | **Gemini Plus 激活链接** | **¥32.09** | 🔺 +¥21.59 | ¥35 | 4 家 | 水水ai小铺 | [对比报价 ↗](https://aibuy.top/share/price/bb6cfbe3c055ba7b70785ac1) |
 | Gemini | **Gemini Plus 代充** | **¥35** | ➖ 持平 | ¥41.65 | 7 家 | 猫咔 - Ai代充源头 | [对比报价 ↗](https://aibuy.top/share/price/cf179b1361a44d408fc6e5ae) |
 | Gemini | **Gemini Pro 拼车** | **¥21** | ➖ 持平 | ¥44.1 | 4 家 | 商家2222 | [对比报价 ↗](https://aibuy.top/share/price/7b5e55cd082be7aa4e8e5796) |
-| Gemini | **Gemini Pro 无反重力号** | **¥31** | ➖ 持平 | ¥49 | 47 家 | 源头king👑【 标价即卖价】 | [对比报价 ↗](https://aibuy.top/share/price/f8d4e4ea7cb01f7379ddf42f) |
-| Gemini | **Gemini Pro 反重力成品** | **¥53.45** | ➖ 持平 | ¥120 | 29 家 | 土豆AI小铺 | [对比报价 ↗](https://aibuy.top/share/price/b06c605ae9ae5921d6453cca) |
+| Gemini | **Gemini Pro 无反重力号** | **¥21.84** | 🟢 ↓¥9.16 | ¥47.5 | 47 家 | 北橘号铺-对接:DC260818VOY2Y… | [对比报价 ↗](https://aibuy.top/share/price/f8d4e4ea7cb01f7379ddf42f) |
+| Gemini | **Gemini Pro 反重力成品** | **¥55** | 🔺 +¥1.55 | ¥116.6 | 24 家 | llcuio | [对比报价 ↗](https://aibuy.top/share/price/b06c605ae9ae5921d6453cca) |
 | Gemini | **Gemini Pro 反重力席位** | **¥135.45** | ➖ 持平 | ¥135.45 | 1 家 | 商家2222 | [对比报价 ↗](https://aibuy.top/share/price/70aa7dafa1149e6b86763c68) |
-| Gemini | **Gemini Pro 代充** | **¥48** | 🟢 ↓¥55 | ¥130 | 62 家 | Esfine | [对比报价 ↗](https://aibuy.top/share/price/fc897b98ac9928181f91bb03) |
+| Gemini | **Gemini Pro 代充** | **¥48** | ➖ 持平 | ¥130 | 59 家 | Esfine | [对比报价 ↗](https://aibuy.top/share/price/fc897b98ac9928181f91bb03) |
 | Gemini | **Gemini Pro 年卡代充** | **¥1400** | ➖ 持平 | ¥1519 | 4 家 | 沐风AI codex源头 诚招代理 | [对比报价 ↗](https://aibuy.top/share/price/a299ee35baf9f71b6fed8e77) |
-| Gemini | **Gemini Ultra 5x 拼车** | **¥224.49** | ➖ 持平 | ¥231 | 4 家 | 土豆AI小铺 | [对比报价 ↗](https://aibuy.top/share/price/5ec739f9047ae75e2a6e2410) |
-| Gemini | **Gemini Ultra 5x 成品号** | **¥635** | 🔺 +¥237 | ¥689 | 19 家 | 杰哥AI铺 | [对比报价 ↗](https://aibuy.top/share/price/4a7d64ec2b1d13be52afc5cf) |
-| Gemini | **Gemini Ultra 5x 代充** | **¥475** | 🟢 ↓¥25 | ¥668.88 | 55 家 | 尼克的AI工具箱（代理码：NIKEAI） | [对比报价 ↗](https://aibuy.top/share/price/69bf035f268dc7c12f4f3b0a) |
+| Gemini | **Gemini Ultra 5x 拼车** | **¥224.49** | ➖ 持平 | ¥224.49 | 4 家 | 土豆AI小铺 | [对比报价 ↗](https://aibuy.top/share/price/5ec739f9047ae75e2a6e2410) |
+| Gemini | **Gemini Ultra 5x 成品号** | **¥635** | ➖ 持平 | ¥689 | 19 家 | 杰哥AI铺 | [对比报价 ↗](https://aibuy.top/share/price/4a7d64ec2b1d13be52afc5cf) |
+| Gemini | **Gemini Ultra 5x 代充** | **¥475** | ➖ 持平 | ¥667.8 | 55 家 | 尼克的AI工具箱（代理码：NIKEAI） | [对比报价 ↗](https://aibuy.top/share/price/69bf035f268dc7c12f4f3b0a) |
 | Gemini | **Gemini Ultra 20x 拼车** | **¥418.6** | ➖ 持平 | ¥1138.5 | 5 家 | NiuGe AI 加钟站 | [对比报价 ↗](https://aibuy.top/share/price/99699433bcc0d2f72a3f055d) |
-| Gemini | **Gemini Ultra 20x 母号** | **¥140** | ➖ 持平 | ¥163.85 | 9 家 | llcuio | [对比报价 ↗](https://aibuy.top/share/price/1b037c781d0c2e21e4eb8df3) |
-| Gemini | **Gemini Ultra 20x 反重力号** | **¥935** | ➖ 持平 | ¥1258.87 | 18 家 | 龙腾专卖店 | [对比报价 ↗](https://aibuy.top/share/price/a3232be61e1dc13f4c6b4d0a) |
-| Gemini | **Gemini Ultra 20x 代充** | **¥1079.99** | 🔺 +¥205.49 | ¥1370 | 53 家 | 水水ai小铺 | [对比报价 ↗](https://aibuy.top/share/price/a98e24329c64e514b84c4e87) |
-| Gemini | **Gemini Ultra 成品号** | **¥22.5** | 🔺 +¥9 | ¥22.5 | 1 家 | 码愿AI | [对比报价 ↗](https://aibuy.top/share/price/270cd5ff604057dfd8cde2fe) |
-| Gemini | **Gemini Ultra 代充** | **¥728** | 🔺 +¥588 | ¥1455.62 | 2 家 | Tora-雪诺AI代购娘小铺 | [对比报价 ↗](https://aibuy.top/share/price/7e2e659d027c3a30fd7cc024) |
-| Gemini | **Gemini Ultra 年卡代充** | **¥635** | ➖ 持平 | ¥729.07 | 8 家 | 小久 | [对比报价 ↗](https://aibuy.top/share/price/4f607c98033c7780190b8aca) |
+| Gemini | **Gemini Ultra 20x 母号** | **¥150** | 🔺 +¥10 | ¥163.85 | 8 家 | llcuio | [对比报价 ↗](https://aibuy.top/share/price/1b037c781d0c2e21e4eb8df3) |
+| Gemini | **Gemini Ultra 20x 反重力号** | **¥935** | ➖ 持平 | ¥1258.87 | 18 家 | AI生产队 | [对比报价 ↗](https://aibuy.top/share/price/a3232be61e1dc13f4c6b4d0a) |
+| Gemini | **Gemini Ultra 20x 代充** | **¥952.98** | 🟢 ↓¥127.01 | ¥1367.4 | 53 家 | 水水ai小铺 | [对比报价 ↗](https://aibuy.top/share/price/a98e24329c64e514b84c4e87) |
+| Gemini | **Gemini Ultra 成品号** | **¥22.5** | ➖ 持平 | ¥22.5 | 1 家 | 码愿AI | [对比报价 ↗](https://aibuy.top/share/price/270cd5ff604057dfd8cde2fe) |
+| Gemini | **Gemini Ultra 代充** | **¥728** | ➖ 持平 | ¥1455.62 | 2 家 | Tora-雪诺AI代购娘小铺 | [对比报价 ↗](https://aibuy.top/share/price/7e2e659d027c3a30fd7cc024) |
+| Gemini | **Gemini Ultra 年卡代充** | **¥590** | 🟢 ↓¥45 | ¥720.8 | 9 家 | 希思罗AI | [对比报价 ↗](https://aibuy.top/share/price/4f607c98033c7780190b8aca) |
 | Grok | **Grok 普号** | **¥0.01** | ➖ 持平 | ¥0.56 | 15 家 | FranklyBuilds的AI小店 | [对比报价 ↗](https://aibuy.top/share/price/ab189cddcd492ecca09f3ea8) |
 | Grok | **Grok Plus 成品号** | **¥60.5** | ➖ 持平 | ¥65 | 14 家 | 水水ai小铺 | [对比报价 ↗](https://aibuy.top/share/price/b0ce02171690f9862636a31d) |
 | Grok | **Grok Plus 代充** | **¥51** | ➖ 持平 | ¥64 | 28 家 | 沐风AI codex源头 诚招代理 | [对比报价 ↗](https://aibuy.top/share/price/87c334840a4c455813d7a11e) |
 | Grok | **Grok Premium 成品号** | **¥215** | ➖ 持平 | ¥246.75 | 10 家 | Ai小伙计-批量可优惠 | [对比报价 ↗](https://aibuy.top/share/price/a39faabaf9e9b0e9d158cf85) |
-| Grok | **Grok Premium 代充** | **¥200** | ➖ 持平 | ¥225.75 | 26 家 | 沐风AI codex源头 诚招代理 | [对比报价 ↗](https://aibuy.top/share/price/5a7f5bee25927684d87793f0) |
-| Grok | **SuperGrok 成品号** | **¥660** | ➖ 持平 | ¥742 | 10 家 | Aisou智充 | [对比报价 ↗](https://aibuy.top/share/price/751c3b1548316d7cbd089ec2) |
-| Grok | **SuperGrok 特惠代充** | **¥170** | ➖ 持平 | ¥365.83 | 7 家 | 52AI店铺 | [对比报价 ↗](https://aibuy.top/share/price/f79ad516489d7c29c02f040f) |
-| Grok | **SuperGrok 正价代充** | **¥402.13** | ➖ 持平 | ¥729.15 | 27 家 | 水水ai小铺 | [对比报价 ↗](https://aibuy.top/share/price/7554ce8258b49adb41d91dca) |
-| Grok | **SuperGrok Heavy 成品号** | **¥591.48** | ➖ 持平 | ¥1250 | 17 家 | 码愿AI | [对比报价 ↗](https://aibuy.top/share/price/38f0e566b993b4e72f9b9229) |
+| Grok | **Grok Premium 代充** | **¥200** | ➖ 持平 | ¥230 | 27 家 | 沐风AI codex源头 诚招代理 | [对比报价 ↗](https://aibuy.top/share/price/5a7f5bee25927684d87793f0) |
+| Grok | **SuperGrok 成品号** | **¥678.98** | 🔺 +¥18.98 | ¥742 | 9 家 | 水水ai小铺 | [对比报价 ↗](https://aibuy.top/share/price/751c3b1548316d7cbd089ec2) |
+| Grok | **SuperGrok 特惠代充** | **¥170** | ➖ 持平 | ¥429 | 7 家 | 52AI店铺 | [对比报价 ↗](https://aibuy.top/share/price/f79ad516489d7c29c02f040f) |
+| Grok | **SuperGrok 正价代充** | **¥402.13** | ➖ 持平 | ¥720.5 | 28 家 | 水水ai小铺 | [对比报价 ↗](https://aibuy.top/share/price/7554ce8258b49adb41d91dca) |
+| Grok | **SuperGrok Heavy 成品号** | **¥591.48** | ➖ 持平 | ¥795 | 17 家 | 码愿AI | [对比报价 ↗](https://aibuy.top/share/price/38f0e566b993b4e72f9b9229) |
 | Grok | **SuperGrok Heavy 速刷号** | **¥862.5** | ➖ 持平 | ¥862.5 | 1 家 | AIBuy 自营 | [对比报价 ↗](https://aibuy.top/share/price/bca1a9986cfe3217fcadfdf5) |
-| Grok | **SuperGrok Heavy 代充** | **¥943** | ➖ 持平 | ¥1430 | 26 家 | AIBuy 自营 | [对比报价 ↗](https://aibuy.top/share/price/85507ac3ed6931dc3917e2cc) |
-| 邮箱 | **Gmail 短效邮箱** | **¥0.43** | ➖ 持平 | ¥0.61 | 16 家 | 知客AI（对接：ZKAI） | [对比报价 ↗](https://aibuy.top/share/price/a0543046e808a871b2a5d9e3) |
-| 邮箱 | **Gmail 成品号** | **¥1.61** | ➖ 持平 | ¥14.5 | 83 家 | 陆柒科技 | [对比报价 ↗](https://aibuy.top/share/price/c92d46a1b4cbc7718c3fd9a9) |
-| 邮箱 | **Outlook 令牌邮箱** | **¥0.02** | ➖ 持平 | ¥0.1 | 48 家 | 低价微软邮箱 | [对比报价 ↗](https://aibuy.top/share/price/a07844e9e1ba9fae2b544fdf) |
-| 邮箱 | **Outlook 专用邮箱** | **¥0.02** | ➖ 持平 | ¥0.03 | 9 家 | 口粮Mail | [对比报价 ↗](https://aibuy.top/share/price/95d3ad636a14b78cb003a05c) |
-| 邮箱 | **iCloud 邮箱** | **¥0.02** | ➖ 持平 | ¥0.39 | 28 家 | 天天杂货铺 | [对比报价 ↗](https://aibuy.top/share/price/fa5f24ce13a9faf93a40913e) |
-| 邮箱 | **Edu 教育邮箱** | **¥38.5** | 🟢 ↓¥1.5 | ¥40 | 3 家 | 土豆AI小铺 | [对比报价 ↗](https://aibuy.top/share/price/adf4f22794f20687c9404f0f) |
-| 邮箱 | **域名与收码邮箱** | **¥0.1** | ➖ 持平 | ¥3.2 | 21 家 | 沐沐的店 | [对比报价 ↗](https://aibuy.top/share/price/fcd5a4b50ca0c1521f33feac) |
-| 接码 | **GPT / Codex 单次接码** | **¥0.5** | ➖ 持平 | ¥2.39 | 80 家 | 狗儿 | [对比报价 ↗](https://aibuy.top/share/price/8a509b79581aeee41191770e) |
-| 接码 | **GPT / Codex 长效接码** | **¥1.43** | ➖ 持平 | ¥4.88 | 37 家 | 幻境MirageAI | [对比报价 ↗](https://aibuy.top/share/price/7047128aa75b5f3bc323f36a) |
+| Grok | **SuperGrok Heavy 代充** | **¥943** | ➖ 持平 | ¥1377.95 | 26 家 | AIBuy 自营 | [对比报价 ↗](https://aibuy.top/share/price/85507ac3ed6931dc3917e2cc) |
+| 邮箱 | **Gmail 短效邮箱** | **¥0.43** | ➖ 持平 | ¥0.6 | 15 家 | 知客AI（对接：ZKAI） | [对比报价 ↗](https://aibuy.top/share/price/a0543046e808a871b2a5d9e3) |
+| 邮箱 | **Gmail 成品号** | **¥1.61** | ➖ 持平 | ¥14.88 | 85 家 | 陆柒科技 | [对比报价 ↗](https://aibuy.top/share/price/c92d46a1b4cbc7718c3fd9a9) |
+| 邮箱 | **Outlook 令牌邮箱** | **¥0.02** | ➖ 持平 | ¥0.1 | 47 家 | Zero AI 底价批发（对接：8899） | [对比报价 ↗](https://aibuy.top/share/price/a07844e9e1ba9fae2b544fdf) |
+| 邮箱 | **Outlook 专用邮箱** | **¥0.02** | ➖ 持平 | ¥0.03 | 9 家 | AI自动发货 | [对比报价 ↗](https://aibuy.top/share/price/95d3ad636a14b78cb003a05c) |
+| 邮箱 | **iCloud 邮箱** | **¥0.02** | ➖ 持平 | ¥0.4 | 27 家 | 天天杂货铺 | [对比报价 ↗](https://aibuy.top/share/price/fa5f24ce13a9faf93a40913e) |
+| 邮箱 | **Edu 教育邮箱** | **¥38.5** | ➖ 持平 | ¥40 | 3 家 | 土豆AI小铺 | [对比报价 ↗](https://aibuy.top/share/price/adf4f22794f20687c9404f0f) |
+| 邮箱 | **域名与收码邮箱** | **¥0.1** | ➖ 持平 | ¥4 | 21 家 | 沐沐的店 | [对比报价 ↗](https://aibuy.top/share/price/fcd5a4b50ca0c1521f33feac) |
+| 接码 | **GPT / Codex 单次接码** | **¥0.5** | ➖ 持平 | ¥2.38 | 78 家 | 狗儿 | [对比报价 ↗](https://aibuy.top/share/price/8a509b79581aeee41191770e) |
+| 接码 | **GPT / Codex 长效接码** | **¥1.43** | ➖ 持平 | ¥4.88 | 39 家 | 幻境MirageAI | [对比报价 ↗](https://aibuy.top/share/price/7047128aa75b5f3bc323f36a) |
 | 接码 | **Claude 接码** | **¥1** | ➖ 持平 | ¥3.3 | 14 家 | 狗儿 | [对比报价 ↗](https://aibuy.top/share/price/fdd85738c142f654afe698e5) |
-| 接码 | **Google 单次接码** | **¥1** | ➖ 持平 | ¥4.85 | 26 家 | 奥特曼严选 | [对比报价 ↗](https://aibuy.top/share/price/cc26d84d37cf92cb576520fb) |
-| 接码 | **Google 长效接码** | **¥1.99** | 🟢 ↓¥1.31 | ¥8.31 | 11 家 | sms688🔥对接马qy688 | [对比报价 ↗](https://aibuy.top/share/price/d01895fee96934a99461a391) |
-| 接码 | **Cursor 单次接码** | **¥1** | ➖ 持平 | ¥4.4 | 6 家 | 狗儿 | [对比报价 ↗](https://aibuy.top/share/price/29330639ab7faec3ba2fbec3) |
+| 接码 | **Google 单次接码** | **¥1** | ➖ 持平 | ¥4.85 | 25 家 | 奥特曼严选 | [对比报价 ↗](https://aibuy.top/share/price/cc26d84d37cf92cb576520fb) |
+| 接码 | **Google 长效接码** | **¥1.99** | ➖ 持平 | ¥7 | 10 家 | sms688🔥对接马qy688 | [对比报价 ↗](https://aibuy.top/share/price/d01895fee96934a99461a391) |
+| 接码 | **Cursor 单次接码** | **¥1** | ➖ 持平 | ¥3.64 | 5 家 | 狗儿 | [对比报价 ↗](https://aibuy.top/share/price/29330639ab7faec3ba2fbec3) |
 | 接码 | **Cursor 长效接码** | **¥1.09** | ➖ 持平 | ¥2.23 | 15 家 | sms688🔥对接马qy688 | [对比报价 ↗](https://aibuy.top/share/price/82866d136e0d1608682196b0) |
-| 接码 | **Muse / Meta 接码** | **¥1** | ➖ 持平 | ¥2.07 | 18 家 | 狗儿 | [对比报价 ↗](https://aibuy.top/share/price/aad263ef9f902fd8bce6a1f8) |
+| 接码 | **Muse / Meta 接码** | **¥1** | ➖ 持平 | ¥2 | 16 家 | 狗儿 | [对比报价 ↗](https://aibuy.top/share/price/aad263ef9f902fd8bce6a1f8) |
 | 接码 | **通用接码** | **¥1.8** | ➖ 持平 | ¥2.01 | 8 家 | sms688🔥对接马qy688 | [对比报价 ↗](https://aibuy.top/share/price/ffcb56cd637c5279e7d8edb6) |
 | 其他 | **API 中转额度** | **¥22.77** | ➖ 持平 | ¥57.04 | 13 家 | AIBuy 自营 | [对比报价 ↗](https://aibuy.top/share/price/bc696cd5cfbb9db239e20b1b) |
 | 其他 | **Devin 成品号** | **¥150** | ➖ 持平 | ¥700 | 3 家 | 星澜Ai | [对比报价 ↗](https://aibuy.top/share/price/58db216d1519ef876e4d1267) |

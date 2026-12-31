@@ -1,6 +1,6 @@
 # ⚡ AI 跑付号池完整目录、每日情报与实时报价
 
-> 最近同步：`2026-12-31 20:17 CST` ｜ 共 `24` 家已收录通道 ｜ 实时投票与最新情报：[**AIBuy 跑付台子**](https://aibuy.top/paofu)
+> 最近同步：`2027-01-01 00:15 CST` ｜ 共 `25` 家已收录通道 ｜ 实时投票与最新情报：[**AIBuy 跑付台子**](https://aibuy.top/paofu)
 > 💡 **代理开户须知**：各跑付台子官网均关闭公开自助注册；如需上号跑付，请联系 AIBuy 官方跑付代理专员（Telegram [`@DNB0808`](https://t.me/DNB0808)）免费代理开户后登录结算。
 
 ## 📡 最新跑付每日情报速递
@@ -13,7 +13,7 @@
 | `12月9日｜晚报` | **量序** | Gemini | `刷得最快` | **量序：目前刷得最快，量大可议**：Pro、Ultra 都能上，目前刷得最快；量大价格可议，也支持开管理号。 | Ultra 1.6r \| Pro 1.3r · 可开管理号 | [查看 ↗](https://aibuy.top/share/paofu/pf_pf-1796652310) |
 | `12月9日｜晚报` | **never** | Gemini | `量价均衡` | **never：Pro / Ultra 统一 1.9r，量价均衡**：Pro、Ultra 都能上，价格 1.9r/刀（汇率 6.7），整体量价比较均衡。 | 1.9r/刀 · 可上 Pro / Ultra | [查看 ↗](https://aibuy.top/share/paofu/pf_never) |
 
-## 🏦 全部已收录跑付通道（24 家）
+## 🏦 全部已收录跑付通道（25 家）
 
 | 台子名称 | 模型 | 任务类型 | 参考单价 | 汇率 | 支持档位 | 限制说明 | 社区投票 | 详情 |
 | :--- | :---: | :---: | :--- | :---: | :--- | :--- | :---: | :---: |
@@ -34,6 +34,7 @@
 | **腾讯 9002** | Claude | Coding | 单价 2r/刀 | - | 20x | 可上 20x | 🟢0 / 🔴0 | [查看 ↗](https://aibuy.top/share/paofu/pf_tencent-9002) |
 | **百度** | Claude | mixed | 单价 2.1r/刀 | 6.7 | 20x | 可上 20x | 🟢0 / 🔴3 | [查看 ↗](https://aibuy.top/share/paofu/pf_baidu) |
 | **美团（袋鼠）** | Gemini | 蒸馏 | 单价 1.9r/刀 | - | all / pro / ultra | Pro/ultra | 🟢0 / 🔴0 | [查看 ↗](https://aibuy.top/share/paofu/pf_pf-bb42fb) |
+| **饿了么** | Gemini | Coding | 单价 1.9r/刀 | 6.8 | all | 无限制上号 | 🟢0 / 🔴0 | [查看 ↗](https://aibuy.top/share/paofu/pf_pf-6a0451) |
 | **107-3000** | Claude | Coding | 单价 1.7r/刀 | - | all / pro / team / 5x / 20x | 无限制上号 | 🟢0 / 🔴0 | [查看 ↗](https://aibuy.top/share/paofu/pf_107-3000) |
 | **polo** | Claude | 蒸馏 | 单价 3r/刀 | 6.7 | all / pro / team / team_premium / 5x / 20x | 无限制上号 | 🟢0 / 🔴0 | [查看 ↗](https://aibuy.top/share/paofu/pf_polo) |
 | **快赢一号台子** | Claude | Coding | 单价 1.9r/刀 | 6.7 | 20x | 只能上 20x | 🟢0 / 🔴0 | [查看 ↗](https://aibuy.top/share/paofu/pf_quikwin-1) |
