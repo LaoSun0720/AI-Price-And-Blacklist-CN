@@ -1,6 +1,6 @@
 # 🌐 2026 Gemini Advanced (2.5 Pro / Ultra)、SuperGrok (Grok 3/4)、DeepSeek R1/V3、Perplexity 国内购买与选型指南
 
-> 更新时间：`2026-12-31 20:00 CST` ｜ 实时底价对比：[**AIBuy 全网 AI 比价库**](https://aibuy.top/deals) ｜ 免登录 AI 选型搜索：[**aibuy.top/ai-search**](https://aibuy.top/ai-search)
+> 更新时间：`2026-12-31 20:03 CST` ｜ 实时底价对比：[**AIBuy 全网 AI 比价库**](https://aibuy.top/deals) ｜ 免登录 AI 选型搜索：[**aibuy.top/ai-search**](https://aibuy.top/ai-search)
 
 汇总 **Google Gemini Pro / Gemini Ultra（Google One AI Premium / NotebookLM / Veo 额度）**、**xAI SuperGrok（Grok 3 / Grok 4 深度搜索）**、**DeepSeek R1 / V3 满血 API**、**Perplexity Pro** 以及配套 **Gmail / Outlook / iCloud 海外纯净邮箱与接码** 实时底价。
 
@@ -9,7 +9,7 @@
 | 分类 | 规格名称 | 去噪真实底价 | 日涨跌 | 市场中位价 | 在售店铺 | 当前最低价店铺 | 实时比价 |
 | :--- | :--- | :---: | :---: | :---: | :---: | :--- | :---: |
 | Gemini | **Gemini 普号** | **¥27** | ➖ 持平 | ¥61 | 6 家 | 码愿AI | [对比报价 ↗](https://aibuy.top/share/price/25a95b17eeda13631639ee85) |
-| Gemini | **Gemini 反重力白号** | **¥14.9** | ➖ 持平 | ¥31.8 | 39 家 | dog（代理22222） | [对比报价 ↗](https://aibuy.top/share/price/045125b96bab210c5ab05925) |
+| Gemini | **Gemini 反重力白号** | **¥14.9** | ➖ 持平 | ¥30.48 | 38 家 | dog（代理22222） | [对比报价 ↗](https://aibuy.top/share/price/045125b96bab210c5ab05925) |
 | Gemini | **Gemini Plus 成品号** | **¥39** | ➖ 持平 | ¥45.36 | 3 家 | 杰哥AI铺 | [对比报价 ↗](https://aibuy.top/share/price/c21872e35d369f446817d949) |
 | Gemini | **Gemini Plus 激活链接** | **¥11.5** | ➖ 持平 | ¥33.99 | 8 家 | 有求必应的打工人 | [对比报价 ↗](https://aibuy.top/share/price/bb6cfbe3c055ba7b70785ac1) |
 | Gemini | **Gemini Plus 代充** | **¥35** | ➖ 持平 | ¥41.65 | 7 家 | 猫咔 - Ai代充源头 | [对比报价 ↗](https://aibuy.top/share/price/cf179b1361a44d408fc6e5ae) |
@@ -41,15 +41,15 @@
 | Grok | **SuperGrok Heavy 速刷号** | **¥862.5** | ➖ 持平 | ¥862.5 | 1 家 | AIBuy 自营 | [对比报价 ↗](https://aibuy.top/share/price/bca1a9986cfe3217fcadfdf5) |
 | Grok | **SuperGrok Heavy 代充** | **¥943** | ➖ 持平 | ¥1377.95 | 26 家 | AIBuy 自营 | [对比报价 ↗](https://aibuy.top/share/price/85507ac3ed6931dc3917e2cc) |
 | 邮箱 | **Gmail 短效邮箱** | **¥0.43** | ➖ 持平 | ¥0.61 | 16 家 | 知客AI（对接：ZKAI） | [对比报价 ↗](https://aibuy.top/share/price/a0543046e808a871b2a5d9e3) |
-| 邮箱 | **Gmail 成品号** | **¥1.61** | ➖ 持平 | ¥14.88 | 83 家 | 陆柒科技 | [对比报价 ↗](https://aibuy.top/share/price/c92d46a1b4cbc7718c3fd9a9) |
+| 邮箱 | **Gmail 成品号** | **¥1.61** | ➖ 持平 | ¥14.88 | 84 家 | 陆柒科技 | [对比报价 ↗](https://aibuy.top/share/price/c92d46a1b4cbc7718c3fd9a9) |
 | 邮箱 | **Outlook 令牌邮箱** | **¥0.02** | ➖ 持平 | ¥0.1 | 50 家 | 低价微软邮箱 | [对比报价 ↗](https://aibuy.top/share/price/a07844e9e1ba9fae2b544fdf) |
-| 邮箱 | **Outlook 专用邮箱** | **¥0.02** | ➖ 持平 | ¥0.02 | 11 家 | AI自动发货 | [对比报价 ↗](https://aibuy.top/share/price/95d3ad636a14b78cb003a05c) |
-| 邮箱 | **iCloud 邮箱** | **¥0.02** | ➖ 持平 | ¥0.35 | 29 家 | 天天杂货铺 | [对比报价 ↗](https://aibuy.top/share/price/fa5f24ce13a9faf93a40913e) |
+| 邮箱 | **Outlook 专用邮箱** | **¥0.02** | ➖ 持平 | ¥0.02 | 11 家 | 口粮Mail | [对比报价 ↗](https://aibuy.top/share/price/95d3ad636a14b78cb003a05c) |
+| 邮箱 | **iCloud 邮箱** | **¥0.02** | ➖ 持平 | ¥0.35 | 29 家 | 未闻花名 | [对比报价 ↗](https://aibuy.top/share/price/fa5f24ce13a9faf93a40913e) |
 | 邮箱 | **Edu 教育邮箱** | **¥38.5** | 🟢 ↓¥1.5 | ¥40 | 3 家 | 土豆AI小铺 | [对比报价 ↗](https://aibuy.top/share/price/adf4f22794f20687c9404f0f) |
 | 邮箱 | **域名与收码邮箱** | **¥0.1** | ➖ 持平 | ¥3.2 | 21 家 | 沐沐的店 | [对比报价 ↗](https://aibuy.top/share/price/fcd5a4b50ca0c1521f33feac) |
 | 接码 | **GPT / Codex 单次接码** | **¥0.5** | ➖ 持平 | ¥2.39 | 81 家 | 狗儿 | [对比报价 ↗](https://aibuy.top/share/price/8a509b79581aeee41191770e) |
 | 接码 | **GPT / Codex 长效接码** | **¥1.43** | ➖ 持平 | ¥5 | 38 家 | 幻境MirageAI | [对比报价 ↗](https://aibuy.top/share/price/7047128aa75b5f3bc323f36a) |
-| 接码 | **Claude 接码** | **¥1** | ➖ 持平 | ¥3.3 | 14 家 | 狗儿 | [对比报价 ↗](https://aibuy.top/share/price/fdd85738c142f654afe698e5) |
+| 接码 | **Claude 接码** | **¥1** | ➖ 持平 | ¥3.3 | 14 家 | OpcAi_Family 分销码【opca… | [对比报价 ↗](https://aibuy.top/share/price/fdd85738c142f654afe698e5) |
 | 接码 | **Google 单次接码** | **¥1** | ➖ 持平 | ¥4.85 | 26 家 | 奥特曼严选 | [对比报价 ↗](https://aibuy.top/share/price/cc26d84d37cf92cb576520fb) |
 | 接码 | **Google 长效接码** | **¥1.99** | 🟢 ↓¥1.31 | ¥7 | 11 家 | sms688🔥对接马qy688 | [对比报价 ↗](https://aibuy.top/share/price/d01895fee96934a99461a391) |
 | 接码 | **Cursor 单次接码** | **¥1** | ➖ 持平 | ¥4.4 | 6 家 | 狗儿 | [对比报价 ↗](https://aibuy.top/share/price/29330639ab7faec3ba2fbec3) |

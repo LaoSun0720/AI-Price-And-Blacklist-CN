@@ -1,12 +1,12 @@
 # 📊 AI 订阅 / 账号完整实时去噪比价表（全分类）
 
-> 最近同步：`2026-12-31 20:00 CST` ｜ 共 `154` 个活跃规格、`3,121` 条在售报价 ｜ 数据源：[**AIBuy AI 比价库**](https://aibuy.top/deals)
+> 最近同步：`2026-12-31 20:03 CST` ｜ 共 `154` 个活跃规格、`3,121` 条在售报价 ｜ 数据源：[**AIBuy AI 比价库**](https://aibuy.top/deals)
 
 ## ChatGPT（41 个规格）
 
 | 商品规格 | 去噪真实底价 | 日涨跌 | 市场中位价 | 最高参考价 | 在售渠道数 | 当前低价渠道 | 实时比价页 |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
-| **GPT 未接码普号** | **¥0.02** | ➖ 持平 | ¥0.2 | ¥11 | 49 家 | QX店铺 - 源头ai - 对接：QINXI | [实时对比 ↗](https://aibuy.top/share/price/eca82ad8705f65c23c2502d6) |
+| **GPT 未接码普号** | **¥0.02** | ➖ 持平 | ¥0.2 | ¥11 | 49 家 | 木木小店 | [实时对比 ↗](https://aibuy.top/share/price/eca82ad8705f65c23c2502d6) |
 | **GPT 已接码普号** | **¥0.2** | ➖ 持平 | ¥0.96 | ¥10.1 | 38 家 | 鹰鹰小铺 | [实时对比 ↗](https://aibuy.top/share/price/77e6150dd40a5c75314b94cb) |
 | **GPT Go 资格号** | **¥0.02** | ➖ 持平 | ¥0.11 | ¥2.2 | 5 家 | HZ-AI | [实时对比 ↗](https://aibuy.top/share/price/e1e38ae6b18f1c6143e65dc3) |
 | **GPT Plus 资格号** | **¥0.4** | ➖ 持平 | ¥2.5 | ¥15 | 60 家 | Free专卖店 | [实时对比 ↗](https://aibuy.top/share/price/d502957e0514bf779dfaa78d) |
@@ -16,7 +16,7 @@
 | **GPT Plus 短保成品号** | **¥23.7** | ➖ 持平 | ¥35.8 | ~¥78.76 | 102 家 | 雪球AI小铺 | [实时对比 ↗](https://aibuy.top/share/price/c6c44c7b17c9a8444ce55f18) |
 | **GPT Plus 满月成品号** | **¥55.12** | ➖ 持平 | ¥79 | ~¥173.8 | 104 家 | 码愿AI（云猫） | [实时对比 ↗](https://aibuy.top/share/price/1896796d682e7c51643cf654) |
 | **GPT Plus 共享拼车** | **¥37** | ➖ 持平 | ¥51.75 | ¥149 | 11 家 | 码愿AI | [实时对比 ↗](https://aibuy.top/share/price/b0410a84b83e894da58a4773) |
-| **GPT Plus 半价代充** | **¥58.41** | ➖ 持平 | ¥68 | ¥85.8 | 33 家 | 麻豆科技（官方直充） | [实时对比 ↗](https://aibuy.top/share/price/3bd8fbc2851ec69e5efa8966) |
+| **GPT Plus 半价代充** | **¥58.41** | ➖ 持平 | ¥68 | ¥85.8 | 34 家 | 麻豆科技（官方直充） | [实时对比 ↗](https://aibuy.top/share/price/3bd8fbc2851ec69e5efa8966) |
 | **GPT Plus 卡充代充** | **¥105.03** | ➖ 持平 | ¥118.8 | ¥322 | 175 家 | 科技喵仔AI-企业店铺-分销码MIAOZAI9… | [实时对比 ↗](https://aibuy.top/share/price/a506f5d086688c1318361622) |
 | **GPT Plus iOS 代充** | **¥121.6** | ➖ 持平 | ¥133 | ~¥304 | 38 家 | 小鸟 ai | [实时对比 ↗](https://aibuy.top/share/price/b04e7fc8e86a9b881f8def87) |
 | **GPT Plus 年卡代充** | **¥1260** | ➖ 持平 | ¥1390 | ¥1725 | 18 家 | FT7 | [实时对比 ↗](https://aibuy.top/share/price/373939e3119dc4a370847374) |
@@ -33,10 +33,10 @@
 | **GPT K12 教育成品号** | **¥27.5** | ➖ 持平 | ¥27.5 | ~¥68.75 | 3 家 | 陆柒科技 | [实时对比 ↗](https://aibuy.top/share/price/7f3d65a8706c99e965025a03) |
 | **GPT Pro 100 速刷号** | **¥517.5** | ➖ 持平 | ¥517.5 | ¥517.5 | 2 家 | AIBuy 自营 | [实时对比 ↗](https://aibuy.top/share/price/2b95b0b160cc4f2ff1b6624d) |
 | **GPT Pro 100 成品号** | **¥269** | ➖ 持平 | ¥645 | ¥825 | 43 家 | 陆柒科技 | [实时对比 ↗](https://aibuy.top/share/price/cbeba2bf6347cba7a51a20d9) |
-| **GPT Pro 100 代充** | **¥580.5** | ➖ 持平 | ¥650 | ¥923.83 | 206 家 | 汪汪AI【源头批发商】欢迎企业和代理对接 | [实时对比 ↗](https://aibuy.top/share/price/f8fc3f137ffcb56081d21d55) |
+| **GPT Pro 100 代充** | **¥580.5** | ➖ 持平 | ¥650 | ¥923.83 | 205 家 | 汪汪AI【源头批发商】欢迎企业和代理对接 | [实时对比 ↗](https://aibuy.top/share/price/f8fc3f137ffcb56081d21d55) |
 | **GPT Pro 200 速刷号** | **¥908.5** | ➖ 持平 | ¥448.5 | ¥1357 | 5 家 | AIBuy 自营 | [实时对比 ↗](https://aibuy.top/share/price/7b115d0bf88165f8a71afa1a) |
 | **GPT Pro 200 成品号** | **¥815** | ➖ 持平 | ¥1060 | ¥2001.28 | 49 家 | 幽羊 AI | [实时对比 ↗](https://aibuy.top/share/price/cde92ca735705449db60f812) |
-| **GPT Pro 200 代充** | **¥951.99** | ➖ 持平 | ¥1090 | ¥1725 | 160 家 | 汪汪AI【源头批发商】欢迎企业和代理对接 | [实时对比 ↗](https://aibuy.top/share/price/5eb64a941e71f09cffe62f8a) |
+| **GPT Pro 200 代充** | **¥951.99** | ➖ 持平 | ¥1090 | ¥1725 | 159 家 | 汪汪AI【源头批发商】欢迎企业和代理对接 | [实时对比 ↗](https://aibuy.top/share/price/5eb64a941e71f09cffe62f8a) |
 | **GPT Pro 500 速刷号** | **¥700** | ➖ 持平 | ¥700 | ¥1759.5 | 3 家 | AI批发 | [实时对比 ↗](https://aibuy.top/share/price/62aaed95e65f6e9a677ff947) |
 | **GPT Pro 500 成品号** | **¥1380** | ➖ 持平 | ¥2119.99 | ¥3724.6 | 39 家 | AIBuy 自营 | [实时对比 ↗](https://aibuy.top/share/price/a8ff86e683fb92c455ca3c9a) |
 | **GPT Pro 500 代充** | **¥2125.2** | ➖ 持平 | ¥3180 | ¥4160 | 113 家 | 水水ai小铺 | [实时对比 ↗](https://aibuy.top/share/price/e661c57adee45d088ae370f2) |
@@ -60,7 +60,7 @@
 | **Claude Pro 代充** | **¥128** | ➖ 持平 | ¥165 | ~¥363 | 31 家 | Aisou智充 | [实时对比 ↗](https://aibuy.top/share/price/4d4cade2e889e33c27b50faa) |
 | **Claude Pro 带K代充** | **¥185.5** | ➖ 持平 | ¥185.5 | ¥210 | 5 家 | 码愿AI | [实时对比 ↗](https://aibuy.top/share/price/8b926d16ee420b55eaad66de) |
 | **Claude Max 5x 成品号** | **¥490** | 🟢 ↓¥710 | ¥1300 | ¥2875 | 16 家 | AI工具大全 | [实时对比 ↗](https://aibuy.top/share/price/d2ff3c4d5cf94a251f2885ea) |
-| **Claude Max 5x 代充** | **¥720** | ➖ 持平 | ¥922.2 | ¥1199 | 26 家 | Aisou智充 | [实时对比 ↗](https://aibuy.top/share/price/e465cd469a36821cb99579f0) |
+| **Claude Max 5x 代充** | **¥720** | ➖ 持平 | ¥922.2 | ¥1199 | 26 家 | 小久 | [实时对比 ↗](https://aibuy.top/share/price/e465cd469a36821cb99579f0) |
 | **Claude Max 20x 速刷号** | **¥1280** | ➖ 持平 | ¥11477 | ¥11477 | 3 家 | AI海外账号-将于1月1号搬迁 | [实时对比 ↗](https://aibuy.top/share/price/01fb7ae86282171e2f6bcc17) |
 | **Claude Max 20x 成品号** | **¥1450** | 🟢 ↓¥550 | ¥2300 | ~¥5060 | 29 家 | 杰哥AI铺 | [实时对比 ↗](https://aibuy.top/share/price/9a22ebb003f16d00f8ff1644) |
 | **Claude Max 20x 代充** | **¥1450** | ➖ 持平 | ¥1749 | ¥2185 | 29 家 | 小久 | [实时对比 ↗](https://aibuy.top/share/price/e6e244b2e0953e157bf045c9) |
@@ -74,7 +74,7 @@
 | 商品规格 | 去噪真实底价 | 日涨跌 | 市场中位价 | 最高参考价 | 在售渠道数 | 当前低价渠道 | 实时比价页 |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
 | **Gemini 普号** | **¥27** | ➖ 持平 | ¥61 | ¥128 | 6 家 | 码愿AI | [实时对比 ↗](https://aibuy.top/share/price/25a95b17eeda13631639ee85) |
-| **Gemini 反重力白号** | **¥14.9** | ➖ 持平 | ¥31.8 | ¥100.7 | 39 家 | dog（代理22222） | [实时对比 ↗](https://aibuy.top/share/price/045125b96bab210c5ab05925) |
+| **Gemini 反重力白号** | **¥14.9** | ➖ 持平 | ¥30.48 | ¥100.7 | 38 家 | dog（代理22222） | [实时对比 ↗](https://aibuy.top/share/price/045125b96bab210c5ab05925) |
 | **Gemini Plus 成品号** | **¥39** | ➖ 持平 | ¥45.36 | ¥48 | 3 家 | 杰哥AI铺 | [实时对比 ↗](https://aibuy.top/share/price/c21872e35d369f446817d949) |
 | **Gemini Plus 激活链接** | **¥11.5** | ➖ 持平 | ¥33.99 | ¥36 | 8 家 | 有求必应的打工人 | [实时对比 ↗](https://aibuy.top/share/price/bb6cfbe3c055ba7b70785ac1) |
 | **Gemini Plus 代充** | **¥35** | ➖ 持平 | ¥41.65 | ¥58.3 | 7 家 | 猫咔 - Ai代充源头 | [实时对比 ↗](https://aibuy.top/share/price/cf179b1361a44d408fc6e5ae) |
@@ -116,10 +116,10 @@
 | 商品规格 | 去噪真实底价 | 日涨跌 | 市场中位价 | 最高参考价 | 在售渠道数 | 当前低价渠道 | 实时比价页 |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
 | **Gmail 短效邮箱** | **¥0.43** | ➖ 持平 | ¥0.61 | ¥26 | 16 家 | 知客AI（对接：ZKAI） | [实时对比 ↗](https://aibuy.top/share/price/a0543046e808a871b2a5d9e3) |
-| **Gmail 成品号** | **¥1.61** | ➖ 持平 | ¥14.88 | ¥87.5 | 83 家 | 陆柒科技 | [实时对比 ↗](https://aibuy.top/share/price/c92d46a1b4cbc7718c3fd9a9) |
+| **Gmail 成品号** | **¥1.61** | ➖ 持平 | ¥14.88 | ¥87.5 | 84 家 | 陆柒科技 | [实时对比 ↗](https://aibuy.top/share/price/c92d46a1b4cbc7718c3fd9a9) |
 | **Outlook 令牌邮箱** | **¥0.02** | ➖ 持平 | ¥0.1 | ¥30 | 50 家 | 低价微软邮箱 | [实时对比 ↗](https://aibuy.top/share/price/a07844e9e1ba9fae2b544fdf) |
-| **Outlook 专用邮箱** | **¥0.02** | ➖ 持平 | ¥0.02 | ¥1.35 | 11 家 | AI自动发货 | [实时对比 ↗](https://aibuy.top/share/price/95d3ad636a14b78cb003a05c) |
-| **iCloud 邮箱** | **¥0.02** | ➖ 持平 | ¥0.35 | ¥50 | 29 家 | 天天杂货铺 | [实时对比 ↗](https://aibuy.top/share/price/fa5f24ce13a9faf93a40913e) |
+| **Outlook 专用邮箱** | **¥0.02** | ➖ 持平 | ¥0.02 | ¥1.35 | 11 家 | 口粮Mail | [实时对比 ↗](https://aibuy.top/share/price/95d3ad636a14b78cb003a05c) |
+| **iCloud 邮箱** | **¥0.02** | ➖ 持平 | ¥0.35 | ¥50 | 29 家 | 未闻花名 | [实时对比 ↗](https://aibuy.top/share/price/fa5f24ce13a9faf93a40913e) |
 | **Edu 教育邮箱** | **¥38.5** | 🟢 ↓¥1.5 | ¥40 | ¥150 | 3 家 | 土豆AI小铺 | [实时对比 ↗](https://aibuy.top/share/price/adf4f22794f20687c9404f0f) |
 | **域名与收码邮箱** | **¥0.1** | ➖ 持平 | ¥3.2 | ¥69 | 21 家 | 沐沐的店 | [实时对比 ↗](https://aibuy.top/share/price/fcd5a4b50ca0c1521f33feac) |
 
@@ -129,7 +129,7 @@
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
 | **GPT / Codex 单次接码** | **¥0.5** | ➖ 持平 | ¥2.39 | ¥54 | 81 家 | 狗儿 | [实时对比 ↗](https://aibuy.top/share/price/8a509b79581aeee41191770e) |
 | **GPT / Codex 长效接码** | **¥1.43** | ➖ 持平 | ¥5 | ~¥11 | 38 家 | 幻境MirageAI | [实时对比 ↗](https://aibuy.top/share/price/7047128aa75b5f3bc323f36a) |
-| **Claude 接码** | **¥1** | ➖ 持平 | ¥3.3 | ¥13 | 14 家 | 狗儿 | [实时对比 ↗](https://aibuy.top/share/price/fdd85738c142f654afe698e5) |
+| **Claude 接码** | **¥1** | ➖ 持平 | ¥3.3 | ¥13 | 14 家 | OpcAi_Family 分销码【opcai】 | [实时对比 ↗](https://aibuy.top/share/price/fdd85738c142f654afe698e5) |
 | **Google 单次接码** | **¥1** | ➖ 持平 | ¥4.85 | ¥44 | 26 家 | 奥特曼严选 | [实时对比 ↗](https://aibuy.top/share/price/cc26d84d37cf92cb576520fb) |
 | **Google 长效接码** | **¥1.99** | 🟢 ↓¥1.31 | ¥7 | ¥20 | 11 家 | sms688🔥对接马qy688 | [实时对比 ↗](https://aibuy.top/share/price/d01895fee96934a99461a391) |
 | **Cursor 单次接码** | **¥1** | ➖ 持平 | ¥4.4 | ¥10.09 | 6 家 | 狗儿 | [实时对比 ↗](https://aibuy.top/share/price/29330639ab7faec3ba2fbec3) |
@@ -216,7 +216,7 @@
 | 商品规格 | 去噪真实底价 | 日涨跌 | 市场中位价 | 最高参考价 | 在售渠道数 | 当前低价渠道 | 实时比价页 |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
 | **Muse 普号** | **¥3.75** | ➖ 持平 | ¥9.9 | ¥55 | 5 家 | 逐梦AI | [实时对比 ↗](https://aibuy.top/share/price/f7e3fa9809d78349b5c8afee) |
-| **Muse 10亿成品号** | **¥0.48** | ➖ 持平 | ¥3.68 | ~¥8.1 | 62 家 | 水水ai小铺 | [实时对比 ↗](https://aibuy.top/share/price/b5ea02254011d36f809c30b3) |
+| **Muse 10亿成品号** | **¥0.48** | ➖ 持平 | ¥4.2 | ~¥9.24 | 63 家 | 水水ai小铺 | [实时对比 ↗](https://aibuy.top/share/price/b5ea02254011d36f809c30b3) |
 | **Muse 助力卡密** | **¥0.14** | ➖ 持平 | ¥2.43 | ¥19.8 | 14 家 | llcuio | [实时对比 ↗](https://aibuy.top/share/price/16d0f266b84b057bf647f5d7) |
 
 ## Suno（2 个规格）

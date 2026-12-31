@@ -1,6 +1,6 @@
 # 📖 2026 国内购买与充值 ChatGPT Plus、Claude Pro/Max (Claude Code)、Cursor Pro、Gemini 省钱避坑全攻略
 
-> 更新时间：`2026-12-31 20:00 CST` ｜ 实时比价数据源：[**AIBuy 全网 AI 比价库（aibuy.top）**](https://aibuy.top/deals)
+> 更新时间：`2026-12-31 20:03 CST` ｜ 实时比价数据源：[**AIBuy 全网 AI 比价库（aibuy.top）**](https://aibuy.top/deals)
 
 自从 **WildCard（野卡）**、**FomePay** 等虚拟信用卡先后停服后，国内开发者与 AI 用户最常搜的问题就是：**没有国外信用卡怎么充值 ChatGPT Plus / Claude Pro / Cursor Pro 最便宜又不踩坑？独享成品号、老号代充、合租拼车到底该选哪个？**
 
@@ -13,7 +13,7 @@
 | **GPT Plus 满月成品号** | **¥55.12** | ¥79 | 104 家 | 码愿AI（云猫） | [比价直达 ↗](https://aibuy.top/share/price/1896796d682e7c51643cf654) |
 | **GPT Plus 卡充代充** | **¥105.03** | ¥118.8 | 175 家 | 科技喵仔AI-企业店铺-分销码MIAOZA… | [比价直达 ↗](https://aibuy.top/share/price/a506f5d086688c1318361622) |
 | **GPT Pro 200 成品号** | **¥815** | ¥1060 | 49 家 | 幽羊 AI | [比价直达 ↗](https://aibuy.top/share/price/cde92ca735705449db60f812) |
-| **GPT Pro 200 代充** | **¥951.99** | ¥1090 | 160 家 | 汪汪AI【源头批发商】欢迎企业和代理对接 | [比价直达 ↗](https://aibuy.top/share/price/5eb64a941e71f09cffe62f8a) |
+| **GPT Pro 200 代充** | **¥951.99** | ¥1090 | 159 家 | 汪汪AI【源头批发商】欢迎企业和代理对接 | [比价直达 ↗](https://aibuy.top/share/price/5eb64a941e71f09cffe62f8a) |
 | **Claude Pro 成品号** | **¥200** | ¥286.2 | 68 家 | 鲸鱼 AI | [比价直达 ↗](https://aibuy.top/share/price/ebfa81fd4e9f544bad3aee1b) |
 | **Claude Pro 代充** | **¥128** | ¥165 | 31 家 | Aisou智充 | [比价直达 ↗](https://aibuy.top/share/price/4d4cade2e889e33c27b50faa) |
 | **Claude Max 20x 成品号** | **¥1450** | ¥2300 | 29 家 | 杰哥AI铺 | [比价直达 ↗](https://aibuy.top/share/price/9a22ebb003f16d00f8ff1644) |
