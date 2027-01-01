@@ -1,6 +1,6 @@
-# 🧰 AIBuy 实用 AI 工具完整导航大全（全站 527 款）
+# 🧰 AIBuy 实用 AI 工具完整导航大全（全站 528 款）
 
-> 最近同步：`2027-01-02 01:49 CST` ｜ 全站共收录 `527` 款实用 AI 工具（对话大模型 / AI 编程 / AI 视频 / AI 绘画 / 语音音乐 / Agent 自动化 / 学术办公）｜ 在线检索：[**AIBuy 实用工具**](https://aibuy.top/tools)
+> 最近同步：`2027-01-02 02:17 CST` ｜ 全站共收录 `528` 款实用 AI 工具（对话大模型 / AI 编程 / AI 视频 / AI 绘画 / 语音音乐 / Agent 自动化 / 学术办公）｜ 在线检索：[**AIBuy 实用工具**](https://aibuy.top/tools)
 
 ## AI 工具（37）
 
@@ -147,11 +147,12 @@
 | **Veridrop** | `veridrop.org` | 免费 | 通过 Claude 签名、协议字段与行为特征检查模型一致性，并提供检测报告。 | [详情 ↗](https://aibuy.top/share/tool/verify-veridrop) |
 | **真测 Ztest** | `ztest.ai` | 免费 | 提供中转站模型真实性、响应质量与可用性检测及可信度排行。 | [详情 ↗](https://aibuy.top/share/tool/verify-ztest) |
 
-## AI 账号辅助（38）
+## AI 账号辅助（39）
 
 | 工具名称 | 官方域名 | 计费方式 | 简介 | 名片页 |
 | :--- | :--- | :---: | :--- | :---: |
 | **AIBuy 交易防骗核验 CLI** | `github.com` | 免费 | 本地/联网核验域名、QQ、微信号黑名单与高风险暗话条款，自动生成下单与维权留证清单，每 12 小时同步社区黑名单。 | [详情 ↗](https://aibuy.top/share/tool/aibuy-antiscam-cli) |
+| **AIBuy 浏览器插件 · 比价与离线 2FA** | `github.com` | 免费 | Chrome/Edge MV3 扩展：一键查 ChatGPT Plus/Pro、Claude、Cursor、Gemini 每日… | [详情 ↗](https://aibuy.top/share/tool/aibuy-browser-ext) |
 | **HeroSMS** | `hero-sms.com` | 按量计费 | 提供在线短信接收和 API 接入服务，可按平台及地区选择号码。 | [详情 ↗](https://aibuy.top/share/tool/catalog-eb7eb9f17aa8ad4c5b) |
 | **Claude 环境检测** | `fuck-claude.vercel.app` | 免费 | 检测时区、语言、字体和 WebRTC 等浏览器环境信号，提供 Claude 使用环境的第三方风险参考及相关资料。 | [详情 ↗](https://aibuy.top/share/tool/tool-fuck-claude) |
 | **mail.com 邮箱** | `mail.com` | 部分付费 | 提供邮箱注册、邮件收发与网页邮箱管理。 | [详情 ↗](https://aibuy.top/share/tool/qq-48bf93ce6376) |

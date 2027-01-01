@@ -1,6 +1,6 @@
 # 💻 2027 AI 编程工具省钱订阅与防封指南：Claude Pro / Claude Max 20x (Claude Code) vs Cursor Pro vs Windsurf / Copilot
 
-> 更新时间：`2027-01-02 01:49 CST` ｜ 实时底价对比：[**AIBuy AI 编程账号比价库**](https://aibuy.top/deals/cursor) ｜ 开发者 AI 工具库：[**aibuy.top/tools**](https://aibuy.top/tools)
+> 更新时间：`2027-01-02 02:17 CST` ｜ 实时底价对比：[**AIBuy AI 编程账号比价库**](https://aibuy.top/deals/cursor) ｜ 开发者 AI 工具库：[**aibuy.top/tools**](https://aibuy.top/tools)
 
 针对使用 **Claude Code CLI**、**Cursor Pro**、**Windsurf**、**GitHub Copilot**、**Cline / Roo Code**、**Trae**、**Augment Code**、**v0 / Bolt.new / Lovable** 的程序员与独立开发者，实时汇总全网独享账号、正规代充及原生 Coding API 源头行情。
 
@@ -22,8 +22,8 @@
 | **Claude Max 20x 成品号** | **¥1450** | ➖ 持平 | ¥2300 | 24 家 | 杰哥AI铺 | [对比全部报价 ↗](https://aibuy.top/share/price/9a22ebb003f16d00f8ff1644) |
 | **Claude Max 20x 代充** | **¥1450** | ➖ 持平 | ¥1748 | 29 家 | 小久 | [对比全部报价 ↗](https://aibuy.top/share/price/e6e244b2e0953e157bf045c9) |
 | **Claude Max 成品号** | **¥800** | ➖ 持平 | ¥1180 | 7 家 | AI工具大全 | [对比全部报价 ↗](https://aibuy.top/share/price/d6b8ff0c2f880f87affd282e) |
-| **Claude Team 标准席位** | **¥411.2** | 🔺 +¥11.2 | ¥411.2 | 2 家 | 小鸟 ai | [对比全部报价 ↗](https://aibuy.top/share/price/bad0a2d52493c88d0f10d583) |
-| **Claude Team 高级席位** | **¥1000** | ➖ 持平 | ¥1173.17 | 8 家 | Hug AI | [对比全部报价 ↗](https://aibuy.top/share/price/3540b15dc7f22276869bbfbf) |
+| **Claude Team 标准席位** | **¥400** | ➖ 持平 | ¥400 | 2 家 | 小鸟 ai | [对比全部报价 ↗](https://aibuy.top/share/price/bad0a2d52493c88d0f10d583) |
+| **Claude Team 高级席位** | **¥1000** | ➖ 持平 | ¥1139 | 8 家 | Hug AI | [对比全部报价 ↗](https://aibuy.top/share/price/3540b15dc7f22276869bbfbf) |
 | **Cursor 普号** | **¥0.78** | ➖ 持平 | ¥0.78 | 1 家 | 海海星星AI | [对比全部报价 ↗](https://aibuy.top/share/price/9160b919b76f2e68480338a4) |
 | **Cursor Pro 成品号** | **¥80** | ➖ 持平 | ¥80 | 1 家 | 尼克的AI工具箱（代理码：NIKEAI） | [对比全部报价 ↗](https://aibuy.top/share/price/fd09908b75833d1409be811f) |
 | **Cursor Ultra 成品号** | **¥1186.5** | ➖ 持平 | ¥1190 | 2 家 | boji1334yd | [对比全部报价 ↗](https://aibuy.top/share/price/a71e519ee5deed3136ebe474) |
@@ -53,6 +53,7 @@
 | **智谱 BigModel** | `bigmodel.cn` | 开放平台 | 按量计费 | 智谱官方大模型开放平台，提供模型 API 与开发服务。 | [名片页 ↗](https://aibuy.top/share/tool/platform-bigmodel) |
 | **Google Gemini API** | `ai.google.dev` | 开放平台 | 按量计费 | Google 官方 Gemini API 平台，管理 API Key、模型调用和开发文档。 | [名片页 ↗](https://aibuy.top/share/tool/platform-google) |
 | **OpenAI 开放平台** | `platform.openai.com` | 开放平台 | 按量计费 | OpenAI 官方开发者平台，管理 API Key、用量和模型调用。 | [名片页 ↗](https://aibuy.top/share/tool/platform-openai) |
+| **AIBuy 浏览器插件 · 比价与离线 2FA** | `github.com` | AI 账号辅助 | 免费 | Chrome/Edge MV3 扩展：一键查 ChatGPT Plus/Pro、Claude、Cursor、G… | [名片页 ↗](https://aibuy.top/share/tool/aibuy-browser-ext) |
 | **ConfigDeck AI CLI 配置与中转切换台** | `laosun0720.github.io` | AI 编程 | 免费 | 纯浏览器本地生成 Claude Code (settings.json)、Codex CLI (config.… | [名片页 ↗](https://aibuy.top/share/tool/aibuy-cli-config) |
 | **CostLab AI 编程回本计算台** | `laosun0720.github.io` | AI 编程 | 免费 | 对比 Claude Opus/Sonnet 4.6、GPT-5.4、GPT-5.3 Codex、Gemini… | [名片页 ↗](https://aibuy.top/share/tool/aibuy-cost-calc) |
 | **AIBuy 住宅 IP 与连通性检测** | `github.com` | 网络代理 | 免费 | 零依赖检测 Cloudflare trace、ASN 机房/住宅属性与 OpenAI/Claude/Gemin… | [名片页 ↗](https://aibuy.top/share/tool/aibuy-ip-checker) |
@@ -81,4 +82,3 @@
 | **5sim** | `5sim.net` | AI 账号辅助 | 按量计费 | 在线短信接收平台，提供多地区号码选择及开发者 API 接口。 | [名片页 ↗](https://aibuy.top/share/tool/major-5sim) |
 | **Codex 开发规范** | `github.com` | Agent Skills | 免费 | 面向 Codex 编程工作流的开发规范与指引。 | [名片页 ↗](https://aibuy.top/share/tool/qq-5dcc44390838) |
 | **Anthropic News** | `anthropic.com` | 博客 | 免费 | Anthropic 官方新闻与研究文章，重点覆盖 Claude、AI 安全、模型能力与技术进展。免费阅读。 | [名片页 ↗](https://aibuy.top/share/tool/anthropic-news) |
-| **AnythingLLM** | `github.com` | AI 搭建 | 免费 | 支持自部署及本地运行的 AI 工作空间，可连接本地或云端模型，构建文档问答、RAG 知识库和 AI Agent… | [名片页 ↗](https://aibuy.top/share/tool/anythingllm) |
