@@ -1,4 +1,4 @@
-# 🔑 跑付台子官网为什么没有注册入口？2026 封闭跑付平台一级代理开户与结算防扣量清单
+# 🔑 跑付台子官网为什么没有注册入口？2027 封闭跑付平台一级代理开户与结算防扣量清单
 
 > 实时牌价与一键开户入口：[**AIBuy 跑付台子行情板（https://aibuy.top/paofu）**](https://aibuy.top/paofu) ｜ 在线排版阅读：[**网页专题版**](https://aibuy.top/guides/paofu-account-opening.html)
 
