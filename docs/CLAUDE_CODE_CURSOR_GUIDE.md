@@ -1,6 +1,6 @@
 # 💻 2027 AI 编程工具省钱订阅与防封指南：Claude Pro / Claude Max 20x (Claude Code) vs Cursor Pro vs Windsurf / Copilot
 
-> 更新时间：`2027-01-02 02:18 CST` ｜ 实时底价对比：[**AIBuy AI 编程账号比价库**](https://aibuy.top/deals/cursor) ｜ 开发者 AI 工具库：[**aibuy.top/tools**](https://aibuy.top/tools)
+> 更新时间：`2027-01-02 03:44 CST` ｜ 实时底价对比：[**AIBuy AI 编程账号比价库**](https://aibuy.top/deals/cursor) ｜ 开发者 AI 工具库：[**aibuy.top/tools**](https://aibuy.top/tools)
 
 针对使用 **Claude Code CLI**、**Cursor Pro**、**Windsurf**、**GitHub Copilot**、**Cline / Roo Code**、**Trae**、**Augment Code**、**v0 / Bolt.new / Lovable** 的程序员与独立开发者，实时汇总全网独享账号、正规代充及原生 Coding API 源头行情。
 
@@ -8,34 +8,34 @@
 
 | 编程订阅 / 账号规格 | 去噪真实底价 | 日涨跌 | 市场中位价 | 在售店铺 | 当前最低价店铺 | 实时比价 |
 | :--- | :---: | :---: | :---: | :---: | :--- | :---: |
-| **Codex 点数卡密** | **¥65.4** | ➖ 持平 | ¥70.2 | 15 家 | 小鸟 ai | [对比全部报价 ↗](https://aibuy.top/share/price/e629325ba8237cfed340d90c) |
+| **Codex 点数卡密** | **¥65.4** | ➖ 持平 | ¥70.2 | 14 家 | 小鸟 ai | [对比全部报价 ↗](https://aibuy.top/share/price/e629325ba8237cfed340d90c) |
 | **Codex 点数代充** | **¥90** | 🟢 ↓¥1 | ¥91 | 3 家 | ai小铺888 招代理-分销码：ai888 | [对比全部报价 ↗](https://aibuy.top/share/price/6885d6f29e7fc25d619f63ce) |
 | **Claude 未过K普号** | **¥1** | ➖ 持平 | ¥7 | 53 家 | Claude Pro独享席位·Claude… | [对比全部报价 ↗](https://aibuy.top/share/price/867b33bd4512be9a05d7a44e) |
 | **Claude 已过K普号** | **¥95** | ➖ 持平 | ¥147.2 | 15 家 | Ai稳定供应 | [对比全部报价 ↗](https://aibuy.top/share/price/94160c0b7e82ceeffad6cf8f) |
-| **Claude KYC 认证** | **¥60** | ➖ 持平 | ¥130 | 33 家 | 优质AI科技 | [对比全部报价 ↗](https://aibuy.top/share/price/22455823f57c156dae82ed8e) |
+| **Claude KYC 认证** | **¥60** | ➖ 持平 | ¥127.2 | 33 家 | 优质AI科技 | [对比全部报价 ↗](https://aibuy.top/share/price/22455823f57c156dae82ed8e) |
 | **Claude Pro 成品号** | **¥156** | ➖ 持平 | ¥288 | 62 家 | BBAI 官方充值 | [对比全部报价 ↗](https://aibuy.top/share/price/ebfa81fd4e9f544bad3aee1b) |
-| **Claude Pro 代充** | **¥128** | ➖ 持平 | ¥162.72 | 30 家 | Aisou智充 | [对比全部报价 ↗](https://aibuy.top/share/price/4d4cade2e889e33c27b50faa) |
+| **Claude Pro 代充** | **¥128** | ➖ 持平 | ¥162.72 | 31 家 | Aisou智充 | [对比全部报价 ↗](https://aibuy.top/share/price/4d4cade2e889e33c27b50faa) |
 | **Claude Pro 带K代充** | **¥147.34** | ➖ 持平 | ¥156.88 | 6 家 | 码愿AI | [对比全部报价 ↗](https://aibuy.top/share/price/8b926d16ee420b55eaad66de) |
-| **Claude Max 5x 成品号** | **¥490** | ➖ 持平 | ¥1300 | 17 家 | AI工具大全 | [对比全部报价 ↗](https://aibuy.top/share/price/d2ff3c4d5cf94a251f2885ea) |
+| **Claude Max 5x 成品号** | **¥490** | ➖ 持平 | ¥1300 | 16 家 | AI工具大全 | [对比全部报价 ↗](https://aibuy.top/share/price/d2ff3c4d5cf94a251f2885ea) |
 | **Claude Max 5x 代充** | **¥720** | ➖ 持平 | ¥900.9 | 26 家 | 小久 | [对比全部报价 ↗](https://aibuy.top/share/price/e465cd469a36821cb99579f0) |
 | **Claude Max 20x 速刷号** | **¥1280** | ➖ 持平 | ¥1280 | 1 家 | AI海外账号-将于1月1号搬迁 | [对比全部报价 ↗](https://aibuy.top/share/price/01fb7ae86282171e2f6bcc17) |
-| **Claude Max 20x 成品号** | **¥1450** | ➖ 持平 | ¥2300 | 24 家 | 杰哥AI铺 | [对比全部报价 ↗](https://aibuy.top/share/price/9a22ebb003f16d00f8ff1644) |
-| **Claude Max 20x 代充** | **¥1450** | ➖ 持平 | ¥1748 | 29 家 | 小久 | [对比全部报价 ↗](https://aibuy.top/share/price/e6e244b2e0953e157bf045c9) |
+| **Claude Max 20x 成品号** | **¥1450** | ➖ 持平 | ¥2300 | 23 家 | 杰哥AI铺 | [对比全部报价 ↗](https://aibuy.top/share/price/9a22ebb003f16d00f8ff1644) |
+| **Claude Max 20x 代充** | **¥1450** | ➖ 持平 | ¥1748 | 28 家 | 小久 | [对比全部报价 ↗](https://aibuy.top/share/price/e6e244b2e0953e157bf045c9) |
 | **Claude Max 成品号** | **¥800** | ➖ 持平 | ¥1180 | 7 家 | AI工具大全 | [对比全部报价 ↗](https://aibuy.top/share/price/d6b8ff0c2f880f87affd282e) |
 | **Claude Team 标准席位** | **¥400** | ➖ 持平 | ¥400 | 2 家 | 小鸟 ai | [对比全部报价 ↗](https://aibuy.top/share/price/bad0a2d52493c88d0f10d583) |
 | **Claude Team 高级席位** | **¥1000** | ➖ 持平 | ¥1139 | 8 家 | Hug AI | [对比全部报价 ↗](https://aibuy.top/share/price/3540b15dc7f22276869bbfbf) |
 | **Cursor 普号** | **¥0.78** | ➖ 持平 | ¥0.78 | 1 家 | 海海星星AI | [对比全部报价 ↗](https://aibuy.top/share/price/9160b919b76f2e68480338a4) |
 | **Cursor Pro 成品号** | **¥80** | ➖ 持平 | ¥80 | 1 家 | 尼克的AI工具箱（代理码：NIKEAI） | [对比全部报价 ↗](https://aibuy.top/share/price/fd09908b75833d1409be811f) |
 | **Cursor Ultra 成品号** | **¥1186.5** | ➖ 持平 | ¥1190 | 2 家 | boji1334yd | [对比全部报价 ↗](https://aibuy.top/share/price/a71e519ee5deed3136ebe474) |
-| **Copilot Pro 成品号** | **¥75** | ➖ 持平 | ¥75 | 1 家 | 派大星（9000人群） | [对比全部报价 ↗](https://aibuy.top/share/price/0ee8e53b08c539fb7290be77) |
+| **Copilot Pro 成品号** | **¥120** | 🔺 +¥45 | ¥120 | 2 家 | 牛店 | [对比全部报价 ↗](https://aibuy.top/share/price/0ee8e53b08c539fb7290be77) |
 | **Copilot Pro 代充** | **¥80** | ➖ 持平 | ¥290 | 2 家 | 拥抱AI | [对比全部报价 ↗](https://aibuy.top/share/price/47d2a561d4fed0f4bb94d361) |
-| **Copilot 企业成品号** | **¥670** | ➖ 持平 | ¥670 | 8 家 | 亚米整合服务供应商 | [对比全部报价 ↗](https://aibuy.top/share/price/cd550659fd63c2d801f1f075) |
+| **Copilot 企业成品号** | **¥670** | ➖ 持平 | ¥678.9 | 8 家 | 亚米整合服务供应商 | [对比全部报价 ↗](https://aibuy.top/share/price/cd550659fd63c2d801f1f075) |
 | **Copilot 企业代充** | **¥610** | ➖ 持平 | ¥610 | 3 家 | 小鸟 ai | [对比全部报价 ↗](https://aibuy.top/share/price/210642a02fbc712723d22854) |
 | **GPT / Codex 单次接码** | **¥0.5** | ➖ 持平 | ¥2.39 | 99 家 | 狗儿 | [对比全部报价 ↗](https://aibuy.top/share/price/8a509b79581aeee41191770e) |
 | **GPT / Codex 长效接码** | **¥1.43** | ➖ 持平 | ¥5 | 45 家 | 幻境MirageAI | [对比全部报价 ↗](https://aibuy.top/share/price/7047128aa75b5f3bc323f36a) |
 | **Claude 接码** | **¥1** | ➖ 持平 | ¥1.93 | 15 家 | 狗儿 | [对比全部报价 ↗](https://aibuy.top/share/price/fdd85738c142f654afe698e5) |
-| **Cursor 单次接码** | **¥1** | ➖ 持平 | ¥3.5 | 5 家 | 狗儿 | [对比全部报价 ↗](https://aibuy.top/share/price/29330639ab7faec3ba2fbec3) |
-| **Cursor 长效接码** | **¥1.09** | ➖ 持平 | ¥2.36 | 15 家 | 知客AI（对接：ZKAI） | [对比全部报价 ↗](https://aibuy.top/share/price/82866d136e0d1608682196b0) |
+| **Cursor 单次接码** | **¥1** | ➖ 持平 | ¥4.4 | 6 家 | 狗儿 | [对比全部报价 ↗](https://aibuy.top/share/price/29330639ab7faec3ba2fbec3) |
+| **Cursor 长效接码** | **¥1.09** | ➖ 持平 | ¥2.64 | 16 家 | 知客AI（对接：ZKAI） | [对比全部报价 ↗](https://aibuy.top/share/price/82866d136e0d1608682196b0) |
 
 ## 二、Claude Code / Cursor 选型与 Anthropic 防封号核心技巧
 
@@ -53,9 +53,8 @@
 | **智谱 BigModel** | `bigmodel.cn` | 开放平台 | 按量计费 | 智谱官方大模型开放平台，提供模型 API 与开发服务。 | [名片页 ↗](https://aibuy.top/share/tool/platform-bigmodel) |
 | **Google Gemini API** | `ai.google.dev` | 开放平台 | 按量计费 | Google 官方 Gemini API 平台，管理 API Key、模型调用和开发文档。 | [名片页 ↗](https://aibuy.top/share/tool/platform-google) |
 | **OpenAI 开放平台** | `platform.openai.com` | 开放平台 | 按量计费 | OpenAI 官方开发者平台，管理 API Key、用量和模型调用。 | [名片页 ↗](https://aibuy.top/share/tool/platform-openai) |
-| **AIBuy 浏览器插件 · 比价与离线 2FA** | `github.com` | AI 账号辅助 | 免费 | Chrome/Edge MV3 扩展：一键查 ChatGPT Plus/Pro、Claude、Cursor、G… | [名片页 ↗](https://aibuy.top/share/tool/aibuy-browser-ext) |
 | **ConfigDeck AI CLI 配置与中转切换台** | `laosun0720.github.io` | AI 编程 | 免费 | 纯浏览器本地生成 Claude Code (settings.json)、Codex CLI (config.… | [名片页 ↗](https://aibuy.top/share/tool/aibuy-cli-config) |
-| **CostLab AI 编程回本计算台** | `laosun0720.github.io` | AI 编程 | 免费 | 对比 Claude Opus/Sonnet 4.6、GPT-5.4、GPT-5.3 Codex、Gemini… | [名片页 ↗](https://aibuy.top/share/tool/aibuy-cost-calc) |
+| **CostLab AI 编程回本计算台** | `laosun0720.github.io` | AI 编程 | 免费 | 对比 24 款 2027 最新模型（Claude 5.6 / Fable 5.2 / GPT-6.3 / Ge… | [名片页 ↗](https://aibuy.top/share/tool/aibuy-cost-calc) |
 | **AIBuy 住宅 IP 与连通性检测** | `github.com` | 网络代理 | 免费 | 零依赖检测 Cloudflare trace、ASN 机房/住宅属性与 OpenAI/Claude/Gemin… | [名片页 ↗](https://aibuy.top/share/tool/aibuy-ip-checker) |
 | **AIBuy 中转虚标倍率探针** | `github.com` | 模型检测真伪 | 免费 | 实测检测 Sub2API / NewAPI 中转站 Claude billing_units 1.7× 虚标偷… | [名片页 ↗](https://aibuy.top/share/tool/aibuy-relay-bench) |
 | **Microsoft Copilot** | `copilot.microsoft.com` | AI 工具 | 部分付费 | 微软的 AI 助手，可用于搜索、写作和 Microsoft 生态中的日常任务。 | [名片页 ↗](https://aibuy.top/share/tool/major-copilot) |
@@ -82,3 +81,4 @@
 | **5sim** | `5sim.net` | AI 账号辅助 | 按量计费 | 在线短信接收平台，提供多地区号码选择及开发者 API 接口。 | [名片页 ↗](https://aibuy.top/share/tool/major-5sim) |
 | **Codex 开发规范** | `github.com` | Agent Skills | 免费 | 面向 Codex 编程工作流的开发规范与指引。 | [名片页 ↗](https://aibuy.top/share/tool/qq-5dcc44390838) |
 | **Anthropic News** | `anthropic.com` | 博客 | 免费 | Anthropic 官方新闻与研究文章，重点覆盖 Claude、AI 安全、模型能力与技术进展。免费阅读。 | [名片页 ↗](https://aibuy.top/share/tool/anthropic-news) |
+| **AnythingLLM** | `github.com` | AI 搭建 | 免费 | 支持自部署及本地运行的 AI 工作空间，可连接本地或云端模型，构建文档问答、RAG 知识库和 AI Agent… | [名片页 ↗](https://aibuy.top/share/tool/anythingllm) |
