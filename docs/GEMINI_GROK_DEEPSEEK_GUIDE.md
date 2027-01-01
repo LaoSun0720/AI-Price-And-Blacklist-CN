@@ -1,6 +1,6 @@
 # 🌐 2027 Gemini Advanced (2.5 Pro / Ultra)、SuperGrok (Grok 3/4)、DeepSeek R1/V3、Perplexity 国内购买与选型指南
 
-> 更新时间：`2027-01-02 02:17 CST` ｜ 实时底价对比：[**AIBuy 全网 AI 比价库**](https://aibuy.top/deals) ｜ 免登录 AI 选型搜索：[**aibuy.top/ai-search**](https://aibuy.top/ai-search)
+> 更新时间：`2027-01-02 02:18 CST` ｜ 实时底价对比：[**AIBuy 全网 AI 比价库**](https://aibuy.top/deals) ｜ 免登录 AI 选型搜索：[**aibuy.top/ai-search**](https://aibuy.top/ai-search)
 
 汇总 **Google Gemini Pro / Gemini Ultra（Google One AI Premium / NotebookLM / Veo 额度）**、**xAI SuperGrok（Grok 3 / Grok 4 深度搜索）**、**DeepSeek R1 / V3 满血 API**、**Perplexity Pro** 以及配套 **Gmail / Outlook / iCloud 海外纯净邮箱与接码** 实时底价。
 

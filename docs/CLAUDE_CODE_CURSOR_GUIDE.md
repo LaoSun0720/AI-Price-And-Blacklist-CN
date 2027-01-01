@@ -1,6 +1,6 @@
 # 💻 2027 AI 编程工具省钱订阅与防封指南：Claude Pro / Claude Max 20x (Claude Code) vs Cursor Pro vs Windsurf / Copilot
 
-> 更新时间：`2027-01-02 02:17 CST` ｜ 实时底价对比：[**AIBuy AI 编程账号比价库**](https://aibuy.top/deals/cursor) ｜ 开发者 AI 工具库：[**aibuy.top/tools**](https://aibuy.top/tools)
+> 更新时间：`2027-01-02 02:18 CST` ｜ 实时底价对比：[**AIBuy AI 编程账号比价库**](https://aibuy.top/deals/cursor) ｜ 开发者 AI 工具库：[**aibuy.top/tools**](https://aibuy.top/tools)
 
 针对使用 **Claude Code CLI**、**Cursor Pro**、**Windsurf**、**GitHub Copilot**、**Cline / Roo Code**、**Trae**、**Augment Code**、**v0 / Bolt.new / Lovable** 的程序员与独立开发者，实时汇总全网独享账号、正规代充及原生 Coding API 源头行情。
 

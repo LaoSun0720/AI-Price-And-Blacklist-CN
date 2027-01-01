@@ -1,6 +1,6 @@
 # 🤖 2027 ChatGPT Plus / ChatGPT Pro / Team / Sora / Codex 国内购买、正规代充与防降智全指南
 
-> 更新时间：`2027-01-02 02:17 CST` ｜ 实时库存比价：[**AIBuy ChatGPT 比价专区（aibuy.top/deals/chatgpt）**](https://aibuy.top/deals/chatgpt)
+> 更新时间：`2027-01-02 02:18 CST` ｜ 实时库存比价：[**AIBuy ChatGPT 比价专区（aibuy.top/deals/chatgpt）**](https://aibuy.top/deals/chatgpt)
 
 覆盖 **ChatGPT Plus（GPT-4o / GPT-4.5 / GPT-5 / o3 / o4-mini）**、**ChatGPT Pro（\$200 无限满血档 + Sora 高清额度）**、**ChatGPT Team / Business 团队席位**、**ChatGPT Go**、**ChatGPT 普号** 与 **OpenAI Codex 官方点数卡密** 的国内实时去噪底价与充值避坑方法（WildCard 野卡、FomePay、Dupay 停服后最新实测方案）。
 

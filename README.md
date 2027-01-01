@@ -13,7 +13,7 @@
 > 买 **ChatGPT Plus / Pro**、**Claude Pro / Max (Claude Code)**、**Cursor**、**Gemini**、**Grok** 成品号/代充，或对接 **API 中转 / AI 跑付号池**，最怕两件事：**引流假低价（日卡/试用号冒充月卡）** 和 **付完款遇到跑路站**。
 > 本仓库由 [**AIBuy（aibuy.top）**](https://aibuy.top) 每 6 小时自动同步全网公开在售报价（**已自动剔除日卡/引流异常噪点与缺货天价占位**）、跑付台子实时汇率/情报及社区核验的防骗黑名单，**免登录免费查真实底价、下单前 10 秒查黑名单**。
 
-🕒 **最近同步时间**：`2027-01-02 02:17 CST` ｜ 📊 **当前聚合在售报价**：`3,151` 条 ｜ 🤝 **在线供需对接帖**：`7,277` 条 ｜ 🧰 **收录实用 AI 工具**：`528` 款
+🕒 **最近同步时间**：`2027-01-02 02:18 CST` ｜ 📊 **当前聚合在售报价**：`3,151` 条 ｜ 🤝 **在线供需对接帖**：`7,277` 条 ｜ 🧰 **收录实用 AI 工具**：`528` 款
 
 ## 🧭 快速入口（AIBuy 网页版实时交互 & MCP 接入）
 
@@ -43,6 +43,7 @@
 | 仓库 | 类型 | 核心用途 | 在线入口 |
 | :--- | :--- | :--- | :--- |
 | [**AI-Price-And-Blacklist-CN**](https://github.com/LaoSun0720/AI-Price-And-Blacklist-CN) | 每日数据 | 145+ 规格去噪底价、跑付牌价与防骗黑名单（每 6 小时同步） | [aibuy.top/deals](https://aibuy.top/deals) |
+| [**AI-CLI-Config-Studio**](https://github.com/LaoSun0720/AI-CLI-Config-Studio) | Web + CLI | ConfigDeck — Claude Code / Codex / Gemini CLI / Cursor 配置与中转切换台 | [在线配置 ↗](https://laosun0720.github.io/AI-CLI-Config-Studio/) |
 | [**AIBuy-Browser-Extension**](https://github.com/LaoSun0720/AIBuy-Browser-Extension) | Edge/Chrome 插件 | AIBuy 助手 MV3 扩展：右上角查实时底价、代充指南与离线 2FA 保险箱 | [下载 v1.0.0 ↗](https://github.com/LaoSun0720/AIBuy-Browser-Extension/releases/latest) |
 | [**Local-2FA-TOTP-Vault-CN**](https://github.com/LaoSun0720/Local-2FA-TOTP-Vault-CN) | Web + CLI | 纯前端离线 2FA/TOTP 管理器 + 批量卡密清洗转 Sub2API JSON | [在线打开 ↗](https://laosun0720.github.io/Local-2FA-TOTP-Vault-CN/) |
 | [**Claude-Code-Codex-Cursor-Cost-Calculator**](https://github.com/LaoSun0720/Claude-Code-Codex-Cursor-Cost-Calculator) | Web + CLI | 官方 API vs 中转倍率 vs 订阅底价回本计算器（日更行情） | [在线计算 ↗](https://laosun0720.github.io/Claude-Code-Codex-Cursor-Cost-Calculator/) |
