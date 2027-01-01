@@ -1,6 +1,6 @@
 # 🤖 2027 ChatGPT Plus / ChatGPT Pro / Team / Sora / Codex 国内购买、正规代充与防降智全指南
 
-> 更新时间：`2027-01-02 03:59 CST` ｜ 实时库存比价：[**AIBuy ChatGPT 比价专区（aibuy.top/deals/chatgpt）**](https://aibuy.top/deals/chatgpt)
+> 更新时间：`2027-01-02 06:15 CST` ｜ 实时库存比价：[**AIBuy ChatGPT 比价专区（aibuy.top/deals/chatgpt）**](https://aibuy.top/deals/chatgpt)
 
 覆盖 **ChatGPT Plus（GPT-4o / GPT-4.5 / GPT-5 / o3 / o4-mini）**、**ChatGPT Pro（\$200 无限满血档 + Sora 高清额度）**、**ChatGPT Team / Business 团队席位**、**ChatGPT Go**、**ChatGPT 普号** 与 **OpenAI Codex 官方点数卡密** 的国内实时去噪底价与充值避坑方法（WildCard 野卡、FomePay、Dupay 停服后最新实测方案）。
 
@@ -8,51 +8,51 @@
 
 | 规格名称 | 去噪真实底价 | 日涨跌 | 市场中位价 | 在售店铺 | 当前最低价店铺 | 实时比价 |
 | :--- | :---: | :---: | :---: | :---: | :--- | :---: |
-| **GPT 未接码普号** | **¥0.02** | ➖ 持平 | ¥0.19 | 50 家 | QX店铺 - 源头ai - 对接：QINXI | [对比全部报价 ↗](https://aibuy.top/share/price/eca82ad8705f65c23c2502d6) |
-| **GPT 已接码普号** | **¥0.2** | ➖ 持平 | ¥0.96 | 41 家 | 鹰鹰小铺 | [对比全部报价 ↗](https://aibuy.top/share/price/77e6150dd40a5c75314b94cb) |
+| **GPT 未接码普号** | **¥0.02** | ➖ 持平 | ¥0.19 | 49 家 | QX店铺 - 源头ai - 对接：QINXI | [对比全部报价 ↗](https://aibuy.top/share/price/eca82ad8705f65c23c2502d6) |
+| **GPT 已接码普号** | **¥0.2** | ➖ 持平 | ¥0.96 | 42 家 | 鹰鹰小铺 | [对比全部报价 ↗](https://aibuy.top/share/price/77e6150dd40a5c75314b94cb) |
 | **GPT Go 资格号** | **¥0.02** | ➖ 持平 | ¥0.44 | 5 家 | HZ-AI | [对比全部报价 ↗](https://aibuy.top/share/price/e1e38ae6b18f1c6143e65dc3) |
-| **GPT Plus 资格号** | **¥0.3** | 🟢 ↓¥0.1 | ¥2.6 | 67 家 | Free专卖店 | [对比全部报价 ↗](https://aibuy.top/share/price/d502957e0514bf779dfaa78d) |
+| **GPT Plus 资格号** | **¥0.3** | 🟢 ↓¥0.1 | ¥2.5 | 64 家 | Free专卖店 | [对比全部报价 ↗](https://aibuy.top/share/price/d502957e0514bf779dfaa78d) |
 | **GPT Go 成品号** | **¥35** | ➖ 持平 | ¥35 | 1 家 | HZ-AI | [对比全部报价 ↗](https://aibuy.top/share/price/fb9e66986493bd201dd88530) |
-| **GPT Go 代充** | **¥26.64** | ➖ 持平 | ¥34.65 | 57 家 | 大个儿---欢迎分销--对接：97dg | [对比全部报价 ↗](https://aibuy.top/share/price/573ace69431229148ebcdf7b) |
-| **GPT Plus 仅反代号** | **¥14.42** | 🟢 ↓¥1.68 | ¥16.27 | 14 家 | Ai小铺-源头供货-招代理-分销码：k6u… | [对比全部报价 ↗](https://aibuy.top/share/price/bd0ff959c5f22ca26c867850) |
-| **GPT Plus 短保成品号** | **¥24.7** | ➖ 持平 | ¥34.5 | 112 家 | 可乐源头工作室 | [对比全部报价 ↗](https://aibuy.top/share/price/c6c44c7b17c9a8444ce55f18) |
+| **GPT Go 代充** | **¥26.64** | ➖ 持平 | ¥34.51 | 55 家 | 大个儿---欢迎分销--对接：97dg | [对比全部报价 ↗](https://aibuy.top/share/price/573ace69431229148ebcdf7b) |
+| **GPT Plus 仅反代号** | **¥14** | 🟢 ↓¥2.1 | ¥16.27 | 14 家 | Ai小铺-源头供货-招代理-分销码：k6u… | [对比全部报价 ↗](https://aibuy.top/share/price/bd0ff959c5f22ca26c867850) |
+| **GPT Plus 短保成品号** | **¥24** | 🟢 ↓¥0.7 | ¥35 | 113 家 | stayAI | [对比全部报价 ↗](https://aibuy.top/share/price/c6c44c7b17c9a8444ce55f18) |
 | **GPT Plus 满月成品号** | **¥55.12** | 🟢 ↓¥1.06 | ¥78 | 103 家 | 码愿AI（云猫） | [对比全部报价 ↗](https://aibuy.top/share/price/1896796d682e7c51643cf654) |
 | **GPT Plus 共享拼车** | **¥37** | ➖ 持平 | ¥51 | 8 家 | 码愿AI | [对比全部报价 ↗](https://aibuy.top/share/price/b0410a84b83e894da58a4773) |
 | **GPT Plus 半价代充** | **¥58** | ➖ 持平 | ¥67.2 | 38 家 | 小鸟 ai | [对比全部报价 ↗](https://aibuy.top/share/price/3bd8fbc2851ec69e5efa8966) |
-| **GPT Plus 卡充代充** | **¥88** | 🟢 ↓¥16.65 | ¥118 | 173 家 | 还没想好 | [对比全部报价 ↗](https://aibuy.top/share/price/a506f5d086688c1318361622) |
+| **GPT Plus 卡充代充** | **¥88** | 🟢 ↓¥16.65 | ¥118.8 | 165 家 | 还没想好 | [对比全部报价 ↗](https://aibuy.top/share/price/a506f5d086688c1318361622) |
 | **GPT Plus iOS 代充** | **¥124** | 🔺 +¥2.4 | ¥131 | 38 家 | AI充值 | [对比全部报价 ↗](https://aibuy.top/share/price/b04e7fc8e86a9b881f8def87) |
 | **GPT Plus 年卡代充** | **¥1260** | ➖ 持平 | ¥1388.88 | 15 家 | FT7 | [对比全部报价 ↗](https://aibuy.top/share/price/373939e3119dc4a370847374) |
-| **GPT Team 仅反代号** | **¥5.25** | 🟢 ↓¥1.05 | ¥7.2 | 12 家 | 水水ai小铺 | [对比全部报价 ↗](https://aibuy.top/share/price/39c633dc8ada64d6677e22da) |
+| **GPT Team 仅反代号** | **¥5.25** | 🟢 ↓¥1.05 | ¥7.8 | 18 家 | 水水ai小铺 | [对比全部报价 ↗](https://aibuy.top/share/price/39c633dc8ada64d6677e22da) |
 | **GPT Team 二车（降智）** | **¥7.7** | 🟢 ↓¥0.1 | ¥11 | 22 家 | chiyu | [对比全部报价 ↗](https://aibuy.top/share/price/a4a9dcd94f573e694fb7b893) |
-| **GPT Team 头车（不保降智）** | **¥22** | ➖ 持平 | ¥36 | 20 家 | 陈平安 | [对比全部报价 ↗](https://aibuy.top/share/price/a6742c1bc27c105a1ad01560) |
-| **GPT Team 头车（不降智）** | **¥32** | ➖ 持平 | ¥39 | 31 家 | 陈平安 | [对比全部报价 ↗](https://aibuy.top/share/price/a554e54df0c09f2fdb445175) |
-| **GPT Team 短保子号** | **¥5.83** | 🔺 +¥0.83 | ¥8.68 | 24 家 | FT7 | [对比全部报价 ↗](https://aibuy.top/share/price/ebe727c9e771e2da7e867168) |
+| **GPT Team 头车（不保降智）** | **¥22** | ➖ 持平 | ¥36 | 20 家 | chiyu | [对比全部报价 ↗](https://aibuy.top/share/price/a6742c1bc27c105a1ad01560) |
+| **GPT Team 头车（不降智）** | **¥32** | ➖ 持平 | ¥39 | 27 家 | 陈平安 | [对比全部报价 ↗](https://aibuy.top/share/price/a554e54df0c09f2fdb445175) |
+| **GPT Team 短保子号** | **¥5.83** | 🔺 +¥0.83 | ¥8.69 | 22 家 | FT7 | [对比全部报价 ↗](https://aibuy.top/share/price/ebe727c9e771e2da7e867168) |
 | **GPT Team 满月子号** | **¥33** | ➖ 持平 | ¥63.25 | 12 家 | 码愿AI | [对比全部报价 ↗](https://aibuy.top/share/price/d3a0db758f5b6a81bda04c7e) |
-| **GPT Team 邀请车位** | **¥32.19** | 🔺 +¥0.2 | ¥80 | 19 家 | 水水ai小铺 | [对比全部报价 ↗](https://aibuy.top/share/price/c9e3abd54d8663edf845201d) |
+| **GPT Team 邀请车位** | **¥32.19** | 🔺 +¥0.2 | ¥80 | 18 家 | 水水ai小铺 | [对比全部报价 ↗](https://aibuy.top/share/price/c9e3abd54d8663edf845201d) |
 | **GPT Team 速刷母号** | **¥45** | 🔺 +¥10 | ¥45 | 3 家 | 词生量 | [对比全部报价 ↗](https://aibuy.top/share/price/95c2b1e67517e9e96a960ccc) |
 | **GPT Team 正规母号** | **¥175.15** | ➖ 持平 | ¥275.6 | 19 家 | 知客AI（对接：ZKAI） | [对比全部报价 ↗](https://aibuy.top/share/price/5c9c6de06ce994ea2a489a2c) |
 | **GPT Team 高级席位** | **¥385** | ➖ 持平 | ¥430 | 3 家 | Ai_云顶👑【源头认证】 | [对比全部报价 ↗](https://aibuy.top/share/price/465c5234b58410e69ea0e962) |
 | **GPT K12 教育成品号** | **¥115.5** | 🔺 +¥88 | ¥206.8 | 2 家 | 商家2222 | [对比全部报价 ↗](https://aibuy.top/share/price/7f3d65a8706c99e965025a03) |
 | **GPT Pro 100 成品号** | **¥549.99** | 🟢 ↓¥10.01 | ¥651 | 37 家 | 水水ai小铺 | [对比全部报价 ↗](https://aibuy.top/share/price/cbeba2bf6347cba7a51a20d9) |
-| **GPT Pro 100 代充** | **¥573** | 🟢 ↓¥4 | ¥650 | 207 家 | 汪汪AI【源头批发商，保障金 2000】欢… | [对比全部报价 ↗](https://aibuy.top/share/price/f8fc3f137ffcb56081d21d55) |
+| **GPT Pro 100 代充** | **¥573** | 🟢 ↓¥4 | ¥650 | 200 家 | AI咕咕嘎嘎【直充源头】【对公 合同 开票… | [对比全部报价 ↗](https://aibuy.top/share/price/f8fc3f137ffcb56081d21d55) |
 | **GPT Pro 200 成品号** | **¥815** | ➖ 持平 | ¥1060.5 | 40 家 | 幽羊 AI | [对比全部报价 ↗](https://aibuy.top/share/price/cde92ca735705449db60f812) |
-| **GPT Pro 200 代充** | **¥949.89** | ➖ 持平 | ¥1090 | 175 家 | 汪汪AI【源头批发商，保障金 2000】欢… | [对比全部报价 ↗](https://aibuy.top/share/price/5eb64a941e71f09cffe62f8a) |
+| **GPT Pro 200 代充** | **¥949.89** | ➖ 持平 | ¥1090 | 168 家 | 汪汪AI【源头批发商，保障金 2000】欢… | [对比全部报价 ↗](https://aibuy.top/share/price/5eb64a941e71f09cffe62f8a) |
 | **GPT Pro 500 速刷号** | **¥700** | ➖ 持平 | ¥700 | 2 家 | AI批发 | [对比全部报价 ↗](https://aibuy.top/share/price/62aaed95e65f6e9a677ff947) |
-| **GPT Pro 500 成品号** | **¥729.28** | 🟢 ↓¥1470.72 | ¥1500 | 33 家 | 码愿AI | [对比全部报价 ↗](https://aibuy.top/share/price/a8ff86e683fb92c455ca3c9a) |
-| **GPT Pro 500 代充** | **¥2400** | ➖ 持平 | ¥3149.75 | 110 家 | 派大星Ai | [对比全部报价 ↗](https://aibuy.top/share/price/e661c57adee45d088ae370f2) |
+| **GPT Pro 500 成品号** | **¥729.28** | 🟢 ↓¥1470.72 | ¥1458 | 31 家 | 码愿AI | [对比全部报价 ↗](https://aibuy.top/share/price/a8ff86e683fb92c455ca3c9a) |
+| **GPT Pro 500 代充** | **¥2400** | ➖ 持平 | ¥3150 | 107 家 | 派大星Ai | [对比全部报价 ↗](https://aibuy.top/share/price/e661c57adee45d088ae370f2) |
 | **GPT Pro 共享拼车** | **¥550** | ➖ 持平 | ¥550 | 3 家 | 光之国AI | [对比全部报价 ↗](https://aibuy.top/share/price/b714103b570a8304e574f7b0) |
-| **GPT Pro 代充** | **¥1050** | 🟢 ↓¥10 | ¥1050 | 10 家 | AI源头批发旗舰店 | [对比全部报价 ↗](https://aibuy.top/share/price/c09432f091a8874e0a5ebd47) |
+| **GPT Pro 代充** | **¥1060** | ➖ 持平 | ¥146.9 | 10 家 | MaplePass(源头直供） | [对比全部报价 ↗](https://aibuy.top/share/price/c09432f091a8874e0a5ebd47) |
 | **GPT Cyber 成品号** | **¥1500** | ➖ 持平 | ¥2535 | 7 家 | 光之国AI | [对比全部报价 ↗](https://aibuy.top/share/price/82d7c542b20c5ebf79568149) |
 | **GPT Cyber 认证** | **¥1272** | ➖ 持平 | ¥1500 | 2 家 | 码愿AI | [对比全部报价 ↗](https://aibuy.top/share/price/eeed7cfd744f4e22cc8c4e87) |
 | **GPT 礼品卡** | **¥671** | ➖ 持平 | ¥671 | 2 家 | 鹰鹰小铺 | [对比全部报价 ↗](https://aibuy.top/share/price/35bcd3b17865eddcd3641a45) |
-| **Codex 点数卡密** | **¥65.4** | ➖ 持平 | ¥70.2 | 14 家 | 小鸟 ai | [对比全部报价 ↗](https://aibuy.top/share/price/e629325ba8237cfed340d90c) |
+| **Codex 点数卡密** | **¥65.4** | ➖ 持平 | ¥69.98 | 15 家 | 小鸟 ai | [对比全部报价 ↗](https://aibuy.top/share/price/e629325ba8237cfed340d90c) |
 | **Codex 点数代充** | **¥90** | 🟢 ↓¥1 | ¥91 | 3 家 | ai小铺888 招代理-分销码：ai888 | [对比全部报价 ↗](https://aibuy.top/share/price/6885d6f29e7fc25d619f63ce) |
 | **GPT / Codex 单次接码** | **¥0.5** | ➖ 持平 | ¥2.39 | 99 家 | 狗儿 | [对比全部报价 ↗](https://aibuy.top/share/price/8a509b79581aeee41191770e) |
-| **GPT / Codex 长效接码** | **¥1.43** | ➖ 持平 | ¥5 | 45 家 | 幻境MirageAI | [对比全部报价 ↗](https://aibuy.top/share/price/7047128aa75b5f3bc323f36a) |
+| **GPT / Codex 长效接码** | **¥1.43** | ➖ 持平 | ¥5 | 46 家 | 幻境MirageAI | [对比全部报价 ↗](https://aibuy.top/share/price/7047128aa75b5f3bc323f36a) |
 
 ## 二、高频问题：ChatGPT Plus 代充 vs 成品号 vs Team 席位怎么选？怎么防降智？
 
 1. **保留自己老号聊天记录与 Memory**：选 **ChatGPT Plus 正规代充**（当前去噪底价 **¥58**），走正规 iOS App Store 礼品卡或官方合规账单充值，远离低价黑卡盗刷代充以免连坐封号。
-2. **追求最高性价比、即买即用**：选 **ChatGPT Plus 独享成品号**（当前去噪底价 **¥24.7**），一人一号带邮箱密保；重度科研推理与 Sora 视频需求可看 **ChatGPT Pro 成品号**（底价 **¥549.99**）。
+2. **追求最高性价比、即买即用**：选 **ChatGPT Plus 独享成品号**（当前去噪底价 **¥24**），一人一号带邮箱密保；重度科研推理与 Sora 视频需求可看 **ChatGPT Pro 成品号**（底价 **¥549.99**）。
 3. **为什么我的 ChatGPT 会降智（o3/GPT-4o 变笨、伪思维链、无法识图）？**：万人共享拼车号或万人共用机房脏 IP 会触发 OpenAI PoW 风控强制降级。解决方法是换 **一人独享号 + 纯净住宅/原生节点**。
 4. **下单前查黑名单**：付款前可在 [**AIBuy 诈骗曝光黑名单**](https://aibuy.top/risk) 检索卖家微信号、QQ 或发卡店铺域名。
