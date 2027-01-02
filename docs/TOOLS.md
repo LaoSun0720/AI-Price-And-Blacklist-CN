@@ -1,6 +1,6 @@
 # 🧰 AIBuy 实用 AI 工具完整导航大全（全站 527 款）
 
-> 最近同步：`2027-01-02 06:15 CST` ｜ 全站共收录 `527` 款实用 AI 工具（对话大模型 / AI 编程 / AI 视频 / AI 绘画 / 语音音乐 / Agent 自动化 / 学术办公）｜ 在线检索：[**AIBuy 实用工具**](https://aibuy.top/tools)
+> 最近同步：`2027-01-02 12:15 CST` ｜ 全站共收录 `527` 款实用 AI 工具（对话大模型 / AI 编程 / AI 视频 / AI 绘画 / 语音音乐 / Agent 自动化 / 学术办公）｜ 在线检索：[**AIBuy 实用工具**](https://aibuy.top/tools)
 
 ## AI 工具（37）
 
@@ -16,23 +16,23 @@
 | **通义千问** | `tongyi.aliyun.com` | 部分付费 | 阿里巴巴的 AI 助手，覆盖问答、写作、代码和多模态创作。 | [详情 ↗](https://aibuy.top/share/tool/qwen) |
 | **扣子 Coze** | `coze.cn` | 部分付费 | AI 智能体开发平台，可免费创建与发布 Bot。 | [详情 ↗](https://aibuy.top/share/tool/catalog-fe5a6a73d3bcee948a) |
 | **Manus** | `manus.im` | 部分付费 | 通用型自主 AI Agent 平台，能够在独立云端环境中规划并执行复杂多步任务。 | [详情 ↗](https://aibuy.top/share/tool/curated-manus-im) |
+| **OpenAI Prism** | `prism.openai.com` | 部分付费 | 面向科学写作与协作的 AI 工作空间。 | [详情 ↗](https://aibuy.top/share/tool/qq-933171898136) |
 | **Duck.ai** | `duck.ai` | 免费 | DuckDuckGo 推出的隐私优先免费 AI 对话入口，无需登录即可匿名体验多款主流模型。免费无广告。 | [详情 ↗](https://aibuy.top/share/tool/curated-duck-ai) |
 | **Genspark** | `genspark.ai` | 部分付费 | 多智能体 AI 搜索与研究工作空间，可自动汇总信息并生成专题报告与演示文稿。 | [详情 ↗](https://aibuy.top/share/tool/curated-genspark) |
+| **HuggingChat** | `huggingface.co` | 免费 | Hugging Face 推出的免费开源模型在线对话平台，可零门槛体验前沿开源大模型。免费无广告。 | [详情 ↗](https://aibuy.top/share/tool/curated-huggingchat) |
 | **纳米 AI 搜索** | `n.cn` | 免费 | 集成多款主流大模型的中文 AI 搜索与问答入口，支持多模态检索与内容整理。 | [详情 ↗](https://aibuy.top/share/tool/curated-nami-ai) |
+| **OpenClaw** | `openclaw.ai` | 免费 | 爆火开源本地个人 AI 助手框架，打通 IM 聊天软件、浏览器自动化与定时任务执行。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-openclaw) |
 | **Phind** | `phind.com` | 部分付费 | 面向开发者的 AI 技术搜索引擎，结合代码示例与官方文档快速定位编程问题。 | [详情 ↗](https://aibuy.top/share/tool/curated-phind) |
 | **腾讯元宝** | `yuanbao.tencent.com` | 部分付费 | 腾讯官方 AI 助手，接入混元与 DeepSeek 模型，支持公众号文章检索与长文档分析。免费使用。 | [详情 ↗](https://aibuy.top/share/tool/curated-tencent-yuanbao) |
-| **OpenAI Prism** | `prism.openai.com` | 部分付费 | 面向科学写作与协作的 AI 工作空间。 | [详情 ↗](https://aibuy.top/share/tool/qq-933171898136) |
 | **Chatbox** | `chatboxai.app` | 部分付费 | 跨平台轻量 AI 桌面与网页客户端，支持自定义各大官方及本地模型 API，界面清爽无广告。 | [详情 ↗](https://aibuy.top/share/tool/curated-chatbox) |
 | **智谱清言** | `chatglm.cn` | 部分付费 | 智谱 AI 官方对话助手，支持长文档解读、数据分析、多模态理解与智能体。免费增值。 | [详情 ↗](https://aibuy.top/share/tool/curated-chatglm) |
 | **豆包** | `doubao.com` | 部分付费 | 字节跳动官方 AI 助手，支持中文对话、写作、搜索、语音交互与图像生成。免费无广告。 | [详情 ↗](https://aibuy.top/share/tool/curated-doubao) |
 | **Exa** | `exa.ai` | 部分付费 | 面向 AI 应用与研究的神经语义搜索引擎，提供网页检索与开发者 API。 | [详情 ↗](https://aibuy.top/share/tool/curated-exa-ai) |
 | **Felo AI** | `felo.ai` | 部分付费 | 跨语言实时 AI 搜索引擎，支持多语种资料检索、思维导图与演示文稿生成。免费增值。 | [详情 ↗](https://aibuy.top/share/tool/curated-felo-ai) |
 | **Freefall** | `github.com` | 免费 | 开源 macOS 语音与屏幕操作 Agent（freefall.run），OpenAI Skydive 开源替代，说话即可自动… | [详情 ↗](https://aibuy.top/share/tool/curated-freefall) |
-| **HuggingChat** | `huggingface.co` | 免费 | Hugging Face 推出的免费开源模型在线对话平台，可零门槛体验前沿开源大模型。免费无广告。 | [详情 ↗](https://aibuy.top/share/tool/curated-huggingchat) |
 | **秘塔 AI 搜索** | `metaso.cn` | 部分付费 | 无广告中文 AI 搜索引擎，直接整理来源引用、思维导图与深度研究报告。免费增值。 | [详情 ↗](https://aibuy.top/share/tool/curated-metaso) |
 | **NextChat** | `github.com` | 免费 | 轻量开源跨平台 AI 对话客户端，支持一键自部署与自定义多模型 API。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-nextchat) |
 | **NotebookLM** | `notebooklm.google.com` | 免费 | Google 推出的 AI 资料研究与笔记助手，基于上传文档生成问答、大纲与音频播客。免费使用。 | [详情 ↗](https://aibuy.top/share/tool/curated-notebooklm) |
-| **OpenClaw** | `openclaw.ai` | 免费 | 爆火开源本地个人 AI 助手框架，打通 IM 聊天软件、浏览器自动化与定时任务执行。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-openclaw) |
 | **Page Assist** | `github.com` | 免费 | 开源浏览器本地 AI 侧边栏扩展，可直连 Ollama 或兼容 API 进行网页总结与对话。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-page-assist) |
 | **VoiceStudio** | `github.com` | 免费 | 开源全本地运行 ElevenLabs 替代工具（voicestudio.sh），支持 646 种语言的声音克隆、语音设计、视频… | [详情 ↗](https://aibuy.top/share/tool/curated-voicestudio) |
 | **Kimi** | `kimi.com` | 部分付费 | Moonshot AI 的中文助手，适合资料阅读、搜索和长文整理。 | [详情 ↗](https://aibuy.top/share/tool/kimi) |
@@ -99,15 +99,15 @@
 | **Runway** | `runwayml.com` | 部分付费 | AI 视频生成和编辑平台，适合短片与视觉内容制作。 | [详情 ↗](https://aibuy.top/share/tool/major-runway) |
 | **Sora** | `sora.com` | 部分付费 | OpenAI 的视频生成产品，面向视频和视觉故事创作。 | [详情 ↗](https://aibuy.top/share/tool/major-sora) |
 | **Suno** | `suno.com` | 部分付费 | 用文字生成歌曲和音乐的 AI 创作平台。 | [详情 ↗](https://aibuy.top/share/tool/major-suno) |
-| **海螺 AI 视频** | `hailuoai.video` | 部分付费 | MiniMax 推出的 AI 视频生成平台，支持高表现力人物动作与电影感镜头生成。 | [详情 ↗](https://aibuy.top/share/tool/curated-hailuo-ai) |
-| **Luma Dream Machine** | `lumalabs.ai` | 部分付费 | Luma AI 推出的高质量 AI 视频与图像生成工具，支持关键帧控制与电影级镜头运镜。 | [详情 ↗](https://aibuy.top/share/tool/curated-luma-dream-machine) |
 | **Pika** | `pika.art` | 部分付费 | 面向创意短片与视觉特效的 AI 视频生成平台，支持局部修改与风格化生成。 | [详情 ↗](https://aibuy.top/share/tool/curated-pika-art) |
+| **海螺 AI 视频** | `hailuoai.video` | 部分付费 | MiniMax 推出的 AI 视频生成平台，支持高表现力人物动作与电影感镜头生成。 | [详情 ↗](https://aibuy.top/share/tool/curated-hailuo-ai) |
+| **可灵 AI** | `klingai.com` | 部分付费 | 快手推出的 AI 视频与图像生成平台，物理动态自然并支持运镜与首尾帧控制。免费增值。 | [详情 ↗](https://aibuy.top/share/tool/curated-kling-ai) |
+| **Luma Dream Machine** | `lumalabs.ai` | 部分付费 | Luma AI 推出的高质量 AI 视频与图像生成工具，支持关键帧控制与电影级镜头运镜。 | [详情 ↗](https://aibuy.top/share/tool/curated-luma-dream-machine) |
 | **Canva** | `canva.com` | 部分付费 | 在线设计平台，提供模板、演示文稿和 AI 创作工具。 | [详情 ↗](https://aibuy.top/share/tool/canva) |
 | **Black Forest Labs** | `bfl.ai` | 部分付费 | FLUX 系列顶级图像生成模型研发团队官网，提供模型发布资讯与官方 API 入口。 | [详情 ↗](https://aibuy.top/share/tool/curated-black-forest-labs) |
 | **Fish Audio** | `fish.audio` | 部分付费 | 开源驱动的高自然度多语言 AI 语音合成与声音克隆平台，中文与情感停顿表现出色。 | [详情 ↗](https://aibuy.top/share/tool/curated-fish-audio) |
 | **HeyGen** | `heygen.com` | 部分付费 | AI 数字人播报与多语言视频唇形同步翻译平台，适合产品介绍与出海视频制作。 | [详情 ↗](https://aibuy.top/share/tool/curated-heygen) |
 | **剪映** | `capcut.cn` | 部分付费 | 跨平台全能视频剪辑软件，内置 AI 字幕识别、智能配音与一键成片工具。 | [详情 ↗](https://aibuy.top/share/tool/curated-jianying-capcut) |
-| **可灵 AI** | `klingai.com` | 部分付费 | 快手推出的 AI 视频与图像生成平台，物理动态自然并支持运镜与首尾帧控制。免费增值。 | [详情 ↗](https://aibuy.top/share/tool/curated-kling-ai) |
 | **Udio** | `udio.com` | 部分付费 | 高音质 AI 音乐与人声创作平台，支持风格精细控制、分段续写与音轨拆分。免费增值。 | [详情 ↗](https://aibuy.top/share/tool/curated-udio) |
 | **Vidu** | `vidu.com` | 部分付费 | 支持多主体一致性参考生视频的 AI 视频创作平台，适合动漫与剧情短片制作。 | [详情 ↗](https://aibuy.top/share/tool/curated-vidu-ai) |
 | **ElevenLabs** | `elevenlabs.io` | 部分付费 | AI 语音生成与配音平台，支持多语言语音内容。 | [详情 ↗](https://aibuy.top/share/tool/major-elevenlabs) |
@@ -146,6 +146,54 @@
 | **Ofox 模型验真** | `ofox.ai` | 免费 | 比较 API 响应与 Claude、GPT、Gemini 基准的行为特征，查看逐项检测结果。 | [详情 ↗](https://aibuy.top/share/tool/verify-ofox) |
 | **Veridrop** | `veridrop.org` | 免费 | 通过 Claude 签名、协议字段与行为特征检查模型一致性，并提供检测报告。 | [详情 ↗](https://aibuy.top/share/tool/verify-veridrop) |
 | **真测 Ztest** | `ztest.ai` | 免费 | 提供中转站模型真实性、响应质量与可用性检测及可信度排行。 | [详情 ↗](https://aibuy.top/share/tool/verify-ztest) |
+
+## AI 编程（43）
+
+| 工具名称 | 官方域名 | 计费方式 | 简介 | 名片页 |
+| :--- | :--- | :---: | :--- | :---: |
+| **CostLab AI 编程回本计算台** | `laosun0720.github.io` | 免费 | 对比 24 款 2027 最新模型（Claude 5.6 / Fable 5.2 / GPT-6.3 / Gemini 4 /… | [详情 ↗](https://aibuy.top/share/tool/aibuy-cost-calc) |
+| **ConfigDeck AI CLI 配置与中转切换台** | `laosun0720.github.io` | 免费 | 纯浏览器本地生成 Claude Code (settings.json)、Codex CLI (config.toml)、Ge… | [详情 ↗](https://aibuy.top/share/tool/aibuy-cli-config) |
+| **Cursor** | `cursor.com` | 部分付费 | 面向开发者的 AI 代码编辑器。 | [详情 ↗](https://aibuy.top/share/tool/catalog-26211cab28047f90f4) |
+| **agent-autoloop** | `github.com` | 免费 | 让命令行 AI Agent 在后台持续自动接活与推进任务，平时静默运行，仅在遇到关键决策时发卡片提醒人工拍板。 | [详情 ↗](https://aibuy.top/share/tool/curated-agent-autoloop) |
+| **Aider** | `aider.chat` | 免费 | 开源终端 AI 结对编程工具，深度集成 Git 仓库并支持主流云端与本地模型。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-aider) |
+| **Augment Code** | `augmentcode.com` | 部分付费 | 面向大型工程代码库的 AI 编程助手，擅长深度上下文索引与跨文件重构。 | [详情 ↗](https://aibuy.top/share/tool/curated-augment-code) |
+| **Bolt.new** | `bolt.new` | 部分付费 | StackBlitz 推出的浏览器内 AI 全栈开发工具，即时生成、运行并预览 Web 应用。 | [详情 ↗](https://aibuy.top/share/tool/curated-bolt-new) |
+| **ccusage** | `ccusage.com` | 免费 | 开发者常用 Claude Code 与 Codex 本地用量统计工具，按日、周与会话精准追踪 Token 与成本。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-ccusage) |
+| **Claude Cage** | `github.com` | 免费 | 专为 Claude 打造的开源轻量化隔离虚拟机，防网络泄露，支持多账号隔离管理、远程部署与移动端操控。 | [详情 ↗](https://aibuy.top/share/tool/curated-claude-cage) |
+| **Claude Code** | `code.claude.com` | 部分付费 | Anthropic 官方终端 AI 编程代理，支持代码库理解、多文件修改与命令行执行。 | [详情 ↗](https://aibuy.top/share/tool/curated-claude-code) |
+| **Cline** | `github.com` | 免费 | 开源 VS Code 自主编程代理插件，支持自定义模型 API、终端命令和文件编辑。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-cline) |
+| **Codex Plugin for Claude Code** | `github.com` | 免费 | OpenAI 官方推出的 Claude Code 插件，可在 Claude Code 工作流中直接调用 Codex 审查与委派… | [详情 ↗](https://aibuy.top/share/tool/curated-codex-plugin-cc) |
+| **Continue** | `continue.dev` | 免费 | 开源 AI 编程插件，支持 VS Code 与 JetBrains，可自由接入 Ollama 或任意 API。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-continue-dev) |
+| **dsh-Go** | `github.com` | 免费 | 把 DeepSeek Harness、Claude Code、Codex、Antigravity 等 Agent 装进口袋，支… | [详情 ↗](https://aibuy.top/share/tool/curated-dsh-go) |
+| **Floorplan** | `github.com` | 免费 | 由 Claude 或 Codex 生成交互式白话代码架构地图，直观展示项目各模块之间的调用与数据流关系。 | [详情 ↗](https://aibuy.top/share/tool/curated-floorplan) |
+| **Gemini CLI** | `github.com` | 免费 | Google 官方开源终端 AI 代理，直接在命令行读写代码、执行工具与接入 MCP。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-gemini-cli) |
+| **GitHub Copilot** | `github.com` | 部分付费 | GitHub 官方 AI 编程助手，提供代码补全、对话编辑与 Pull Request 审查，含免费额度。 | [详情 ↗](https://aibuy.top/share/tool/curated-github-copilot) |
+| **Goose** | `github.com` | 免费 | 开源本地 AI 编程与自动化代理，支持桌面端与命令行并深度集成 MCP 扩展。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-goose-agent) |
+| **gstack** | `github.com` | 免费 | 热门开源 AI 编程交付工作流套件，为 Claude Code 等编码 Agent 提供代码审查、QA 验证、危险命令拦截与带… | [详情 ↗](https://aibuy.top/share/tool/curated-gstack) |
+| **Kiro** | `kiro.dev` | 部分付费 | AWS 推出的规范驱动 AI 开发 IDE，从需求文档、设计稿到任务拆解协同开发。 | [详情 ↗](https://aibuy.top/share/tool/curated-kiro-dev) |
+| **Lovable** | `lovable.dev` | 部分付费 | 对话式 AI 全栈应用生成平台，快速构建前后端网页产品并支持导出 GitHub 代码。 | [详情 ↗](https://aibuy.top/share/tool/curated-lovable-dev) |
+| **OpenBot** | `github.com` | 免费 | 本地优先开源多 Agent 桌面工作台，将 Codex、Claude Code、Gemini 与 Grok 整合在同一协同环境… | [详情 ↗](https://aibuy.top/share/tool/curated-openbot) |
+| **OpenHands** | `github.com` | 免费 | 开源自主软件工程代理平台，在安全沙箱容器中完成编码、测试与问题修复。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-openhands) |
+| **Orca** | `github.com` | 免费 | 开源多代理 AI 编程编排平台，支持用现有订阅并行调度 Claude Code、Codex、Grok 等多机器人。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-orca-agents) |
+| **Replit** | `replit.com` | 部分付费 | 云端在线开发与部署平台，内置 AI Agent 协助生成、调试并一键上线应用。 | [详情 ↗](https://aibuy.top/share/tool/curated-replit) |
+| **Roo Code** | `roocode.com` | 免费 | 开源多角色 AI 编程扩展，支持自定义工作模式、MCP 接入与任意兼容 API。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-roo-code) |
+| **T3 Code** | `github.com` | 免费 | 开源跨设备 AI 编程控制台（t3.codes），支持从任意电脑或手机远程管理与操控 Claude Code、Codex 等终… | [详情 ↗](https://aibuy.top/share/tool/curated-t3code) |
+| **TokenEconomizer** | `github.com` | 免费 | 微软开源的经验驱动黑盒成本控制框架，帮助编码 Agent 在保持代码质量的前提下显著压缩 Token 开销。 | [详情 ↗](https://aibuy.top/share/tool/curated-tokeneconomizer) |
+| **Trae** | `trae.ai` | 部分付费 | 字节跳动推出的 AI 原生 IDE，支持多模型切换与项目级智能代码生成。 | [详情 ↗](https://aibuy.top/share/tool/curated-trae) |
+| **Understand-Anything** | `github.com` | 免费 | 将任意代码库转为可交互、可检索的知识图谱，无缝适配 Claude Code、Codex、Cursor、Copilot 与 Ge… | [详情 ↗](https://aibuy.top/share/tool/curated-understand-anything) |
+| **v0** | `v0.app` | 部分付费 | Vercel 推出的 AI 前端与全栈界面生成工具，支持组件实时预览与代码导出。 | [详情 ↗](https://aibuy.top/share/tool/curated-v0-app) |
+| **Windsurf** | `windsurf.com` | 部分付费 | AI 原生代码编辑器，提供 Cascade 多步编程代理与全仓库上下文补全。 | [详情 ↗](https://aibuy.top/share/tool/curated-windsurf) |
+| **Zed** | `zed.dev` | 免费 | Rust 编写的高性能开源代码编辑器，内置多模型 AI 助手与多人协同编辑。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-zed-editor) |
+| **CodeBuddy** | `codebuddy.ai` | 部分付费 | 腾讯 AI 编程助手，提供代码补全、生成与项目开发功能。 | [详情 ↗](https://aibuy.top/share/tool/qq-0e45b7fa135f) |
+| **OpenCode** | `opencode.ai` | 免费 | 开源 AI 编程代理，支持在终端和开发环境中完成代码任务。 | [详情 ↗](https://aibuy.top/share/tool/qq-15f3d522b114) |
+| **Devin** | `devin.ai` | 部分付费 | 面向软件开发任务的 AI 编程代理与协作平台。 | [详情 ↗](https://aibuy.top/share/tool/qq-28ad58ac1682) |
+| **Qoder** | `qoder.com.cn` | 部分付费 | AI 编程与代码项目开发工具，提供开发环境和编程代理。 | [详情 ↗](https://aibuy.top/share/tool/qq-403775321f6b) |
+| **DSH Thinking Efforts** | `github.com` | 免费 | DeepSeek Harness 的推理强度相关扩展项目。 | [详情 ↗](https://aibuy.top/share/tool/qq-5094de070bf7) |
+| **DSH Effort Tweak** | `github.com` | 免费 | DeepSeek Harness 的推理参数调整工具。 | [详情 ↗](https://aibuy.top/share/tool/qq-6f37d9cc04f2) |
+| **MiraSim** | `mirasim.ai` | 部分付费 | 面向编程代理的团队工作空间，协作管理 AI 开发任务。 | [详情 ↗](https://aibuy.top/share/tool/qq-87e7f916a57b) |
+| **DeepSeek Harness** | `github.com` | 免费 | DeepSeek 的开源编程代理与开发工具。 | [详情 ↗](https://aibuy.top/share/tool/qq-890a56b0d2af) |
+| **OpenAI Codex CLI** | `github.com` | 免费 | OpenAI 的开源编程代理，可在终端中处理代码任务。 | [详情 ↗](https://aibuy.top/share/tool/qq-8c3dc2a0187c) |
+| **Google Antigravity** | `antigravity.google` | 部分付费 | Google 的 AI 开发工具，面向代理编程与项目开发。 | [详情 ↗](https://aibuy.top/share/tool/qq-e4dd774cd864) |
 
 ## AI 账号辅助（38）
 
@@ -189,54 +237,6 @@
 | **SMSBower** | `smsbower.app` | 按量计费 | 在线短信号码与短信接收服务，支持范围以站内说明为准。 | [详情 ↗](https://aibuy.top/share/tool/qq-b6ea43c5d2b7) |
 | **Tiger SMS** | `tiger-sms.com` | 按量计费 | 在线短信号码与短信接收服务，支持范围以站内说明为准。 | [详情 ↗](https://aibuy.top/share/tool/qq-b7dd7e8a0092) |
 | **SMSCloud** | `smscloud.sbs` | 按量计费 | 在线短信号码与短信接收服务，支持范围以站内说明为准。 | [详情 ↗](https://aibuy.top/share/tool/qq-ecc5851785e7) |
-
-## AI 编程（43）
-
-| 工具名称 | 官方域名 | 计费方式 | 简介 | 名片页 |
-| :--- | :--- | :---: | :--- | :---: |
-| **ConfigDeck AI CLI 配置与中转切换台** | `laosun0720.github.io` | 免费 | 纯浏览器本地生成 Claude Code (settings.json)、Codex CLI (config.toml)、Ge… | [详情 ↗](https://aibuy.top/share/tool/aibuy-cli-config) |
-| **CostLab AI 编程回本计算台** | `laosun0720.github.io` | 免费 | 对比 24 款 2027 最新模型（Claude 5.6 / Fable 5.2 / GPT-6.3 / Gemini 4 /… | [详情 ↗](https://aibuy.top/share/tool/aibuy-cost-calc) |
-| **Cursor** | `cursor.com` | 部分付费 | 面向开发者的 AI 代码编辑器。 | [详情 ↗](https://aibuy.top/share/tool/catalog-26211cab28047f90f4) |
-| **agent-autoloop** | `github.com` | 免费 | 让命令行 AI Agent 在后台持续自动接活与推进任务，平时静默运行，仅在遇到关键决策时发卡片提醒人工拍板。 | [详情 ↗](https://aibuy.top/share/tool/curated-agent-autoloop) |
-| **Aider** | `aider.chat` | 免费 | 开源终端 AI 结对编程工具，深度集成 Git 仓库并支持主流云端与本地模型。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-aider) |
-| **Augment Code** | `augmentcode.com` | 部分付费 | 面向大型工程代码库的 AI 编程助手，擅长深度上下文索引与跨文件重构。 | [详情 ↗](https://aibuy.top/share/tool/curated-augment-code) |
-| **Bolt.new** | `bolt.new` | 部分付费 | StackBlitz 推出的浏览器内 AI 全栈开发工具，即时生成、运行并预览 Web 应用。 | [详情 ↗](https://aibuy.top/share/tool/curated-bolt-new) |
-| **ccusage** | `ccusage.com` | 免费 | 开发者常用 Claude Code 与 Codex 本地用量统计工具，按日、周与会话精准追踪 Token 与成本。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-ccusage) |
-| **Claude Cage** | `github.com` | 免费 | 专为 Claude 打造的开源轻量化隔离虚拟机，防网络泄露，支持多账号隔离管理、远程部署与移动端操控。 | [详情 ↗](https://aibuy.top/share/tool/curated-claude-cage) |
-| **Claude Code** | `code.claude.com` | 部分付费 | Anthropic 官方终端 AI 编程代理，支持代码库理解、多文件修改与命令行执行。 | [详情 ↗](https://aibuy.top/share/tool/curated-claude-code) |
-| **Cline** | `github.com` | 免费 | 开源 VS Code 自主编程代理插件，支持自定义模型 API、终端命令和文件编辑。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-cline) |
-| **Codex Plugin for Claude Code** | `github.com` | 免费 | OpenAI 官方推出的 Claude Code 插件，可在 Claude Code 工作流中直接调用 Codex 审查与委派… | [详情 ↗](https://aibuy.top/share/tool/curated-codex-plugin-cc) |
-| **Continue** | `continue.dev` | 免费 | 开源 AI 编程插件，支持 VS Code 与 JetBrains，可自由接入 Ollama 或任意 API。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-continue-dev) |
-| **dsh-Go** | `github.com` | 免费 | 把 DeepSeek Harness、Claude Code、Codex、Antigravity 等 Agent 装进口袋，支… | [详情 ↗](https://aibuy.top/share/tool/curated-dsh-go) |
-| **Floorplan** | `github.com` | 免费 | 由 Claude 或 Codex 生成交互式白话代码架构地图，直观展示项目各模块之间的调用与数据流关系。 | [详情 ↗](https://aibuy.top/share/tool/curated-floorplan) |
-| **Gemini CLI** | `github.com` | 免费 | Google 官方开源终端 AI 代理，直接在命令行读写代码、执行工具与接入 MCP。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-gemini-cli) |
-| **GitHub Copilot** | `github.com` | 部分付费 | GitHub 官方 AI 编程助手，提供代码补全、对话编辑与 Pull Request 审查，含免费额度。 | [详情 ↗](https://aibuy.top/share/tool/curated-github-copilot) |
-| **Goose** | `github.com` | 免费 | 开源本地 AI 编程与自动化代理，支持桌面端与命令行并深度集成 MCP 扩展。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-goose-agent) |
-| **gstack** | `github.com` | 免费 | 热门开源 AI 编程交付工作流套件，为 Claude Code 等编码 Agent 提供代码审查、QA 验证、危险命令拦截与带… | [详情 ↗](https://aibuy.top/share/tool/curated-gstack) |
-| **Kiro** | `kiro.dev` | 部分付费 | AWS 推出的规范驱动 AI 开发 IDE，从需求文档、设计稿到任务拆解协同开发。 | [详情 ↗](https://aibuy.top/share/tool/curated-kiro-dev) |
-| **Lovable** | `lovable.dev` | 部分付费 | 对话式 AI 全栈应用生成平台，快速构建前后端网页产品并支持导出 GitHub 代码。 | [详情 ↗](https://aibuy.top/share/tool/curated-lovable-dev) |
-| **OpenBot** | `github.com` | 免费 | 本地优先开源多 Agent 桌面工作台，将 Codex、Claude Code、Gemini 与 Grok 整合在同一协同环境… | [详情 ↗](https://aibuy.top/share/tool/curated-openbot) |
-| **OpenHands** | `github.com` | 免费 | 开源自主软件工程代理平台，在安全沙箱容器中完成编码、测试与问题修复。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-openhands) |
-| **Orca** | `github.com` | 免费 | 开源多代理 AI 编程编排平台，支持用现有订阅并行调度 Claude Code、Codex、Grok 等多机器人。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-orca-agents) |
-| **Replit** | `replit.com` | 部分付费 | 云端在线开发与部署平台，内置 AI Agent 协助生成、调试并一键上线应用。 | [详情 ↗](https://aibuy.top/share/tool/curated-replit) |
-| **Roo Code** | `roocode.com` | 免费 | 开源多角色 AI 编程扩展，支持自定义工作模式、MCP 接入与任意兼容 API。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-roo-code) |
-| **T3 Code** | `github.com` | 免费 | 开源跨设备 AI 编程控制台（t3.codes），支持从任意电脑或手机远程管理与操控 Claude Code、Codex 等终… | [详情 ↗](https://aibuy.top/share/tool/curated-t3code) |
-| **TokenEconomizer** | `github.com` | 免费 | 微软开源的经验驱动黑盒成本控制框架，帮助编码 Agent 在保持代码质量的前提下显著压缩 Token 开销。 | [详情 ↗](https://aibuy.top/share/tool/curated-tokeneconomizer) |
-| **Trae** | `trae.ai` | 部分付费 | 字节跳动推出的 AI 原生 IDE，支持多模型切换与项目级智能代码生成。 | [详情 ↗](https://aibuy.top/share/tool/curated-trae) |
-| **Understand-Anything** | `github.com` | 免费 | 将任意代码库转为可交互、可检索的知识图谱，无缝适配 Claude Code、Codex、Cursor、Copilot 与 Ge… | [详情 ↗](https://aibuy.top/share/tool/curated-understand-anything) |
-| **v0** | `v0.app` | 部分付费 | Vercel 推出的 AI 前端与全栈界面生成工具，支持组件实时预览与代码导出。 | [详情 ↗](https://aibuy.top/share/tool/curated-v0-app) |
-| **Windsurf** | `windsurf.com` | 部分付费 | AI 原生代码编辑器，提供 Cascade 多步编程代理与全仓库上下文补全。 | [详情 ↗](https://aibuy.top/share/tool/curated-windsurf) |
-| **Zed** | `zed.dev` | 免费 | Rust 编写的高性能开源代码编辑器，内置多模型 AI 助手与多人协同编辑。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-zed-editor) |
-| **CodeBuddy** | `codebuddy.ai` | 部分付费 | 腾讯 AI 编程助手，提供代码补全、生成与项目开发功能。 | [详情 ↗](https://aibuy.top/share/tool/qq-0e45b7fa135f) |
-| **OpenCode** | `opencode.ai` | 免费 | 开源 AI 编程代理，支持在终端和开发环境中完成代码任务。 | [详情 ↗](https://aibuy.top/share/tool/qq-15f3d522b114) |
-| **Devin** | `devin.ai` | 部分付费 | 面向软件开发任务的 AI 编程代理与协作平台。 | [详情 ↗](https://aibuy.top/share/tool/qq-28ad58ac1682) |
-| **Qoder** | `qoder.com.cn` | 部分付费 | AI 编程与代码项目开发工具，提供开发环境和编程代理。 | [详情 ↗](https://aibuy.top/share/tool/qq-403775321f6b) |
-| **DSH Thinking Efforts** | `github.com` | 免费 | DeepSeek Harness 的推理强度相关扩展项目。 | [详情 ↗](https://aibuy.top/share/tool/qq-5094de070bf7) |
-| **DSH Effort Tweak** | `github.com` | 免费 | DeepSeek Harness 的推理参数调整工具。 | [详情 ↗](https://aibuy.top/share/tool/qq-6f37d9cc04f2) |
-| **MiraSim** | `mirasim.ai` | 部分付费 | 面向编程代理的团队工作空间，协作管理 AI 开发任务。 | [详情 ↗](https://aibuy.top/share/tool/qq-87e7f916a57b) |
-| **DeepSeek Harness** | `github.com` | 免费 | DeepSeek 的开源编程代理与开发工具。 | [详情 ↗](https://aibuy.top/share/tool/qq-890a56b0d2af) |
-| **OpenAI Codex CLI** | `github.com` | 免费 | OpenAI 的开源编程代理，可在终端中处理代码任务。 | [详情 ↗](https://aibuy.top/share/tool/qq-8c3dc2a0187c) |
-| **Google Antigravity** | `antigravity.google` | 部分付费 | Google 的 AI 开发工具，面向代理编程与项目开发。 | [详情 ↗](https://aibuy.top/share/tool/qq-e4dd774cd864) |
 
 ## 网络代理（13）
 
@@ -295,12 +295,12 @@
 | 工具名称 | 官方域名 | 计费方式 | 简介 | 名片页 |
 | :--- | :--- | :---: | :--- | :---: |
 | **GitHub** | `github.com` | 部分付费 | 托管代码、发现开源项目，通过版本管理和 Pull Request 开展团队协作。 | [详情 ↗](https://aibuy.top/share/tool/github) |
+| **DeskDive** | `github.com` | 免费 | 纯 Rust 编写的超轻量跨平台桌面接管引擎（&lt;=25MB，deskdive.dev），&lt;6ms 截屏并提供 MCP 服务，兼… | [详情 ↗](https://aibuy.top/share/tool/curated-deskdive) |
 | **Apifox** | `apifox.com` | 部分付费 | 集 API 文档、调试、Mock 与自动化测试于一体的研发协作工具，个人与小团队可免费使用。 | [详情 ↗](https://aibuy.top/share/tool/curated-apifox) |
 | **Appwrite** | `appwrite.io` | 部分付费 | 开源全功能应用后端平台，提供数据库、认证、云函数与消息服务，支持 Docker 自部署。 | [详情 ↗](https://aibuy.top/share/tool/curated-appwrite) |
 | **Bruno** | `usebruno.com` | 免费 | 轻量开源、本地文件优先的 API 调试客户端，无需云端账号、无广告且天然适配 Git 协作。 | [详情 ↗](https://aibuy.top/share/tool/curated-bruno-api) |
 | **CyberChef** | `gchq.github.io` | 免费 | 开源纯浏览器端数据编解码、加解密、压缩与格式分析工具箱，离线可用无广告。 | [详情 ↗](https://aibuy.top/share/tool/curated-cyberchef) |
 | **DBeaver** | `dbeaver.io` | 部分付费 | 跨平台通用数据库客户端，支持 PostgreSQL、MySQL、SQLite 等数十种数据库，社区版免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-dbeaver) |
-| **DeskDive** | `github.com` | 免费 | 纯 Rust 编写的超轻量跨平台桌面接管引擎（&lt;=25MB，deskdive.dev），&lt;6ms 截屏并提供 MCP 服务，兼… | [详情 ↗](https://aibuy.top/share/tool/curated-deskdive) |
 | **Ghostty** | `ghostty.org` | 免费 | 原生 GPU 加速的跨平台开源终端模拟器，启动极快、零广告且深度契合系统原生体验。 | [详情 ↗](https://aibuy.top/share/tool/curated-ghostty) |
 | **GPU Task Manager** | `github.com` | 免费 | 面向 Windows/Linux/WSL 的开源 GPU 任务管理器，实时展示分进程显存、算力与 LLM KV-Cache 占… | [详情 ↗](https://aibuy.top/share/tool/curated-gputaskman) |
 | **Hoppscotch** | `hoppscotch.io` | 免费 | 开源轻量网页端 API 开发与测试套件，支持 REST、GraphQL 与 WebSocket，清爽无广告。 | [详情 ↗](https://aibuy.top/share/tool/curated-hoppscotch) |

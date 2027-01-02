@@ -1,6 +1,6 @@
 # 🎨 2027 热门 AI 视频生成、AI 绘画生图、AI 语音克隆、AI 音乐与办公工具大全
 
-> 更新时间：`2027-01-02 06:15 CST` ｜ 全站共收录 `527` 款正版 AI 工具 ｜ 在线分类筛选与搜索：[**AIBuy 实用 AI 工具库（aibuy.top/tools）**](https://aibuy.top/tools)
+> 更新时间：`2027-01-02 12:15 CST` ｜ 全站共收录 `527` 款正版 AI 工具 ｜ 在线分类筛选与搜索：[**AIBuy 实用 AI 工具库（aibuy.top/tools）**](https://aibuy.top/tools)
 
 覆盖 **AI 视频生成（Sora、Runway、可灵 Kling、即梦、海螺 Hailuo、Vidu、Pika、Veo、HeyGen）**、**AI 绘画与设计（Midjourney、Flux、Stable Diffusion、ComfyUI、Recraft、Ideogram）**、**AI 语音与音乐（ElevenLabs、Suno、Udio、Fish Audio）** 及 **AI PPT / 效率办公（Gamma、Notion AI）** 等热门工具官网入口与计费对比。
 
@@ -16,14 +16,15 @@
 | **Sora** | 国外知名 | `sora.com` | 部分付费 | OpenAI 的视频生成产品，面向视频和视觉故事创作。 | [详情 ↗](https://aibuy.top/share/tool/major-sora) |
 | **Suno** | 国外知名 | `suno.com` | 部分付费 | 用文字生成歌曲和音乐的 AI 创作平台。 | [详情 ↗](https://aibuy.top/share/tool/major-suno) |
 | **通义千问** | AI 工具 | `tongyi.aliyun.com` | 部分付费 | 阿里巴巴的 AI 助手，覆盖问答、写作、代码和多模态创作。 | [详情 ↗](https://aibuy.top/share/tool/qwen) |
+| **Pika** | 国外知名 | `pika.art` | 部分付费 | 面向创意短片与视觉特效的 AI 视频生成平台，支持局部修改与风格化生成。 | [详情 ↗](https://aibuy.top/share/tool/curated-pika-art) |
+| **OpenAI Prism** | AI 工具 | `prism.openai.com` | 部分付费 | 面向科学写作与协作的 AI 工作空间。 | [详情 ↗](https://aibuy.top/share/tool/qq-933171898136) |
 | **Unsplash** | 设计与素材 | `unsplash.com` | 免费 | 高质量免费图片素材库，可商用。 | [详情 ↗](https://aibuy.top/share/tool/unsplash) |
 | **Spotify** | 在线服务 | `open.spotify.com` | 部分付费 | 在线收听音乐与播客，发现歌单、艺人和个性化推荐内容。 | [详情 ↗](https://aibuy.top/share/tool/catalog-8e18ff825838136975) |
 | **ComfyUI** | 设计与素材 | `comfy.org` | 免费 | 开源节点式 AI 图像与视频生成引擎，支持 FLUX、Stable Diffusion 与丰富社区工作流。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-comfyui) |
 | **海螺 AI 视频** | 国外知名 | `hailuoai.video` | 部分付费 | MiniMax 推出的 AI 视频生成平台，支持高表现力人物动作与电影感镜头生成。 | [详情 ↗](https://aibuy.top/share/tool/curated-hailuo-ai) |
+| **可灵 AI** | 国外知名 | `klingai.com` | 部分付费 | 快手推出的 AI 视频与图像生成平台，物理动态自然并支持运镜与首尾帧控制。免费增值。 | [详情 ↗](https://aibuy.top/share/tool/curated-kling-ai) |
 | **Luma Dream Machine** | 国外知名 | `lumalabs.ai` | 部分付费 | Luma AI 推出的高质量 AI 视频与图像生成工具，支持关键帧控制与电影级镜头运镜。 | [详情 ↗](https://aibuy.top/share/tool/curated-luma-dream-machine) |
-| **Pika** | 国外知名 | `pika.art` | 部分付费 | 面向创意短片与视觉特效的 AI 视频生成平台，支持局部修改与风格化生成。 | [详情 ↗](https://aibuy.top/share/tool/curated-pika-art) |
 | **Obsidian** | 效率办公 | `obsidian.md` | 部分付费 | 本地 Markdown 笔记与知识库软件，个人免费，同步等服务付费。 | [详情 ↗](https://aibuy.top/share/tool/obsidian) |
-| **OpenAI Prism** | AI 工具 | `prism.openai.com` | 部分付费 | 面向科学写作与协作的 AI 工作空间。 | [详情 ↗](https://aibuy.top/share/tool/qq-933171898136) |
 | **Canva** | 国外知名 | `canva.com` | 部分付费 | 在线设计平台，提供模板、演示文稿和 AI 创作工具。 | [详情 ↗](https://aibuy.top/share/tool/canva) |
 | **Content Credentials 验证** | AI 内容鉴别 | `contentcredentials.org` | 免费 | C2PA 内容凭证查验，查看图片来源和 AI 生成标记，免费。 | [详情 ↗](https://aibuy.top/share/tool/content-credentials) |
 | **Addy Osmani Agent Skills** | Agent Skills | `github.com` | 免费 | 由 Addy Osmani 维护的生产级软件工程 Agent Skills 集合（skills.addy.ie），沉淀… | [详情 ↗](https://aibuy.top/share/tool/curated-addyosmani-agent-skills) |
@@ -50,7 +51,6 @@
 | **即梦 AI** | 设计与素材 | `jimeng.jianying.com` | 部分付费 | 字节跳动推出的中文 AI 图像与视频创作平台，中文语义理解出色，每日赠送免费积分无广告。 | [详情 ↗](https://aibuy.top/share/tool/curated-jimeng-ai) |
 | **Joplin** | 效率办公 | `joplinapp.org` | 免费 | 开源跨平台 Markdown 笔记与待办应用，支持端到端加密与 WebDAV/自建云同步。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-joplin) |
 | **Kiro** | AI 编程 | `kiro.dev` | 部分付费 | AWS 推出的规范驱动 AI 开发 IDE，从需求文档、设计稿到任务拆解协同开发。 | [详情 ↗](https://aibuy.top/share/tool/curated-kiro-dev) |
-| **可灵 AI** | 国外知名 | `klingai.com` | 部分付费 | 快手推出的 AI 视频与图像生成平台，物理动态自然并支持运镜与首尾帧控制。免费增值。 | [详情 ↗](https://aibuy.top/share/tool/curated-kling-ai) |
 | **Krita** | 设计与素材 | `krita.org` | 免费 | 专业免费开源数字绘画与插画软件，社区生态丰富并支持接入 AI 生成辅助插件。 | [详情 ↗](https://aibuy.top/share/tool/curated-krita) |
 | **LiblibAI 哩布哩布** | 设计与素材 | `liblib.art` | 部分付费 | 中文 AI 绘画模型与在线生图社区，聚合海量 LoRA 模型与在线 ComfyUI 工作流。 | [详情 ↗](https://aibuy.top/share/tool/curated-liblib-ai) |
 | **Logseq** | 效率办公 | `logseq.com` | 免费 | 隐私优先的开源本地双链笔记与大纲知识库，支持 Markdown、白板与 PDF 批注。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-logseq) |
