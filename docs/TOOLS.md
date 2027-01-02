@@ -1,6 +1,6 @@
 # 🧰 AIBuy 实用 AI 工具完整导航大全（全站 527 款）
 
-> 最近同步：`2027-01-02 12:15 CST` ｜ 全站共收录 `527` 款实用 AI 工具（对话大模型 / AI 编程 / AI 视频 / AI 绘画 / 语音音乐 / Agent 自动化 / 学术办公）｜ 在线检索：[**AIBuy 实用工具**](https://aibuy.top/tools)
+> 最近同步：`2027-01-02 18:16 CST` ｜ 全站共收录 `527` 款实用 AI 工具（对话大模型 / AI 编程 / AI 视频 / AI 绘画 / 语音音乐 / Agent 自动化 / 学术办公）｜ 在线检索：[**AIBuy 实用工具**](https://aibuy.top/tools)
 
 ## AI 工具（37）
 
@@ -16,11 +16,11 @@
 | **通义千问** | `tongyi.aliyun.com` | 部分付费 | 阿里巴巴的 AI 助手，覆盖问答、写作、代码和多模态创作。 | [详情 ↗](https://aibuy.top/share/tool/qwen) |
 | **扣子 Coze** | `coze.cn` | 部分付费 | AI 智能体开发平台，可免费创建与发布 Bot。 | [详情 ↗](https://aibuy.top/share/tool/catalog-fe5a6a73d3bcee948a) |
 | **Manus** | `manus.im` | 部分付费 | 通用型自主 AI Agent 平台，能够在独立云端环境中规划并执行复杂多步任务。 | [详情 ↗](https://aibuy.top/share/tool/curated-manus-im) |
+| **纳米 AI 搜索** | `n.cn` | 免费 | 集成多款主流大模型的中文 AI 搜索与问答入口，支持多模态检索与内容整理。 | [详情 ↗](https://aibuy.top/share/tool/curated-nami-ai) |
 | **OpenAI Prism** | `prism.openai.com` | 部分付费 | 面向科学写作与协作的 AI 工作空间。 | [详情 ↗](https://aibuy.top/share/tool/qq-933171898136) |
 | **Duck.ai** | `duck.ai` | 免费 | DuckDuckGo 推出的隐私优先免费 AI 对话入口，无需登录即可匿名体验多款主流模型。免费无广告。 | [详情 ↗](https://aibuy.top/share/tool/curated-duck-ai) |
 | **Genspark** | `genspark.ai` | 部分付费 | 多智能体 AI 搜索与研究工作空间，可自动汇总信息并生成专题报告与演示文稿。 | [详情 ↗](https://aibuy.top/share/tool/curated-genspark) |
 | **HuggingChat** | `huggingface.co` | 免费 | Hugging Face 推出的免费开源模型在线对话平台，可零门槛体验前沿开源大模型。免费无广告。 | [详情 ↗](https://aibuy.top/share/tool/curated-huggingchat) |
-| **纳米 AI 搜索** | `n.cn` | 免费 | 集成多款主流大模型的中文 AI 搜索与问答入口，支持多模态检索与内容整理。 | [详情 ↗](https://aibuy.top/share/tool/curated-nami-ai) |
 | **OpenClaw** | `openclaw.ai` | 免费 | 爆火开源本地个人 AI 助手框架，打通 IM 聊天软件、浏览器自动化与定时任务执行。免费开源。 | [详情 ↗](https://aibuy.top/share/tool/curated-openclaw) |
 | **Phind** | `phind.com` | 部分付费 | 面向开发者的 AI 技术搜索引擎，结合代码示例与官方文档快速定位编程问题。 | [详情 ↗](https://aibuy.top/share/tool/curated-phind) |
 | **腾讯元宝** | `yuanbao.tencent.com` | 部分付费 | 腾讯官方 AI 助手，接入混元与 DeepSeek 模型，支持公众号文章检索与长文档分析。免费使用。 | [详情 ↗](https://aibuy.top/share/tool/curated-tencent-yuanbao) |

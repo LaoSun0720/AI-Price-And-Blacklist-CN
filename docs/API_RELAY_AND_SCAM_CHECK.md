@@ -1,6 +1,6 @@
 # 🛡️ 2027 AI API 中转站防跑路、防掺水降智核验指南 & 交易防骗黑名单查询
 
-> 更新时间：`2027-01-02 12:15 CST` ｜ 防骗曝光库：[**AIBuy 诈骗曝光黑名单（aibuy.top/risk）**](https://aibuy.top/risk) ｜ 源头 API 供需榜：[**AIBuy 资源对接**](https://aibuy.top/)
+> 更新时间：`2027-01-02 18:16 CST` ｜ 防骗曝光库：[**AIBuy 诈骗曝光黑名单（aibuy.top/risk）**](https://aibuy.top/risk) ｜ 源头 API 供需榜：[**AIBuy 资源对接**](https://aibuy.top/)
 
 在贴吧、知乎、抖音或开发者社群找 **OpenAI / Claude (Claude Code) / Gemini / DeepSeek API 中转站** 时，最常见的三大坑是：**① 充完大额余额直接关站跑路**、**② 挂羊头卖狗肉（标 Claude Opus/Sonnet 或满血 GPT，底层偷换廉价小模型或逆向残血掺水降智）**、**③ 虚假倍率暗改计费 Token 倍数**。
 
@@ -15,6 +15,8 @@
 
 | 类型 | 类别 | 供需标题 | 发布者 | 日期 | 查看详情 |
 | :---: | :--- | :--- | :--- | :---: | :---: |
+| `供应` | 成品号 / 代充 | https://wzyp.cn/item/k4js36 长效不踢team 5x 10块 | kingorigin | 2027-01-02 | [原帖 ↗](https://aibuy.top/share/post/10081) |
+| `供应` | API / Token | 源头收量接下游 站点：𝐡𝐞𝐲𝐞.𝐜𝐜 ｜ 薇 𝐩𝐩𝐲𝐬𝟑𝟐𝟕 | 词元君 | 2027-01-02 | [原帖 ↗](https://aibuy.top/share/post/10080) |
 | `供应` | 成品号 / 代充 | i have openai api keys and oauth accounts in high a… | 0adtZN6H3vHarcJr | 2027-01-01 | [原帖 ↗](https://aibuy.top/share/post/10079) |
 | `求购` | API / Token | 一手直台 来供应商 有价有量 江浙沪可实地 | 微pplpplppllll | 2026-12-31 | [原帖 ↗](https://aibuy.top/share/post/10078) |
 | `求购` | API / Token | 6折收oai T4及以上 上ali 量大 | laozhongyi | 2026-12-29 | [原帖 ↗](https://aibuy.top/share/post/10077) |
@@ -28,8 +30,6 @@
 | `供应` | API / Token | 官key：k3.1/ds/M4/glm/happywan 5.9折，另有 B300/H200 整机、模组 | www | 2026-12-21 | [原帖 ↗](https://aibuy.top/share/post/10074) |
 | `供应` | API / Token | gpt婆j0.18x,过cyber，gpt-蓝队; | xujs | 2026-12-20 | [原帖 ↗](https://aibuy.top/share/post/10065) |
 | `供应` | API / Token | GPT-6.3-Astra｜0.02x 有量0.01甚至0.008 | 词元君 | 2026-12-13 | [原帖 ↗](https://aibuy.top/share/post/10063) |
-| `供应` | API / Token | 【CCmax】 有思维链0.65/0注入全透传可蒸0.88/0注有现签1.5/coding原生正价2.0 | iuyzj | 2026-12-11 | [原帖 ↗](https://aibuy.top/share/post/10061) |
-| `供应` | API / Token | Glm 5.3 Flash - 0.025x | BLHUB | 2026-12-11 | [原帖 ↗](https://aibuy.top/share/post/10059) |
 
 ## 三、最新社区已核验 AI 交易防骗黑名单（节选）
 
